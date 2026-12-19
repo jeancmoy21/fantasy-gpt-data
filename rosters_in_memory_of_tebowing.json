@@ -4,30 +4,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 10229,
-    "player_name": "Rashee Rice",
-    "pos": "WR",
-    "nfl_team": "KCC"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 11439,
-    "player_name": "Jaleel McLaughlin",
-    "pos": "RB",
-    "nfl_team": "DEN"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "jeancmoy21",
     "player_id": 11569,
     "player_name": "Jarquez Hunter",
     "pos": "RB",
-    "nfl_team": "LAR"
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1213949859086729216",
@@ -74,6 +54,16 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "jeancmoy21",
+    "player_id": 11619,
+    "player_name": "Ja'Lynn Polk",
+    "pos": "WR",
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "jeancmoy21",
     "player_id": 11647,
     "player_name": "Kimani Vidal",
     "pos": "RB",
@@ -87,7 +77,7 @@
     "player_id": 11834,
     "player_name": "Devaughn Vele",
     "pos": "WR",
-    "nfl_team": "DEN"
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1213949859086729216",
@@ -97,7 +87,27 @@
     "player_id": 12457,
     "player_name": "Jaydon Blue",
     "pos": "RB",
-    "nfl_team": "DAL"
+    "nfl_team": "NOS"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 12487,
+    "player_name": "Terrance Ferguson",
+    "pos": "TE",
+    "nfl_team": "LAR"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 12490,
+    "player_name": "Bhayshul Tuten",
+    "pos": "RB",
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1213949859086729216",
@@ -115,7 +125,7 @@
     "team_name": "",
     "manager": "jeancmoy21",
     "player_id": 12495,
-    "player_name": "Ollie Gordon",
+    "player_name": "Ollie Gordon II",
     "pos": "RB",
     "nfl_team": "MIA"
   },
@@ -144,20 +154,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 12512,
-    "player_name": "Quinshon Judkins",
-    "pos": "RB",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 12515,
-    "player_name": "Donovan Edwards",
-    "pos": "RB",
-    "nfl_team": "NYJ"
+    "player_id": 12519,
+    "player_name": "Luther Burden",
+    "pos": "WR",
+    "nfl_team": "CHI"
   },
   {
     "league_id": "1213949859086729216",
@@ -184,30 +184,20 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 12535,
-    "player_name": "Isaac TeSlaa",
-    "pos": "WR",
-    "nfl_team": "DET"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 6130,
-    "player_name": "Devin Singletary",
+    "player_id": 12533,
+    "player_name": "Jacory Croskey-Merritt",
     "pos": "RB",
-    "nfl_team": "NYG"
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 6904,
-    "player_name": "Jalen Hurts",
-    "pos": "QB",
-    "nfl_team": "PHI"
+    "player_id": 12547,
+    "player_name": "Kyle Williams",
+    "pos": "WR",
+    "nfl_team": "NEP"
   },
   {
     "league_id": "1213949859086729216",
@@ -217,17 +207,7 @@
     "player_id": 7591,
     "player_name": "Justin Fields",
     "pos": "QB",
-    "nfl_team": "NYJ"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 8144,
-    "player_name": "Chris Olave",
-    "pos": "WR",
-    "nfl_team": "NOS"
+    "nfl_team": "KCC"
   },
   {
     "league_id": "1213949859086729216",
@@ -237,7 +217,7 @@
     "player_id": 8162,
     "player_name": "Sam Howell",
     "pos": "QB",
-    "nfl_team": "MIN"
+    "nfl_team": "DAL"
   },
   {
     "league_id": "1213949859086729216",
@@ -257,7 +237,7 @@
     "player_id": 8210,
     "player_name": "Chigoziem Okonkwo",
     "pos": "TE",
-    "nfl_team": "TEN"
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1213949859086729216",
@@ -267,27 +247,17 @@
     "player_id": 9486,
     "player_name": "Dontayvion Wicks",
     "pos": "WR",
-    "nfl_team": "GBP"
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 9487,
-    "player_name": "Parker Washington",
-    "pos": "WR",
-    "nfl_team": "JAC"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 9500,
-    "player_name": "Josh Downs",
-    "pos": "WR",
-    "nfl_team": "IND"
+    "player_id": 9506,
+    "player_name": "Sean Tucker",
+    "pos": "RB",
+    "nfl_team": "TBB"
   },
   {
     "league_id": "1213949859086729216",
@@ -302,7 +272,17 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
+    "manager": "Losanchiladas",
+    "player_id": 10229,
+    "player_name": "Rashee Rice",
+    "pos": "WR",
+    "nfl_team": "KCC"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 11596,
     "player_name": "Ben Sinnott",
@@ -312,7 +292,7 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 11603,
     "player_name": "AJ Barner",
@@ -322,7 +302,7 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 12471,
     "player_name": "DJ Giddens",
@@ -332,17 +312,7 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Losanchiladas",
-    "player_id": 12482,
-    "player_name": "Savion Williams",
-    "pos": "WR",
-    "nfl_team": "GBP"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 12483,
     "player_name": "Jack Bech",
@@ -352,67 +322,47 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Losanchiladas",
-    "player_id": 12490,
-    "player_name": "Bhayshul Tuten",
-    "pos": "RB",
-    "nfl_team": "JAC"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Losanchiladas",
-    "player_id": 12547,
-    "player_name": "Kyle Williams",
-    "pos": "WR",
-    "nfl_team": "NEP"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 1373,
     "player_name": "Geno Smith",
     "pos": "QB",
-    "nfl_team": "LVR"
+    "nfl_team": "NYJ"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 1479,
     "player_name": "Keenan Allen",
     "pos": "WR",
-    "nfl_team": "CHI"
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
+    "manager": "Losanchiladas",
+    "player_id": 2216,
+    "player_name": "Mike Evans",
+    "pos": "WR",
+    "nfl_team": "SFO"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 2449,
     "player_name": "Stefon Diggs",
     "pos": "WR",
-    "nfl_team": "NEP"
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Losanchiladas",
-    "player_id": 2749,
-    "player_name": "Raheem Mostert",
-    "pos": "RB",
-    "nfl_team": "LVR"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 4035,
     "player_name": "Alvin Kamara",
@@ -422,27 +372,27 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 4098,
     "player_name": "Kareem Hunt",
     "pos": "RB",
-    "nfl_team": "KCC"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
-    "player_id": 4144,
-    "player_name": "Jonnu Smith",
-    "pos": "TE",
-    "nfl_team": "MIA"
+    "player_id": 4199,
+    "player_name": "Aaron Jones",
+    "pos": "RB",
+    "nfl_team": "MIN"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 4217,
     "player_name": "George Kittle",
@@ -452,7 +402,17 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
+    "manager": "Losanchiladas",
+    "player_id": 4454,
+    "player_name": "Kendrick Bourne",
+    "pos": "WR",
+    "nfl_team": "ARI"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 4663,
     "player_name": "Austin Ekeler",
@@ -462,7 +422,7 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 4881,
     "player_name": "Lamar Jackson",
@@ -472,7 +432,17 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
+    "manager": "Losanchiladas",
+    "player_id": 4892,
+    "player_name": "Baker Mayfield",
+    "pos": "QB",
+    "nfl_team": "TBB"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 4981,
     "player_name": "Calvin Ridley",
@@ -482,7 +452,7 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 5001,
     "player_name": "Dalton Schultz",
@@ -492,7 +462,7 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 5927,
     "player_name": "Terry McLaurin",
@@ -502,27 +472,17 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 6768,
     "player_name": "Tua Tagovailoa",
     "pos": "QB",
-    "nfl_team": "MIA"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Losanchiladas",
-    "player_id": 7049,
-    "player_name": "Jauan Jennings",
-    "pos": "WR",
-    "nfl_team": "SFO"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 7525,
     "player_name": "DeVonta Smith",
@@ -532,27 +492,27 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 7526,
     "player_name": "Jaylen Waddle",
     "pos": "WR",
-    "nfl_team": "MIA"
+    "nfl_team": "DEN"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
-    "player_id": 7538,
-    "player_name": "Zach Wilson",
-    "pos": "QB",
-    "nfl_team": "MIA"
+    "player_id": 7567,
+    "player_name": "Kenneth Gainwell",
+    "pos": "RB",
+    "nfl_team": "TBB"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 8150,
     "player_name": "Kyren Williams",
@@ -562,7 +522,17 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
+    "manager": "Losanchiladas",
+    "player_id": 827,
+    "player_name": "Tyrod Taylor",
+    "pos": "QB",
+    "nfl_team": "GBP"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 9230,
     "player_name": "Tanner McKee",
@@ -572,7 +542,7 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
+    "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
     "player_id": 9509,
     "player_name": "Bijan Robinson",
@@ -584,10 +554,40 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
+    "player_id": 10213,
+    "player_name": "Tre Tucker",
+    "pos": "WR",
+    "nfl_team": "LVR"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "axmoore",
+    "player_id": 10222,
+    "player_name": "Jayden Reed",
+    "pos": "WR",
+    "nfl_team": "GBP"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "axmoore",
     "player_id": 10236,
     "player_name": "Dalton Kincaid",
     "pos": "TE",
     "nfl_team": "BUF"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "axmoore",
+    "player_id": 11435,
+    "player_name": "Emanuel Wilson",
+    "pos": "RB",
+    "nfl_team": "SEA"
   },
   {
     "league_id": "1213949859086729216",
@@ -614,50 +614,20 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 11635,
-    "player_name": "Ladd McConkey",
+    "player_id": 11626,
+    "player_name": "Xavier Legette",
     "pos": "WR",
-    "nfl_team": "LAC"
+    "nfl_team": "CAR"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 11651,
-    "player_name": "Isaac Guerendo",
+    "player_id": 12455,
+    "player_name": "Brashard Smith",
     "pos": "RB",
-    "nfl_team": "SFO"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "axmoore",
-    "player_id": 1234,
-    "player_name": "Russell Wilson",
-    "pos": "QB",
-    "nfl_team": "NYG"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "axmoore",
-    "player_id": 12469,
-    "player_name": "Dylan Sampson",
-    "pos": "RB",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "axmoore",
-    "player_id": 12478,
-    "player_name": "Nick Nash",
-    "pos": "WR",
-    "nfl_team": "ATL"
+    "nfl_team": "KCC"
   },
   {
     "league_id": "1213949859086729216",
@@ -684,10 +654,20 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 12533,
-    "player_name": "Jacory Croskey-Merritt",
-    "pos": "RB",
-    "nfl_team": "WAS"
+    "player_id": 12498,
+    "player_name": "Mason Taylor",
+    "pos": "TE",
+    "nfl_team": "NYJ"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "axmoore",
+    "player_id": 12530,
+    "player_name": "Travis Hunter",
+    "pos": "WR",
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1213949859086729216",
@@ -704,50 +684,40 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 2028,
-    "player_name": "Derek Carr",
+    "player_id": 19,
+    "player_name": "Joe Flacco",
     "pos": "QB",
-    "nfl_team": "FA"
+    "nfl_team": "CIN"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 2133,
-    "player_name": "Davante Adams",
-    "pos": "WR",
-    "nfl_team": "LAR"
+    "player_id": 2306,
+    "player_name": "Jameis Winston",
+    "pos": "QB",
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 3286,
-    "player_name": "Demarcus Robinson",
-    "pos": "WR",
-    "nfl_team": "SFO"
+    "player_id": 3294,
+    "player_name": "Dak Prescott",
+    "pos": "QB",
+    "nfl_team": "DAL"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 4033,
-    "player_name": "David Njoku",
-    "pos": "TE",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "axmoore",
-    "player_id": 4034,
-    "player_name": "Christian McCaffrey",
+    "player_id": 4147,
+    "player_name": "Samaje Perine",
     "pos": "RB",
-    "nfl_team": "SFO"
+    "nfl_team": "CIN"
   },
   {
     "league_id": "1213949859086729216",
@@ -764,30 +734,30 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 5133,
-    "player_name": "Tyler Conklin",
-    "pos": "TE",
-    "nfl_team": "LAC"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "axmoore",
-    "player_id": 5967,
-    "player_name": "Tony Pollard",
+    "player_id": 4219,
+    "player_name": "Jeremy McNichols",
     "pos": "RB",
-    "nfl_team": "TEN"
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 7496,
-    "player_name": "Nick Westbrook-Ikhine",
+    "player_id": 6130,
+    "player_name": "Devin Singletary",
+    "pos": "RB",
+    "nfl_team": "NYG"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "axmoore",
+    "player_id": 6786,
+    "player_name": "CeeDee Lamb",
     "pos": "WR",
-    "nfl_team": "MIA"
+    "nfl_team": "DAL"
   },
   {
     "league_id": "1213949859086729216",
@@ -804,50 +774,40 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 7564,
-    "player_name": "Ja'Marr Chase",
-    "pos": "WR",
-    "nfl_team": "CIN"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "axmoore",
     "player_id": 8131,
     "player_name": "Isaiah Likely",
     "pos": "TE",
-    "nfl_team": "BAL"
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 8136,
-    "player_name": "Rachaad White",
-    "pos": "RB",
-    "nfl_team": "TBB"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "axmoore",
-    "player_id": 8148,
-    "player_name": "Jameson Williams",
+    "player_id": 8134,
+    "player_name": "Khalil Shakir",
     "pos": "WR",
-    "nfl_team": "DET"
+    "nfl_team": "BUF"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 8151,
-    "player_name": "Kenneth Walker III",
+    "player_id": 8139,
+    "player_name": "Zamir White",
     "pos": "RB",
-    "nfl_team": "SEA"
+    "nfl_team": "NOS"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "axmoore",
+    "player_id": 9228,
+    "player_name": "Bryce Young",
+    "pos": "QB",
+    "nfl_team": "CAR"
   },
   {
     "league_id": "1213949859086729216",
@@ -864,20 +824,50 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 9502,
-    "player_name": "Tank Dell",
-    "pos": "WR",
-    "nfl_team": "HOU"
+    "player_id": 9482,
+    "player_name": "Michael Mayer",
+    "pos": "TE",
+    "nfl_team": "LVR"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "axmoore",
-    "player_id": 9511,
-    "player_name": "Keaton Mitchell",
+    "player_id": 9487,
+    "player_name": "Parker Washington",
+    "pos": "WR",
+    "nfl_team": "JAC"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "axmoore",
+    "player_id": 9999,
+    "player_name": "Will Levis",
+    "pos": "QB",
+    "nfl_team": "NYJ"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "The Bengal King",
+    "manager": "permanentwaves",
+    "player_id": 10219,
+    "player_name": "Chris Rodriguez",
     "pos": "RB",
-    "nfl_team": "BAL"
+    "nfl_team": "JAC"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "The Bengal King",
+    "manager": "permanentwaves",
+    "player_id": 10226,
+    "player_name": "Andrei Iosivas",
+    "pos": "WR",
+    "nfl_team": "CIN"
   },
   {
     "league_id": "1213949859086729216",
@@ -904,26 +894,6 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "The Bengal King",
     "manager": "permanentwaves",
-    "player_id": 11600,
-    "player_name": "Ja'Tavion Sanders",
-    "pos": "TE",
-    "nfl_team": "CAR"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "The Bengal King",
-    "manager": "permanentwaves",
-    "player_id": 11619,
-    "player_name": "Ja'Lynn Polk",
-    "pos": "WR",
-    "nfl_team": "NEP"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "The Bengal King",
-    "manager": "permanentwaves",
     "player_id": 11643,
     "player_name": "Jaylen Wright",
     "pos": "RB",
@@ -934,10 +904,20 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "The Bengal King",
     "manager": "permanentwaves",
-    "player_id": 12467,
-    "player_name": "Jordan James",
+    "player_id": 1166,
+    "player_name": "Kirk Cousins",
+    "pos": "QB",
+    "nfl_team": "MIN"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "The Bengal King",
+    "manager": "permanentwaves",
+    "player_id": 12472,
+    "player_name": "Raheim Sanders",
     "pos": "RB",
-    "nfl_team": "SFO"
+    "nfl_team": "CLE"
   },
   {
     "league_id": "1213949859086729216",
@@ -994,10 +974,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "The Bengal King",
     "manager": "permanentwaves",
-    "player_id": 2309,
-    "player_name": "Amari Cooper",
+    "player_id": 12535,
+    "player_name": "Isaac TeSlaa",
     "pos": "WR",
-    "nfl_team": "BUF"
+    "nfl_team": "DET"
   },
   {
     "league_id": "1213949859086729216",
@@ -1014,20 +994,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "The Bengal King",
     "manager": "permanentwaves",
-    "player_id": 4972,
-    "player_name": "Mason Rudolph",
-    "pos": "QB",
-    "nfl_team": "PIT"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "The Bengal King",
-    "manager": "permanentwaves",
     "player_id": 4983,
     "player_name": "D.J. Moore",
     "pos": "WR",
-    "nfl_team": "CHI"
+    "nfl_team": "BUF"
   },
   {
     "league_id": "1213949859086729216",
@@ -1057,7 +1027,17 @@
     "player_id": 5872,
     "player_name": "Deebo Samuel",
     "pos": "WR",
-    "nfl_team": "WAS"
+    "nfl_team": "SFO"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "The Bengal King",
+    "manager": "permanentwaves",
+    "player_id": 5892,
+    "player_name": "David Montgomery",
+    "pos": "RB",
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1213949859086729216",
@@ -1077,7 +1057,7 @@
     "player_id": 6803,
     "player_name": "Brandon Aiyuk",
     "pos": "WR",
-    "nfl_team": "SFO"
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1213949859086729216",
@@ -1094,16 +1074,6 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "The Bengal King",
     "manager": "permanentwaves",
-    "player_id": 7021,
-    "player_name": "Rico Dowdle",
-    "pos": "RB",
-    "nfl_team": "CAR"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "The Bengal King",
-    "manager": "permanentwaves",
     "player_id": 7600,
     "player_name": "Pat Freiermuth",
     "pos": "TE",
@@ -1114,10 +1084,30 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "The Bengal King",
     "manager": "permanentwaves",
+    "player_id": 7607,
+    "player_name": "Michael Carter",
+    "pos": "RB",
+    "nfl_team": "TEN"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "The Bengal King",
+    "manager": "permanentwaves",
     "player_id": 8121,
     "player_name": "Romeo Doubs",
     "pos": "WR",
-    "nfl_team": "GBP"
+    "nfl_team": "NEP"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "The Bengal King",
+    "manager": "permanentwaves",
+    "player_id": 8122,
+    "player_name": "Bam Knight",
+    "pos": "RB",
+    "nfl_team": "ARI"
   },
   {
     "league_id": "1213949859086729216",
@@ -1128,16 +1118,6 @@
     "player_name": "James Cook",
     "pos": "RB",
     "nfl_team": "BUF"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "The Bengal King",
-    "manager": "permanentwaves",
-    "player_id": 8143,
-    "player_name": "Jerome Ford",
-    "pos": "RB",
-    "nfl_team": "CLE"
   },
   {
     "league_id": "1213949859086729216",
@@ -1162,12 +1142,22 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Bountyhunters1",
-    "player_id": 11034,
-    "player_name": "Jalen Brooks",
-    "pos": "WR",
-    "nfl_team": "DAL"
+    "team_name": "The Bengal King",
+    "manager": "permanentwaves",
+    "player_id": 96,
+    "player_name": "Aaron Rodgers",
+    "pos": "QB",
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "The Bengal King",
+    "manager": "permanentwaves",
+    "player_id": 9753,
+    "player_name": "Zach Charbonnet",
+    "pos": "RB",
+    "nfl_team": "SEA"
   },
   {
     "league_id": "1213949859086729216",
@@ -1177,7 +1167,7 @@
     "player_id": 11557,
     "player_name": "Joe Milton",
     "pos": "QB",
-    "nfl_team": "DAL"
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1213949859086729216",
@@ -1217,7 +1207,7 @@
     "player_id": 11625,
     "player_name": "Adonai Mitchell",
     "pos": "WR",
-    "nfl_team": "IND"
+    "nfl_team": "NYJ"
   },
   {
     "league_id": "1213949859086729216",
@@ -1254,20 +1244,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": 4017,
-    "player_name": "Deshaun Watson",
-    "pos": "QB",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Bountyhunters1",
-    "player_id": 4068,
-    "player_name": "Mike Williams",
+    "player_id": 3200,
+    "player_name": "Sterling Shepard",
     "pos": "WR",
-    "nfl_team": "LAC"
+    "nfl_team": "NYJ"
   },
   {
     "league_id": "1213949859086729216",
@@ -1284,20 +1264,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": 4274,
-    "player_name": "David Moore",
-    "pos": "WR",
-    "nfl_team": "CAR"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Bountyhunters1",
     "player_id": 4950,
     "player_name": "Christian Kirk",
     "pos": "WR",
-    "nfl_team": "HOU"
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1213949859086729216",
@@ -1324,20 +1294,20 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": 5185,
-    "player_name": "Allen Lazard",
+    "player_id": 5096,
+    "player_name": "Ray-Ray McCloud",
     "pos": "WR",
-    "nfl_team": "NYJ"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": 5848,
-    "player_name": "Marquise Brown",
+    "player_id": 5185,
+    "player_name": "Allen Lazard",
     "pos": "WR",
-    "nfl_team": "KCC"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
@@ -1347,7 +1317,7 @@
     "player_id": 5857,
     "player_name": "Noah Fant",
     "pos": "TE",
-    "nfl_team": "SEA"
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1213949859086729216",
@@ -1358,6 +1328,16 @@
     "player_name": "Dawson Knox",
     "pos": "TE",
     "nfl_team": "BUF"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "Bountyhunters1",
+    "player_id": 5955,
+    "player_name": "Hunter Renfrow",
+    "pos": "WR",
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
@@ -1387,7 +1367,17 @@
     "player_id": 6819,
     "player_name": "Michael Pittman",
     "pos": "WR",
-    "nfl_team": "IND"
+    "nfl_team": "PIT"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "Bountyhunters1",
+    "player_id": 6828,
+    "player_name": "AJ Dillon",
+    "pos": "RB",
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1213949859086729216",
@@ -1397,7 +1387,7 @@
     "player_id": 6945,
     "player_name": "Antonio Gibson",
     "pos": "RB",
-    "nfl_team": "NEP"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
@@ -1414,10 +1404,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": 7610,
-    "player_name": "Trey Lance",
-    "pos": "QB",
-    "nfl_team": "LAC"
+    "player_id": 8123,
+    "player_name": "Hassan Haskins",
+    "pos": "RB",
+    "nfl_team": "CLE"
   },
   {
     "league_id": "1213949859086729216",
@@ -1427,17 +1417,37 @@
     "player_id": 8147,
     "player_name": "John Metchie",
     "pos": "WR",
-    "nfl_team": "HOU"
+    "nfl_team": "CAR"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": 8230,
-    "player_name": "Ty Chandler",
-    "pos": "RB",
-    "nfl_team": "MIN"
+    "player_id": 8180,
+    "player_name": "Jalen Nailor",
+    "pos": "WR",
+    "nfl_team": "LVR"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "Bountyhunters1",
+    "player_id": 8917,
+    "player_name": "KaVontae Turpin",
+    "pos": "WR",
+    "nfl_team": "DAL"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "TE University",
+    "manager": "jjray1997",
+    "player_id": 10218,
+    "player_name": "Xavier Hutchinson",
+    "pos": "WR",
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1213949859086729216",
@@ -1477,7 +1487,7 @@
     "player_id": 12504,
     "player_name": "Kaleb Johnson",
     "pos": "RB",
-    "nfl_team": "PIT"
+    "nfl_team": "GBP"
   },
   {
     "league_id": "1213949859086729216",
@@ -1517,7 +1527,7 @@
     "player_id": 1689,
     "player_name": "Adam Thielen",
     "pos": "WR",
-    "nfl_team": "CAR"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
@@ -1527,7 +1537,17 @@
     "player_id": 2374,
     "player_name": "Tyler Lockett",
     "pos": "WR",
-    "nfl_team": "TEN"
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "TE University",
+    "manager": "jjray1997",
+    "player_id": 4171,
+    "player_name": "Josh Reynolds",
+    "pos": "WR",
+    "nfl_team": "NYJ"
   },
   {
     "league_id": "1213949859086729216",
@@ -1547,7 +1567,7 @@
     "player_id": 5849,
     "player_name": "Kyler Murray",
     "pos": "QB",
-    "nfl_team": "ARI"
+    "nfl_team": "MIN"
   },
   {
     "league_id": "1213949859086729216",
@@ -1567,7 +1587,7 @@
     "player_id": 6149,
     "player_name": "Darius Slayton",
     "pos": "WR",
-    "nfl_team": "NYG"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
@@ -1584,10 +1604,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "TE University",
     "manager": "jjray1997",
-    "player_id": 6845,
-    "player_name": "Zack Moss",
-    "pos": "RB",
-    "nfl_team": "CIN"
+    "player_id": 6904,
+    "player_name": "Jalen Hurts",
+    "pos": "QB",
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1213949859086729216",
@@ -1598,16 +1618,6 @@
     "player_name": "Mac Jones",
     "pos": "QB",
     "nfl_team": "SFO"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "TE University",
-    "manager": "jjray1997",
-    "player_id": 7562,
-    "player_name": "Tutu Atwell",
-    "pos": "WR",
-    "nfl_team": "LAR"
   },
   {
     "league_id": "1213949859086729216",
@@ -1637,17 +1647,7 @@
     "player_id": 7596,
     "player_name": "Elijah Moore",
     "pos": "WR",
-    "nfl_team": "BUF"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "TE University",
-    "manager": "jjray1997",
-    "player_id": 7601,
-    "player_name": "Rondale Moore",
-    "pos": "WR",
-    "nfl_team": "MIN"
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1213949859086729216",
@@ -1722,12 +1722,42 @@
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
+    "team_name": "TE University",
+    "manager": "jjray1997",
+    "player_id": 9500,
+    "player_name": "Josh Downs",
+    "pos": "WR",
+    "nfl_team": "KCC"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Nervouselevator",
     "player_id": 10214,
     "player_name": "Davis Allen",
     "pos": "TE",
     "nfl_team": "LAR"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "Nervouselevator",
+    "player_id": 11157,
+    "player_name": "Brycen Tremayne",
+    "pos": "WR",
+    "nfl_team": "CAR"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "Nervouselevator",
+    "player_id": 11370,
+    "player_name": "Chris Brooks",
+    "pos": "RB",
+    "nfl_team": "GBP"
   },
   {
     "league_id": "1213949859086729216",
@@ -1754,10 +1784,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Nervouselevator",
-    "player_id": 11636,
-    "player_name": "Johnny Wilson",
+    "player_id": 11635,
+    "player_name": "Ladd McConkey",
     "pos": "WR",
-    "nfl_team": "PHI"
+    "nfl_team": "LAC"
   },
   {
     "league_id": "1213949859086729216",
@@ -1774,20 +1804,30 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Nervouselevator",
-    "player_id": 11655,
-    "player_name": "Tyrone Tracy",
+    "player_id": 12467,
+    "player_name": "Jordan James",
     "pos": "RB",
-    "nfl_team": "NYG"
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Nervouselevator",
-    "player_id": 1166,
-    "player_name": "Kirk Cousins",
-    "pos": "QB",
-    "nfl_team": "ATL"
+    "player_id": 12469,
+    "player_name": "Dylan Sampson",
+    "pos": "RB",
+    "nfl_team": "CLE"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "Nervouselevator",
+    "player_id": 12482,
+    "player_name": "Savion Williams",
+    "pos": "WR",
+    "nfl_team": "GBP"
   },
   {
     "league_id": "1213949859086729216",
@@ -1814,6 +1854,16 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Nervouselevator",
+    "player_id": 12634,
+    "player_name": "Jordan Watkins",
+    "pos": "WR",
+    "nfl_team": "SFO"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "Nervouselevator",
     "player_id": 12670,
     "player_name": "KeAndre Lambert-Smith",
     "pos": "WR",
@@ -1827,7 +1877,7 @@
     "player_id": 12738,
     "player_name": "Phil Mafah",
     "pos": "RB",
-    "nfl_team": "DAL"
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1213949859086729216",
@@ -1837,17 +1887,7 @@
     "player_id": 1426,
     "player_name": "DeAndre Hopkins",
     "pos": "WR",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Nervouselevator",
-    "player_id": 2216,
-    "player_name": "Mike Evans",
-    "pos": "WR",
-    "nfl_team": "TBB"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
@@ -1864,20 +1904,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Nervouselevator",
-    "player_id": 3294,
-    "player_name": "Dak Prescott",
-    "pos": "QB",
-    "nfl_team": "DAL"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Nervouselevator",
     "player_id": 4040,
     "player_name": "JuJu Smith-Schuster",
     "pos": "WR",
-    "nfl_team": "KCC"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
@@ -1897,17 +1927,7 @@
     "player_id": 4082,
     "player_name": "Curtis Samuel",
     "pos": "WR",
-    "nfl_team": "BUF"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Nervouselevator",
-    "player_id": 4199,
-    "player_name": "Aaron Jones",
-    "pos": "RB",
-    "nfl_team": "MIN"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
@@ -1917,57 +1937,17 @@
     "player_id": 4381,
     "player_name": "Taysom Hill",
     "pos": "TE",
-    "nfl_team": "NOS"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Nervouselevator",
-    "player_id": 4866,
-    "player_name": "Saquon Barkley",
-    "pos": "RB",
-    "nfl_team": "PHI"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Nervouselevator",
-    "player_id": 4892,
-    "player_name": "Baker Mayfield",
-    "pos": "QB",
-    "nfl_team": "TBB"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Nervouselevator",
-    "player_id": 6039,
-    "player_name": "Ty Johnson",
-    "pos": "RB",
-    "nfl_team": "BUF"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Nervouselevator",
-    "player_id": 6786,
-    "player_name": "CeeDee Lamb",
+    "player_id": 5970,
+    "player_name": "Greg Dortch",
     "pos": "WR",
-    "nfl_team": "DAL"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "Nervouselevator",
-    "player_id": 6806,
-    "player_name": "J.K. Dobbins",
-    "pos": "RB",
-    "nfl_team": "LAC"
+    "nfl_team": "BUF"
   },
   {
     "league_id": "1213949859086729216",
@@ -1987,27 +1967,87 @@
     "player_id": 7528,
     "player_name": "Najee Harris",
     "pos": "RB",
-    "nfl_team": "LAC"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "Nervouselevator",
-    "player_id": 9508,
-    "player_name": "Tyjae Spears",
+    "player_id": 7537,
+    "player_name": "Jaret Patterson",
     "pos": "RB",
-    "nfl_team": "TEN"
+    "nfl_team": "DEN"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "Nervouselevator",
+    "player_id": 7564,
+    "player_name": "Ja'Marr Chase",
+    "pos": "WR",
+    "nfl_team": "CIN"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "Nervouselevator",
+    "player_id": 8143,
+    "player_name": "Jerome Ford",
+    "pos": "RB",
+    "nfl_team": "ARI"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "Nervouselevator",
+    "player_id": 8208,
+    "player_name": "Tyler Badie",
+    "pos": "RB",
+    "nfl_team": "DEN"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "Nervouselevator",
+    "player_id": 9479,
+    "player_name": "Darnell Washington",
+    "pos": "TE",
+    "nfl_team": "PIT"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "Nervouselevator",
+    "player_id": 9502,
+    "player_name": "Tank Dell",
+    "pos": "WR",
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "SeaTownDawg",
-    "player_id": 10222,
-    "player_name": "Jayden Reed",
+    "player_id": 10232,
+    "player_name": "Michael Wilson",
     "pos": "WR",
-    "nfl_team": "GBP"
+    "nfl_team": "ARI"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "SeaTownDawg",
+    "player_id": 11068,
+    "player_name": "Mitchell Tinsley",
+    "pos": "WR",
+    "nfl_team": "CIN"
   },
   {
     "league_id": "1213949859086729216",
@@ -2024,16 +2064,6 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "SeaTownDawg",
-    "player_id": 11579,
-    "player_name": "Audric Estime",
-    "pos": "RB",
-    "nfl_team": "DEN"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "SeaTownDawg",
     "player_id": 11627,
     "player_name": "Troy Franklin",
     "pos": "WR",
@@ -2044,60 +2074,20 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "SeaTownDawg",
-    "player_id": 11628,
-    "player_name": "Marvin Harrison Jr.",
+    "player_id": 11629,
+    "player_name": "Devontez Walker",
     "pos": "WR",
-    "nfl_team": "ARI"
+    "nfl_team": "BAL"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "SeaTownDawg",
-    "player_id": 11640,
-    "player_name": "Jermaine Burton",
+    "player_id": 12503,
+    "player_name": "Isaiah Bond",
     "pos": "WR",
-    "nfl_team": "CIN"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "SeaTownDawg",
-    "player_id": 12472,
-    "player_name": "Raheim Sanders",
-    "pos": "RB",
-    "nfl_team": "LAC"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "SeaTownDawg",
-    "player_id": 12476,
-    "player_name": "Devin Neal",
-    "pos": "RB",
-    "nfl_team": "NOS"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "SeaTownDawg",
-    "player_id": 12487,
-    "player_name": "Terrance Ferguson",
-    "pos": "TE",
-    "nfl_team": "LAR"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "SeaTownDawg",
-    "player_id": 12519,
-    "player_name": "Luther Burden",
-    "pos": "WR",
-    "nfl_team": "CHI"
+    "nfl_team": "CLE"
   },
   {
     "league_id": "1213949859086729216",
@@ -2124,6 +2114,16 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "SeaTownDawg",
+    "player_id": 12542,
+    "player_name": "Efton Chism",
+    "pos": "WR",
+    "nfl_team": "NEP"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "SeaTownDawg",
     "player_id": 12544,
     "player_name": "LeQuint Allen",
     "pos": "RB",
@@ -2134,40 +2134,90 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "SeaTownDawg",
-    "player_id": 12634,
-    "player_name": "Jordan Watkins",
-    "pos": "WR",
-    "nfl_team": "SFO"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "SeaTownDawg",
     "player_id": 1339,
     "player_name": "Zach Ertz",
     "pos": "TE",
-    "nfl_team": "WAS"
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "SeaTownDawg",
-    "player_id": 2306,
-    "player_name": "Jameis Winston",
-    "pos": "QB",
-    "nfl_team": "NYG"
+    "player_id": 2133,
+    "player_name": "Davante Adams",
+    "pos": "WR",
+    "nfl_team": "LAR"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "SeaTownDawg",
-    "player_id": 5854,
-    "player_name": "Drew Lock",
+    "player_id": 3257,
+    "player_name": "Jacoby Brissett",
     "pos": "QB",
-    "nfl_team": "SEA"
+    "nfl_team": "BAL"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "SeaTownDawg",
+    "player_id": 4144,
+    "player_name": "Jonnu Smith",
+    "pos": "TE",
+    "nfl_team": "GBP"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "SeaTownDawg",
+    "player_id": 4993,
+    "player_name": "Mike Gesicki",
+    "pos": "TE",
+    "nfl_team": "CIN"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "SeaTownDawg",
+    "player_id": 5967,
+    "player_name": "Tony Pollard",
+    "pos": "RB",
+    "nfl_team": "TEN"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "SeaTownDawg",
+    "player_id": 6801,
+    "player_name": "Tee Higgins",
+    "pos": "WR",
+    "nfl_team": "CIN"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "SeaTownDawg",
+    "player_id": 6865,
+    "player_name": "Colby Parkinson",
+    "pos": "TE",
+    "nfl_team": "LAR"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "SeaTownDawg",
+    "player_id": 7049,
+    "player_name": "Jauan Jennings",
+    "pos": "WR",
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
@@ -2184,30 +2234,40 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "SeaTownDawg",
-    "player_id": 7587,
-    "player_name": "Dyami Brown",
-    "pos": "WR",
-    "nfl_team": "JAC"
+    "player_id": 7585,
+    "player_name": "Davis Mills",
+    "pos": "QB",
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "SeaTownDawg",
-    "player_id": 7670,
-    "player_name": "Joshua Palmer",
-    "pos": "WR",
-    "nfl_team": "BUF"
+    "player_id": 8136,
+    "player_name": "Rachaad White",
+    "pos": "RB",
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "SeaTownDawg",
-    "player_id": 8134,
-    "player_name": "Khalil Shakir",
+    "player_id": 8144,
+    "player_name": "Chris Olave",
     "pos": "WR",
-    "nfl_team": "BUF"
+    "nfl_team": "NOS"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "SeaTownDawg",
+    "player_id": 8151,
+    "player_name": "Kenneth Walker III",
+    "pos": "RB",
+    "nfl_team": "KCC"
   },
   {
     "league_id": "1213949859086729216",
@@ -2224,20 +2284,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "SeaTownDawg",
-    "player_id": 9228,
-    "player_name": "Bryce Young",
-    "pos": "QB",
-    "nfl_team": "CAR"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "SeaTownDawg",
-    "player_id": 9482,
-    "player_name": "Michael Mayer",
-    "pos": "TE",
-    "nfl_team": "LVR"
+    "player_id": 8800,
+    "player_name": "Malik Davis",
+    "pos": "RB",
+    "nfl_team": "DAL"
   },
   {
     "league_id": "1213949859086729216",
@@ -2248,6 +2298,16 @@
     "player_name": "Jaxon Smith-Njigba",
     "pos": "WR",
     "nfl_team": "SEA"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "SeaTownDawg",
+    "player_id": 9508,
+    "player_name": "Tyjae Spears",
+    "pos": "RB",
+    "nfl_team": "TEN"
   },
   {
     "league_id": "1213949859086729216",
@@ -2268,16 +2328,6 @@
     "player_name": "C.J. Stroud",
     "pos": "QB",
     "nfl_team": "HOU"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "SeaTownDawg",
-    "player_id": 9999,
-    "player_name": "Will Levis",
-    "pos": "QB",
-    "nfl_team": "TEN"
   },
   {
     "league_id": "1213949859086729216",
@@ -2344,16 +2394,6 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "davidtaylor13",
-    "player_id": 11621,
-    "player_name": "Brenden Rice",
-    "pos": "WR",
-    "nfl_team": "LAC"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "davidtaylor13",
     "player_id": 11631,
     "player_name": "Brian Thomas Jr.",
     "pos": "WR",
@@ -2387,7 +2427,7 @@
     "player_id": 12500,
     "player_name": "Quinn Ewers",
     "pos": "QB",
-    "nfl_team": "MIA"
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1213949859086729216",
@@ -2407,7 +2447,7 @@
     "player_id": 12523,
     "player_name": "Jimmy Horn",
     "pos": "WR",
-    "nfl_team": "CAR"
+    "nfl_team": "CLE"
   },
   {
     "league_id": "1213949859086729216",
@@ -2427,7 +2467,7 @@
     "player_id": 6151,
     "player_name": "Miles Sanders",
     "pos": "RB",
-    "nfl_team": "DAL"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
@@ -2457,7 +2497,7 @@
     "player_id": 7543,
     "player_name": "Travis Etienne",
     "pos": "RB",
-    "nfl_team": "JAC"
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1213949859086729216",
@@ -2467,7 +2507,7 @@
     "player_id": 8125,
     "player_name": "Calvin Austin III",
     "pos": "WR",
-    "nfl_team": "PIT"
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1213949859086729216",
@@ -2507,7 +2547,7 @@
     "player_id": 8160,
     "player_name": "Kenny Pickett",
     "pos": "QB",
-    "nfl_team": "CLE"
+    "nfl_team": "CAR"
   },
   {
     "league_id": "1213949859086729216",
@@ -2517,7 +2557,17 @@
     "player_id": 9225,
     "player_name": "Tank Bigsby",
     "pos": "RB",
-    "nfl_team": "JAC"
+    "nfl_team": "PHI"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "davidtaylor13",
+    "player_id": 9497,
+    "player_name": "Jalin Hyatt",
+    "pos": "WR",
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1213949859086729216",
@@ -2527,7 +2577,7 @@
     "player_id": 9504,
     "player_name": "Kayshon Boutte",
     "pos": "WR",
-    "nfl_team": "NEP"
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1213949859086729216",
@@ -2547,27 +2597,7 @@
     "player_id": 9757,
     "player_name": "Kendre Miller",
     "pos": "RB",
-    "nfl_team": "NOS"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "westhemess9",
-    "player_id": 10232,
-    "player_name": "Michael Wilson",
-    "pos": "WR",
-    "nfl_team": "ARI"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "westhemess9",
-    "player_id": 10235,
-    "player_name": "Roschon Johnson",
-    "pos": "RB",
-    "nfl_team": "CHI"
+    "nfl_team": "DAL"
   },
   {
     "league_id": "1213949859086729216",
@@ -2577,7 +2607,7 @@
     "player_id": 10444,
     "player_name": "Cedric Tillman",
     "pos": "WR",
-    "nfl_team": "CLE"
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1213949859086729216",
@@ -2604,6 +2634,16 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "westhemess9",
+    "player_id": 11600,
+    "player_name": "Ja'Tavion Sanders",
+    "pos": "TE",
+    "nfl_team": "CAR"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "westhemess9",
     "player_id": 11618,
     "player_name": "Jalen McMillan",
     "pos": "WR",
@@ -2614,10 +2654,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "westhemess9",
-    "player_id": 11626,
-    "player_name": "Xavier Legette",
+    "player_id": 11628,
+    "player_name": "Marvin Harrison Jr.",
     "pos": "WR",
-    "nfl_team": "CAR"
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1213949859086729216",
@@ -2654,10 +2694,30 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "westhemess9",
+    "player_id": 12476,
+    "player_name": "Devin Neal",
+    "pos": "RB",
+    "nfl_team": "WAS"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "westhemess9",
     "player_id": 12493,
     "player_name": "Oronde Gadsden",
     "pos": "TE",
     "nfl_team": "LAC"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "westhemess9",
+    "player_id": 12512,
+    "player_name": "Quinshon Judkins",
+    "pos": "RB",
+    "nfl_team": "CLE"
   },
   {
     "league_id": "1213949859086729216",
@@ -2684,30 +2744,20 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "westhemess9",
-    "player_id": 3198,
-    "player_name": "Derrick Henry",
-    "pos": "RB",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "westhemess9",
     "player_id": 3321,
     "player_name": "Tyreek Hill",
     "pos": "WR",
-    "nfl_team": "MIA"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "westhemess9",
-    "player_id": 4039,
-    "player_name": "Cooper Kupp",
-    "pos": "WR",
-    "nfl_team": "SEA"
+    "player_id": 4017,
+    "player_name": "Deshaun Watson",
+    "pos": "QB",
+    "nfl_team": "CLE"
   },
   {
     "league_id": "1213949859086729216",
@@ -2724,30 +2774,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "westhemess9",
-    "player_id": 4993,
-    "player_name": "Mike Gesicki",
-    "pos": "TE",
-    "nfl_team": "CIN"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "westhemess9",
     "player_id": 5844,
     "player_name": "T.J. Hockenson",
     "pos": "TE",
     "nfl_team": "MIN"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "westhemess9",
-    "player_id": 5859,
-    "player_name": "A.J. Brown",
-    "pos": "WR",
-    "nfl_team": "PHI"
   },
   {
     "league_id": "1213949859086729216",
@@ -2764,10 +2794,30 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "westhemess9",
-    "player_id": 6801,
-    "player_name": "Tee Higgins",
+    "player_id": 6271,
+    "player_name": "Olamide Zaccheaus",
     "pos": "WR",
-    "nfl_team": "CIN"
+    "nfl_team": "ATL"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "westhemess9",
+    "player_id": 6920,
+    "player_name": "Isaiah Hodgins",
+    "pos": "WR",
+    "nfl_team": "PIT"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "westhemess9",
+    "player_id": 7571,
+    "player_name": "Rashod Bateman",
+    "pos": "WR",
+    "nfl_team": "BAL"
   },
   {
     "league_id": "1213949859086729216",
@@ -2787,7 +2837,7 @@
     "player_id": 8126,
     "player_name": "Wan'Dale Robinson",
     "pos": "WR",
-    "nfl_team": "NYG"
+    "nfl_team": "TEN"
   },
   {
     "league_id": "1213949859086729216",
@@ -2807,7 +2857,7 @@
     "player_id": 8676,
     "player_name": "Rashid Shaheed",
     "pos": "WR",
-    "nfl_team": "NOS"
+    "nfl_team": "SEA"
   },
   {
     "league_id": "1213949859086729216",
@@ -2894,6 +2944,26 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "michaelpagano",
+    "player_id": 12473,
+    "player_name": "Mitchell Evans",
+    "pos": "TE",
+    "nfl_team": "CAR"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "michaelpagano",
+    "player_id": 12481,
+    "player_name": "Cam Skattebo",
+    "pos": "RB",
+    "nfl_team": "NYG"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "michaelpagano",
     "player_id": 12517,
     "player_name": "Colston Loveland",
     "pos": "TE",
@@ -2908,16 +2978,6 @@
     "player_name": "Trevor Etienne",
     "pos": "RB",
     "nfl_team": "CAR"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "michaelpagano",
-    "player_id": 12539,
-    "player_name": "Arian Smith",
-    "pos": "WR",
-    "nfl_team": "NYJ"
   },
   {
     "league_id": "1213949859086729216",
@@ -2954,10 +3014,30 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "michaelpagano",
+    "player_id": 12775,
+    "player_name": "Max Brosmer",
+    "pos": "QB",
+    "nfl_team": "MIN"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "michaelpagano",
+    "player_id": 2505,
+    "player_name": "Darren Waller",
+    "pos": "TE",
+    "nfl_team": "CAR"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "michaelpagano",
     "player_id": 4018,
     "player_name": "Joe Mixon",
     "pos": "RB",
-    "nfl_team": "HOU"
+    "nfl_team": "SEA"
   },
   {
     "league_id": "1213949859086729216",
@@ -2974,6 +3054,16 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "michaelpagano",
+    "player_id": 4039,
+    "player_name": "Cooper Kupp",
+    "pos": "WR",
+    "nfl_team": "SEA"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "michaelpagano",
     "player_id": 4046,
     "player_name": "Patrick Mahomes",
     "pos": "QB",
@@ -2984,30 +3074,10 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "michaelpagano",
-    "player_id": 5892,
-    "player_name": "David Montgomery",
-    "pos": "RB",
-    "nfl_team": "DET"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "michaelpagano",
-    "player_id": 5937,
-    "player_name": "Diontae Johnson",
-    "pos": "WR",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "michaelpagano",
     "player_id": 5947,
     "player_name": "Jakobi Meyers",
     "pos": "WR",
-    "nfl_team": "LVR"
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1213949859086729216",
@@ -3027,17 +3097,7 @@
     "player_id": 7090,
     "player_name": "Darnell Mooney",
     "pos": "WR",
-    "nfl_team": "ATL"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "michaelpagano",
-    "player_id": 7561,
-    "player_name": "Elijah Mitchell",
-    "pos": "RB",
-    "nfl_team": "KCC"
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1213949859086729216",
@@ -3067,7 +3127,7 @@
     "player_id": 8117,
     "player_name": "Jalen Tolbert",
     "pos": "WR",
-    "nfl_team": "DAL"
+    "nfl_team": "MIA"
   },
   {
     "league_id": "1213949859086729216",
@@ -3077,7 +3137,7 @@
     "player_id": 8119,
     "player_name": "Jahan Dotson",
     "pos": "WR",
-    "nfl_team": "PHI"
+    "nfl_team": "ATL"
   },
   {
     "league_id": "1213949859086729216",
@@ -3087,7 +3147,17 @@
     "player_id": 8154,
     "player_name": "Brian Robinson",
     "pos": "RB",
-    "nfl_team": "WAS"
+    "nfl_team": "ATL"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "michaelpagano",
+    "player_id": 8188,
+    "player_name": "Tyquan Thornton",
+    "pos": "WR",
+    "nfl_team": "KCC"
   },
   {
     "league_id": "1213949859086729216",
@@ -3097,7 +3167,7 @@
     "player_id": 8205,
     "player_name": "Isiah Pacheco",
     "pos": "RB",
-    "nfl_team": "KCC"
+    "nfl_team": "DET"
   },
   {
     "league_id": "1213949859086729216",
@@ -3114,50 +3184,20 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "michaelpagano",
-    "player_id": 96,
-    "player_name": "Aaron Rodgers",
-    "pos": "QB",
-    "nfl_team": "NYJ"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "DocBock",
-    "player_id": 10226,
-    "player_name": "Andrei Iosivas",
-    "pos": "WR",
-    "nfl_team": "CIN"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "DocBock",
-    "player_id": 10866,
-    "player_name": "Aidan O'Connell",
-    "pos": "QB",
-    "nfl_team": "LVR"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "DocBock",
-    "player_id": 11199,
-    "player_name": "Emari Demercado",
+    "player_id": 9511,
+    "player_name": "Keaton Mitchell",
     "pos": "RB",
-    "nfl_team": "ARI"
+    "nfl_team": "LAC"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "DocBock",
-    "player_id": 11435,
-    "player_name": "Emanuel Wilson",
-    "pos": "RB",
-    "nfl_team": "GBP"
+    "player_id": 11256,
+    "player_name": "Tyson Bagent",
+    "pos": "QB",
+    "nfl_team": "CHI"
   },
   {
     "league_id": "1213949859086729216",
@@ -3167,7 +3207,17 @@
     "player_id": 11565,
     "player_name": "J.J. McCarthy",
     "pos": "QB",
-    "nfl_team": "MIN"
+    "nfl_team": "NYG"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "DocBock",
+    "player_id": 11579,
+    "player_name": "Audric Estime",
+    "pos": "RB",
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1213949859086729216",
@@ -3184,10 +3234,20 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "DocBock",
-    "player_id": 12455,
-    "player_name": "Brashard Smith",
+    "player_id": 11655,
+    "player_name": "Tyrone Tracy",
     "pos": "RB",
-    "nfl_team": "KCC"
+    "nfl_team": "NYG"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "DocBock",
+    "player_id": 11783,
+    "player_name": "Ryan Flournoy",
+    "pos": "WR",
+    "nfl_team": "DAL"
   },
   {
     "league_id": "1213949859086729216",
@@ -3197,37 +3257,17 @@
     "player_id": 12462,
     "player_name": "Damien Martinez",
     "pos": "RB",
-    "nfl_team": "SEA"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "DocBock",
-    "player_id": 12470,
-    "player_name": "Riley Leonard",
-    "pos": "QB",
-    "nfl_team": "IND"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "DocBock",
-    "player_id": 12481,
-    "player_name": "Cam Skattebo",
-    "pos": "RB",
-    "nfl_team": "NYG"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "DocBock",
-    "player_id": 12498,
-    "player_name": "Mason Taylor",
-    "pos": "TE",
-    "nfl_team": "NYJ"
+    "player_id": 12485,
+    "player_name": "Tez Johnson",
+    "pos": "WR",
+    "nfl_team": "TBB"
   },
   {
     "league_id": "1213949859086729216",
@@ -3254,16 +3294,6 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "DocBock",
-    "player_id": 12530,
-    "player_name": "Travis Hunter",
-    "pos": "WR",
-    "nfl_team": "JAC"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "DocBock",
     "player_id": 12534,
     "player_name": "Kyle Monangai",
     "pos": "RB",
@@ -3274,20 +3304,60 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "DocBock",
-    "player_id": 19,
-    "player_name": "Joe Flacco",
+    "player_id": 2307,
+    "player_name": "Marcus Mariota",
     "pos": "QB",
-    "nfl_team": "CLE"
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "DocBock",
-    "player_id": 3976,
-    "player_name": "Mitchell Trubisky",
+    "player_id": 3198,
+    "player_name": "Derrick Henry",
+    "pos": "RB",
+    "nfl_team": "BAL"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "DocBock",
+    "player_id": 331,
+    "player_name": "Philip Rivers",
     "pos": "QB",
-    "nfl_team": "BUF"
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "DocBock",
+    "player_id": 4033,
+    "player_name": "David Njoku",
+    "pos": "TE",
+    "nfl_team": "LAC"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "DocBock",
+    "player_id": 4034,
+    "player_name": "Christian McCaffrey",
+    "pos": "RB",
+    "nfl_team": "SFO"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "DocBock",
+    "player_id": 4866,
+    "player_name": "Saquon Barkley",
+    "pos": "RB",
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1213949859086729216",
@@ -3314,40 +3384,50 @@
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "DocBock",
+    "player_id": 5848,
+    "player_name": "Marquise Brown",
+    "pos": "WR",
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "DocBock",
+    "player_id": 5859,
+    "player_name": "A.J. Brown",
+    "pos": "WR",
+    "nfl_team": "NEP"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "DocBock",
     "player_id": 5870,
     "player_name": "Daniel Jones",
     "pos": "QB",
-    "nfl_team": "IND"
+    "nfl_team": "ATL"
   },
   {
     "league_id": "1213949859086729216",
     "league_name": "In Memory of Tebowing",
     "team_name": "",
     "manager": "DocBock",
-    "player_id": 6111,
-    "player_name": "Jake Browning",
-    "pos": "QB",
-    "nfl_team": "CIN"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "DocBock",
-    "player_id": 7571,
-    "player_name": "Rashod Bateman",
-    "pos": "WR",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "DocBock",
-    "player_id": 7608,
-    "player_name": "Khalil Herbert",
+    "player_id": 6806,
+    "player_name": "J.K. Dobbins",
     "pos": "RB",
-    "nfl_team": "IND"
+    "nfl_team": "JAC"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "DocBock",
+    "player_id": 7021,
+    "player_name": "Rico Dowdle",
+    "pos": "RB",
+    "nfl_team": "PIT"
   },
   {
     "league_id": "1213949859086729216",
@@ -3357,7 +3437,17 @@
     "player_id": 8132,
     "player_name": "Tyler Allgeier",
     "pos": "RB",
-    "nfl_team": "ATL"
+    "nfl_team": "ARI"
+  },
+  {
+    "league_id": "1213949859086729216",
+    "league_name": "In Memory of Tebowing",
+    "team_name": "",
+    "manager": "DocBock",
+    "player_id": 8148,
+    "player_name": "Jameson Williams",
+    "pos": "WR",
+    "nfl_team": "DET"
   },
   {
     "league_id": "1213949859086729216",
@@ -3367,7 +3457,7 @@
     "player_id": 8161,
     "player_name": "Malik Willis",
     "pos": "QB",
-    "nfl_team": "GBP"
+    "nfl_team": "MIA"
   },
   {
     "league_id": "1213949859086729216",
@@ -3388,15 +3478,5 @@
     "player_name": "Puka Nacua",
     "pos": "WR",
     "nfl_team": "LAR"
-  },
-  {
-    "league_id": "1213949859086729216",
-    "league_name": "In Memory of Tebowing",
-    "team_name": "",
-    "manager": "DocBock",
-    "player_id": 9753,
-    "player_name": "Zach Charbonnet",
-    "pos": "RB",
-    "nfl_team": "SEA"
   }
 ]
