@@ -4,20 +4,10 @@
     "league_name": "Just Keep Swiming",
     "team_name": "BETTER THAN GOODELL",
     "manager": "CaseyFF",
-    "player_id": 11571,
-    "player_name": "Isaiah Davis",
-    "pos": "RB",
-    "nfl_team": "NYJ"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "BETTER THAN GOODELL",
-    "manager": "CaseyFF",
-    "player_id": 11583,
-    "player_name": "Jonathon Brooks",
-    "pos": "RB",
-    "nfl_team": "CAR"
+    "player_id": 10232,
+    "player_name": "Michael Wilson",
+    "pos": "WR",
+    "nfl_team": "ARI"
   },
   {
     "league_id": "1180631019983241216",
@@ -34,40 +24,50 @@
     "league_name": "Just Keep Swiming",
     "team_name": "BETTER THAN GOODELL",
     "manager": "CaseyFF",
-    "player_id": 1234,
-    "player_name": "Russell Wilson",
+    "player_id": 1373,
+    "player_name": "Geno Smith",
     "pos": "QB",
-    "nfl_team": "NYG"
+    "nfl_team": "NYJ"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "BETTER THAN GOODELL",
     "manager": "CaseyFF",
-    "player_id": 2359,
-    "player_name": "Ameer Abdullah",
-    "pos": "RB",
-    "nfl_team": "LVR"
+    "player_id": 2216,
+    "player_name": "Mike Evans",
+    "pos": "WR",
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "BETTER THAN GOODELL",
     "manager": "CaseyFF",
-    "player_id": 4035,
-    "player_name": "Alvin Kamara",
-    "pos": "RB",
-    "nfl_team": "NOS"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "BETTER THAN GOODELL",
-    "manager": "CaseyFF",
-    "player_id": 421,
-    "player_name": "Matthew Stafford",
+    "player_id": 3294,
+    "player_name": "Dak Prescott",
     "pos": "QB",
-    "nfl_team": "LAR"
+    "nfl_team": "DAL"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "BETTER THAN GOODELL",
+    "manager": "CaseyFF",
+    "player_id": 4034,
+    "player_name": "Christian McCaffrey",
+    "pos": "RB",
+    "nfl_team": "SFO"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "BETTER THAN GOODELL",
+    "manager": "CaseyFF",
+    "player_id": 5001,
+    "player_name": "Dalton Schultz",
+    "pos": "TE",
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1180631019983241216",
@@ -77,77 +77,77 @@
     "player_id": 5859,
     "player_name": "A.J. Brown",
     "pos": "WR",
-    "nfl_team": "PHI"
+    "nfl_team": "NEP"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "BETTER THAN GOODELL",
     "manager": "CaseyFF",
-    "player_id": 6770,
-    "player_name": "Joe Burrow",
+    "player_id": 5870,
+    "player_name": "Daniel Jones",
     "pos": "QB",
-    "nfl_team": "CIN"
+    "nfl_team": "ATL"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "BETTER THAN GOODELL",
     "manager": "CaseyFF",
-    "player_id": 7526,
-    "player_name": "Jaylen Waddle",
-    "pos": "WR",
-    "nfl_team": "MIA"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "BETTER THAN GOODELL",
-    "manager": "CaseyFF",
-    "player_id": 7600,
-    "player_name": "Pat Freiermuth",
+    "player_id": 6865,
+    "player_name": "Colby Parkinson",
     "pos": "TE",
-    "nfl_team": "PIT"
+    "nfl_team": "LAR"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "BETTER THAN GOODELL",
     "manager": "CaseyFF",
-    "player_id": 7828,
-    "player_name": "Noah Gray",
-    "pos": "TE",
-    "nfl_team": "KCC"
+    "player_id": 7527,
+    "player_name": "Mac Jones",
+    "pos": "QB",
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "BETTER THAN GOODELL",
     "manager": "CaseyFF",
-    "player_id": 8134,
-    "player_name": "Khalil Shakir",
-    "pos": "WR",
-    "nfl_team": "BUF"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "BETTER THAN GOODELL",
-    "manager": "CaseyFF",
-    "player_id": 8143,
-    "player_name": "Jerome Ford",
+    "player_id": 7567,
+    "player_name": "Kenneth Gainwell",
     "pos": "RB",
-    "nfl_team": "CLE"
+    "nfl_team": "TBB"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "BETTER THAN GOODELL",
     "manager": "CaseyFF",
-    "player_id": 8159,
-    "player_name": "Desmond Ridder",
-    "pos": "QB",
-    "nfl_team": "LVR"
+    "player_id": 7607,
+    "player_name": "Michael Carter",
+    "pos": "RB",
+    "nfl_team": "TEN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "BETTER THAN GOODELL",
+    "manager": "CaseyFF",
+    "player_id": 8154,
+    "player_name": "Brian Robinson",
+    "pos": "RB",
+    "nfl_team": "ATL"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "BETTER THAN GOODELL",
+    "manager": "CaseyFF",
+    "player_id": 8228,
+    "player_name": "Jaylen Warren",
+    "pos": "RB",
+    "nfl_team": "PIT"
   },
   {
     "league_id": "1180631019983241216",
@@ -164,20 +164,20 @@
     "league_name": "Just Keep Swiming",
     "team_name": "BETTER THAN GOODELL",
     "manager": "CaseyFF",
-    "player_id": 9493,
-    "player_name": "Puka Nacua",
-    "pos": "WR",
-    "nfl_team": "LAR"
+    "player_id": 9484,
+    "player_name": "Tucker Kraft",
+    "pos": "TE",
+    "nfl_team": "GBP"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "BETTER THAN GOODELL",
     "manager": "CaseyFF",
-    "player_id": 9508,
-    "player_name": "Tyjae Spears",
-    "pos": "RB",
-    "nfl_team": "TEN"
+    "player_id": 9493,
+    "player_name": "Puka Nacua",
+    "pos": "WR",
+    "nfl_team": "LAR"
   },
   {
     "league_id": "1180631019983241216",
@@ -188,6 +188,36 @@
     "player_name": "Bo Nix",
     "pos": "QB",
     "nfl_team": "DEN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 11586,
+    "player_name": "Blake Corum",
+    "pos": "RB",
+    "nfl_team": "LAR"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 11597,
+    "player_name": "Theo Johnson",
+    "pos": "TE",
+    "nfl_team": "NYG"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 11625,
+    "player_name": "Adonai Mitchell",
+    "pos": "WR",
+    "nfl_team": "NYJ"
   },
   {
     "league_id": "1180631019983241216",
@@ -224,86 +254,206 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "Smalls82",
-    "player_id": 19,
-    "player_name": "Joe Flacco",
-    "pos": "QB",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
-    "player_id": 4199,
-    "player_name": "Aaron Jones",
-    "pos": "RB",
-    "nfl_team": "MIN"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
-    "player_id": 6786,
-    "player_name": "CeeDee Lamb",
-    "pos": "WR",
-    "nfl_team": "DAL"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
-    "player_id": 6804,
-    "player_name": "Jordan Love",
-    "pos": "QB",
-    "nfl_team": "GBP"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
-    "player_id": 6806,
-    "player_name": "J.K. Dobbins",
-    "pos": "RB",
-    "nfl_team": "LAC"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
-    "player_id": 7527,
-    "player_name": "Mac Jones",
-    "pos": "QB",
-    "nfl_team": "SFO"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
-    "player_id": 7553,
-    "player_name": "Kyle Pitts",
+    "player_id": 12518,
+    "player_name": "Tyler Warren",
     "pos": "TE",
+    "nfl_team": "IND"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 12545,
+    "player_name": "Tyler Shough",
+    "pos": "QB",
+    "nfl_team": "NOS"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 6149,
+    "player_name": "Darius Slayton",
+    "pos": "WR",
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 6790,
+    "player_name": "D'Andre Swift",
+    "pos": "RB",
+    "nfl_team": "CHI"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 6813,
+    "player_name": "Jonathan Taylor",
+    "pos": "RB",
+    "nfl_team": "IND"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 6819,
+    "player_name": "Michael Pittman",
+    "pos": "WR",
+    "nfl_team": "PIT"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 7523,
+    "player_name": "Trevor Lawrence",
+    "pos": "QB",
+    "nfl_team": "JAC"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 7543,
+    "player_name": "Travis Etienne",
+    "pos": "RB",
+    "nfl_team": "NOS"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 7564,
+    "player_name": "Ja'Marr Chase",
+    "pos": "WR",
+    "nfl_team": "CIN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 8131,
+    "player_name": "Isaiah Likely",
+    "pos": "TE",
+    "nfl_team": "NYG"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "Smalls82",
+    "player_id": 9509,
+    "player_name": "Bijan Robinson",
+    "pos": "RB",
     "nfl_team": "ATL"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
-    "player_id": 7588,
-    "player_name": "Javonte Williams",
+    "team_name": "Golden Showers",
+    "manager": "niravr0623",
+    "player_id": 10219,
+    "player_name": "Chris Rodriguez",
     "pos": "RB",
-    "nfl_team": "DAL"
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
+    "team_name": "Golden Showers",
+    "manager": "niravr0623",
+    "player_id": 11628,
+    "player_name": "Marvin Harrison Jr.",
+    "pos": "WR",
+    "nfl_team": "HOU"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Golden Showers",
+    "manager": "niravr0623",
+    "player_id": 11646,
+    "player_name": "Jalen Coker",
+    "pos": "WR",
+    "nfl_team": "CAR"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Golden Showers",
+    "manager": "niravr0623",
+    "player_id": 12485,
+    "player_name": "Tez Johnson",
+    "pos": "WR",
+    "nfl_team": "TBB"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Golden Showers",
+    "manager": "niravr0623",
+    "player_id": 12492,
+    "player_name": "Pat Bryant",
+    "pos": "WR",
+    "nfl_team": "DEN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Golden Showers",
+    "manager": "niravr0623",
+    "player_id": 12493,
+    "player_name": "Oronde Gadsden",
+    "pos": "TE",
+    "nfl_team": "LAC"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Golden Showers",
+    "manager": "niravr0623",
+    "player_id": 12497,
+    "player_name": "Tory Horton",
+    "pos": "WR",
+    "nfl_team": "SEA"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Golden Showers",
+    "manager": "niravr0623",
+    "player_id": 12508,
+    "player_name": "Jaxson Dart",
+    "pos": "QB",
+    "nfl_team": "NYG"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Golden Showers",
+    "manager": "niravr0623",
+    "player_id": 12534,
+    "player_name": "Kyle Monangai",
+    "pos": "RB",
+    "nfl_team": "CHI"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Golden Showers",
+    "manager": "niravr0623",
     "player_id": 7594,
     "player_name": "Chuba Hubbard",
     "pos": "RB",
@@ -312,177 +462,27 @@
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
-    "player_id": 7596,
-    "player_name": "Elijah Moore",
-    "pos": "WR",
-    "nfl_team": "BUF"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
-    "player_id": 8146,
-    "player_name": "Garrett Wilson",
-    "pos": "WR",
-    "nfl_team": "NYJ"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
-    "player_id": 8408,
-    "player_name": "Jordan Mason",
-    "pos": "RB",
-    "nfl_team": "MIN"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
-    "player_id": 9229,
-    "player_name": "Anthony Richardson",
-    "pos": "QB",
-    "nfl_team": "IND"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "Smalls82",
-    "player_id": 9504,
-    "player_name": "Kayshon Boutte",
-    "pos": "WR",
-    "nfl_team": "NEP"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
-    "manager": "niravr0623",
-    "player_id": 10866,
-    "player_name": "Aidan O'Connell",
-    "pos": "QB",
-    "nfl_team": "LVR"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
-    "manager": "niravr0623",
-    "player_id": 11630,
-    "player_name": "Roman Wilson",
-    "pos": "WR",
-    "nfl_team": "PIT"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
-    "manager": "niravr0623",
-    "player_id": 3321,
-    "player_name": "Tyreek Hill",
-    "pos": "WR",
-    "nfl_team": "MIA"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
-    "manager": "niravr0623",
-    "player_id": 4137,
-    "player_name": "James Conner",
-    "pos": "RB",
-    "nfl_team": "ARI"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
-    "manager": "niravr0623",
-    "player_id": 5995,
-    "player_name": "Justice Hill",
-    "pos": "RB",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
-    "manager": "niravr0623",
-    "player_id": 6803,
-    "player_name": "Brandon Aiyuk",
-    "pos": "WR",
-    "nfl_team": "SFO"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
-    "manager": "niravr0623",
-    "player_id": 6819,
-    "player_name": "Michael Pittman",
-    "pos": "WR",
-    "nfl_team": "IND"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
-    "manager": "niravr0623",
-    "player_id": 7090,
-    "player_name": "Darnell Mooney",
-    "pos": "WR",
-    "nfl_team": "ATL"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
-    "manager": "niravr0623",
-    "player_id": 8121,
-    "player_name": "Romeo Doubs",
-    "pos": "WR",
-    "nfl_team": "GBP"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
-    "manager": "niravr0623",
-    "player_id": 8125,
-    "player_name": "Calvin Austin III",
-    "pos": "WR",
-    "nfl_team": "PIT"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
+    "team_name": "Golden Showers",
     "manager": "niravr0623",
     "player_id": 8126,
     "player_name": "Wan'Dale Robinson",
     "pos": "WR",
-    "nfl_team": "NYG"
+    "nfl_team": "TEN"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
+    "team_name": "Golden Showers",
     "manager": "niravr0623",
-    "player_id": 8131,
-    "player_name": "Isaiah Likely",
-    "pos": "TE",
-    "nfl_team": "BAL"
+    "player_id": 8129,
+    "player_name": "Dameon Pierce",
+    "pos": "RB",
+    "nfl_team": "CHI"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
+    "team_name": "Golden Showers",
     "manager": "niravr0623",
     "player_id": 8150,
     "player_name": "Kyren Williams",
@@ -492,7 +492,17 @@
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
+    "team_name": "Golden Showers",
+    "manager": "niravr0623",
+    "player_id": 8155,
+    "player_name": "Breece Hall",
+    "pos": "RB",
+    "nfl_team": "NYJ"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Golden Showers",
     "manager": "niravr0623",
     "player_id": 8183,
     "player_name": "Brock Purdy",
@@ -502,42 +512,42 @@
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
+    "team_name": "Golden Showers",
     "manager": "niravr0623",
-    "player_id": 8228,
-    "player_name": "Jaylen Warren",
-    "pos": "RB",
-    "nfl_team": "PIT"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
-    "manager": "niravr0623",
-    "player_id": 9484,
-    "player_name": "Tucker Kraft",
-    "pos": "TE",
-    "nfl_team": "GBP"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
-    "manager": "niravr0623",
-    "player_id": 9487,
-    "player_name": "Parker Washington",
+    "player_id": 9488,
+    "player_name": "Jaxon Smith-Njigba",
     "pos": "WR",
-    "nfl_team": "JAC"
+    "nfl_team": "SEA"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Dippin' Dotson",
+    "team_name": "Golden Showers",
     "manager": "niravr0623",
     "player_id": 96,
     "player_name": "Aaron Rodgers",
     "pos": "QB",
-    "nfl_team": "NYJ"
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Golden Showers",
+    "manager": "niravr0623",
+    "player_id": 9997,
+    "player_name": "Zay Flowers",
+    "pos": "WR",
+    "nfl_team": "BAL"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Country Roads",
+    "manager": "gameface1324",
+    "player_id": 10213,
+    "player_name": "Tre Tucker",
+    "pos": "WR",
+    "nfl_team": "LVR"
   },
   {
     "league_id": "1180631019983241216",
@@ -554,19 +564,29 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Country Roads",
     "manager": "gameface1324",
-    "player_id": 11618,
-    "player_name": "Jalen McMillan",
-    "pos": "WR",
-    "nfl_team": "TBB"
+    "player_id": 11565,
+    "player_name": "J.J. McCarthy",
+    "pos": "QB",
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Country Roads",
     "manager": "gameface1324",
-    "player_id": 11624,
-    "player_name": "Xavier Worthy",
+    "player_id": 11638,
+    "player_name": "Ricky Pearsall",
     "pos": "WR",
+    "nfl_team": "SFO"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Country Roads",
+    "manager": "gameface1324",
+    "player_id": 12455,
+    "player_name": "Brashard Smith",
+    "pos": "RB",
     "nfl_team": "KCC"
   },
   {
@@ -574,29 +594,19 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Country Roads",
     "manager": "gameface1324",
-    "player_id": 11628,
-    "player_name": "Marvin Harrison Jr.",
+    "player_id": 12530,
+    "player_name": "Travis Hunter",
     "pos": "WR",
-    "nfl_team": "ARI"
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Country Roads",
     "manager": "gameface1324",
-    "player_id": 11637,
-    "player_name": "Keon Coleman",
-    "pos": "WR",
-    "nfl_team": "BUF"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Country Roads",
-    "manager": "gameface1324",
-    "player_id": 11650,
-    "player_name": "Luke McCaffrey",
-    "pos": "WR",
+    "player_id": 12533,
+    "player_name": "Jacory Croskey-Merritt",
+    "pos": "RB",
     "nfl_team": "WAS"
   },
   {
@@ -604,29 +614,19 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Country Roads",
     "manager": "gameface1324",
-    "player_id": 1166,
-    "player_name": "Kirk Cousins",
+    "player_id": 12540,
+    "player_name": "Chimere Dike",
+    "pos": "WR",
+    "nfl_team": "TEN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Country Roads",
+    "manager": "gameface1324",
+    "player_id": 4943,
+    "player_name": "Sam Darnold",
     "pos": "QB",
-    "nfl_team": "ATL"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Country Roads",
-    "manager": "gameface1324",
-    "player_id": 11834,
-    "player_name": "Devaughn Vele",
-    "pos": "WR",
-    "nfl_team": "DEN"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Country Roads",
-    "manager": "gameface1324",
-    "player_id": 4039,
-    "player_name": "Cooper Kupp",
-    "pos": "WR",
     "nfl_team": "SEA"
   },
   {
@@ -644,40 +644,10 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Country Roads",
     "manager": "gameface1324",
-    "player_id": 6768,
-    "player_name": "Tua Tagovailoa",
+    "player_id": 6804,
+    "player_name": "Jordan Love",
     "pos": "QB",
-    "nfl_team": "MIA"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Country Roads",
-    "manager": "gameface1324",
-    "player_id": 6790,
-    "player_name": "D'Andre Swift",
-    "pos": "RB",
-    "nfl_team": "CHI"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Country Roads",
-    "manager": "gameface1324",
-    "player_id": 6794,
-    "player_name": "Justin Jefferson",
-    "pos": "WR",
-    "nfl_team": "MIN"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Country Roads",
-    "manager": "gameface1324",
-    "player_id": 6845,
-    "player_name": "Zack Moss",
-    "pos": "RB",
-    "nfl_team": "CIN"
+    "nfl_team": "GBP"
   },
   {
     "league_id": "1180631019983241216",
@@ -694,20 +664,20 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Country Roads",
     "manager": "gameface1324",
-    "player_id": 8142,
-    "player_name": "Alec Pierce",
+    "player_id": 8146,
+    "player_name": "Garrett Wilson",
     "pos": "WR",
-    "nfl_team": "IND"
+    "nfl_team": "NYJ"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Country Roads",
     "manager": "gameface1324",
-    "player_id": 9225,
-    "player_name": "Tank Bigsby",
-    "pos": "RB",
-    "nfl_team": "JAC"
+    "player_id": 829,
+    "player_name": "Andy Dalton",
+    "pos": "QB",
+    "nfl_team": "ATL"
   },
   {
     "league_id": "1180631019983241216",
@@ -722,7 +692,37 @@
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
+    "team_name": "Country Roads",
+    "manager": "gameface1324",
+    "player_id": 9506,
+    "player_name": "Sean Tucker",
+    "pos": "RB",
+    "nfl_team": "TBB"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Country Roads",
+    "manager": "gameface1324",
+    "player_id": 9756,
+    "player_name": "Jordan Addison",
+    "pos": "WR",
+    "nfl_team": "MIN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
+    "manager": "kylewhite19",
+    "player_id": 11603,
+    "player_name": "AJ Barner",
+    "pos": "TE",
+    "nfl_team": "SEA"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
     "manager": "kylewhite19",
     "player_id": 11647,
     "player_name": "Kimani Vidal",
@@ -732,172 +732,162 @@
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
+    "team_name": "Stroud and Proud",
     "manager": "kylewhite19",
-    "player_id": 1373,
-    "player_name": "Geno Smith",
-    "pos": "QB",
-    "nfl_team": "LVR"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
-    "manager": "kylewhite19",
-    "player_id": 1426,
-    "player_name": "DeAndre Hopkins",
-    "pos": "WR",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
-    "manager": "kylewhite19",
-    "player_id": 1689,
-    "player_name": "Adam Thielen",
-    "pos": "WR",
-    "nfl_team": "CAR"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
-    "manager": "kylewhite19",
-    "player_id": 2449,
-    "player_name": "Stefon Diggs",
-    "pos": "WR",
-    "nfl_team": "NEP"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
-    "manager": "kylewhite19",
-    "player_id": 4068,
-    "player_name": "Mike Williams",
-    "pos": "WR",
-    "nfl_team": "LAC"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
-    "manager": "kylewhite19",
-    "player_id": 4217,
-    "player_name": "George Kittle",
+    "player_id": 12517,
+    "player_name": "Colston Loveland",
     "pos": "TE",
-    "nfl_team": "SFO"
+    "nfl_team": "CHI"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
+    "team_name": "Stroud and Proud",
     "manager": "kylewhite19",
-    "player_id": 4718,
-    "player_name": "Dare Ogunbowale",
-    "pos": "RB",
-    "nfl_team": "HOU"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
-    "manager": "kylewhite19",
-    "player_id": 5086,
-    "player_name": "Marquez Valdes-Scantling",
-    "pos": "WR",
-    "nfl_team": "SEA"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
-    "manager": "kylewhite19",
-    "player_id": 6783,
-    "player_name": "Jerry Jeudy",
-    "pos": "WR",
+    "player_id": 12524,
+    "player_name": "Shedeur Sanders",
+    "pos": "QB",
     "nfl_team": "CLE"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
+    "team_name": "Stroud and Proud",
     "manager": "kylewhite19",
-    "player_id": 7021,
-    "player_name": "Rico Dowdle",
-    "pos": "RB",
-    "nfl_team": "CAR"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
-    "manager": "kylewhite19",
-    "player_id": 7543,
-    "player_name": "Travis Etienne",
-    "pos": "RB",
-    "nfl_team": "JAC"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
-    "manager": "kylewhite19",
-    "player_id": 8110,
-    "player_name": "Jake Ferguson",
-    "pos": "TE",
-    "nfl_team": "DAL"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
-    "manager": "kylewhite19",
-    "player_id": 8144,
-    "player_name": "Chris Olave",
-    "pos": "WR",
-    "nfl_team": "NOS"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
-    "manager": "kylewhite19",
-    "player_id": 8148,
-    "player_name": "Jameson Williams",
+    "player_id": 12535,
+    "player_name": "Isaac TeSlaa",
     "pos": "WR",
     "nfl_team": "DET"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
+    "team_name": "Stroud and Proud",
     "manager": "kylewhite19",
-    "player_id": 8180,
-    "player_name": "Jalen Nailor",
-    "pos": "WR",
-    "nfl_team": "MIN"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
-    "manager": "kylewhite19",
-    "player_id": 8205,
-    "player_name": "Isiah Pacheco",
-    "pos": "RB",
+    "player_id": 1466,
+    "player_name": "Travis Kelce",
+    "pos": "TE",
     "nfl_team": "KCC"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "T-Law?s Kittle Digg",
+    "team_name": "Stroud and Proud",
     "manager": "kylewhite19",
-    "player_id": 9758,
-    "player_name": "C.J. Stroud",
+    "player_id": 4098,
+    "player_name": "Kareem Hunt",
+    "pos": "RB",
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
+    "manager": "kylewhite19",
+    "player_id": 4219,
+    "player_name": "Jeremy McNichols",
+    "pos": "RB",
+    "nfl_team": "WAS"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
+    "manager": "kylewhite19",
+    "player_id": 4866,
+    "player_name": "Saquon Barkley",
+    "pos": "RB",
+    "nfl_team": "PHI"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
+    "manager": "kylewhite19",
+    "player_id": 4983,
+    "player_name": "D.J. Moore",
+    "pos": "WR",
+    "nfl_team": "BUF"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
+    "manager": "kylewhite19",
+    "player_id": 5872,
+    "player_name": "Deebo Samuel",
+    "pos": "WR",
+    "nfl_team": "SFO"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
+    "manager": "kylewhite19",
+    "player_id": 6797,
+    "player_name": "Justin Herbert",
+    "pos": "QB",
+    "nfl_team": "LAC"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
+    "manager": "kylewhite19",
+    "player_id": 6801,
+    "player_name": "Tee Higgins",
+    "pos": "WR",
+    "nfl_team": "CIN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
+    "manager": "kylewhite19",
+    "player_id": 6904,
+    "player_name": "Jalen Hurts",
+    "pos": "QB",
+    "nfl_team": "PHI"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
+    "manager": "kylewhite19",
+    "player_id": 7525,
+    "player_name": "DeVonta Smith",
+    "pos": "WR",
+    "nfl_team": "PHI"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
+    "manager": "kylewhite19",
+    "player_id": 7585,
+    "player_name": "Davis Mills",
     "pos": "QB",
     "nfl_team": "HOU"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
+    "manager": "kylewhite19",
+    "player_id": 7588,
+    "player_name": "Javonte Williams",
+    "pos": "RB",
+    "nfl_team": "DAL"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Stroud and Proud",
+    "manager": "kylewhite19",
+    "player_id": 8205,
+    "player_name": "Isiah Pacheco",
+    "pos": "RB",
+    "nfl_team": "DET"
   },
   {
     "league_id": "1180631019983241216",
@@ -924,19 +914,79 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 11586,
-    "player_name": "Blake Corum",
+    "player_id": 11584,
+    "player_name": "Bucky Irving",
     "pos": "RB",
-    "nfl_team": "LAR"
+    "nfl_team": "TBB"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 3198,
-    "player_name": "Derrick Henry",
+    "player_id": 11589,
+    "player_name": "Trey Benson",
     "pos": "RB",
+    "nfl_team": "ARI"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 11610,
+    "player_name": "Malik Washington",
+    "pos": "WR",
+    "nfl_team": "MIA"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 12495,
+    "player_name": "Ollie Gordon II",
+    "pos": "RB",
+    "nfl_team": "MIA"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 12504,
+    "player_name": "Kaleb Johnson",
+    "pos": "RB",
+    "nfl_team": "GBP"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 12519,
+    "player_name": "Luther Burden",
+    "pos": "WR",
+    "nfl_team": "CHI"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 12547,
+    "player_name": "Kyle Williams",
+    "pos": "WR",
+    "nfl_team": "NEP"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 3257,
+    "player_name": "Jacoby Brissett",
+    "pos": "QB",
     "nfl_team": "BAL"
   },
   {
@@ -944,19 +994,39 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 4034,
-    "player_name": "Christian McCaffrey",
-    "pos": "RB",
-    "nfl_team": "SFO"
+    "player_id": 4981,
+    "player_name": "Calvin Ridley",
+    "pos": "WR",
+    "nfl_team": "TEN"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 5848,
-    "player_name": "Marquise Brown",
+    "player_id": 7526,
+    "player_name": "Jaylen Waddle",
     "pos": "WR",
+    "nfl_team": "DEN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 8148,
+    "player_name": "Jameson Williams",
+    "pos": "WR",
+    "nfl_team": "DET"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 8151,
+    "player_name": "Kenneth Walker III",
+    "pos": "RB",
     "nfl_team": "KCC"
   },
   {
@@ -964,130 +1034,70 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 5987,
-    "player_name": "Alexander Mattison",
-    "pos": "RB",
-    "nfl_team": "MIA"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 6904,
-    "player_name": "Jalen Hurts",
-    "pos": "QB",
-    "nfl_team": "PHI"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 6963,
-    "player_name": "Patrick Taylor",
-    "pos": "RB",
-    "nfl_team": "SFO"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 7496,
-    "player_name": "Nick Westbrook-Ikhine",
-    "pos": "WR",
-    "nfl_team": "MIA"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 7523,
-    "player_name": "Trevor Lawrence",
-    "pos": "QB",
-    "nfl_team": "JAC"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 7567,
-    "player_name": "Kenneth Gainwell",
-    "pos": "RB",
-    "nfl_team": "PIT"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 7587,
-    "player_name": "Dyami Brown",
-    "pos": "WR",
-    "nfl_team": "JAC"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 7670,
-    "player_name": "Joshua Palmer",
-    "pos": "WR",
-    "nfl_team": "BUF"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 8112,
-    "player_name": "Drake London",
-    "pos": "WR",
-    "nfl_team": "ATL"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 8177,
-    "player_name": "Grant Calcaterra",
+    "player_id": 8210,
+    "player_name": "Chigoziem Okonkwo",
     "pos": "TE",
-    "nfl_team": "PHI"
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 9224,
-    "player_name": "Chase Brown",
-    "pos": "RB",
-    "nfl_team": "CIN"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 9997,
-    "player_name": "Zay Flowers",
+    "player_id": 8676,
+    "player_name": "Rashid Shaheed",
     "pos": "WR",
-    "nfl_team": "BAL"
+    "nfl_team": "SEA"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 9511,
+    "player_name": "Keaton Mitchell",
+    "pos": "RB",
+    "nfl_team": "LAC"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 9758,
+    "player_name": "C.J. Stroud",
+    "pos": "QB",
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "FantasyPT",
-    "player_id": 11589,
-    "player_name": "Trey Benson",
+    "player_id": 11199,
+    "player_name": "Emari Demercado",
     "pos": "RB",
-    "nfl_team": "ARI"
+    "nfl_team": "HOU"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "FantasyPT",
+    "player_id": 11575,
+    "player_name": "Ray Davis",
+    "pos": "RB",
+    "nfl_team": "BUF"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "FantasyPT",
+    "player_id": 11624,
+    "player_name": "Xavier Worthy",
+    "pos": "WR",
+    "nfl_team": "KCC"
   },
   {
     "league_id": "1180631019983241216",
@@ -1104,16 +1114,6 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "FantasyPT",
-    "player_id": 11638,
-    "player_name": "Ricky Pearsall",
-    "pos": "WR",
-    "nfl_team": "SFO"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "FantasyPT",
     "player_id": 11655,
     "player_name": "Tyrone Tracy",
     "pos": "RB",
@@ -1124,49 +1124,19 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "FantasyPT",
-    "player_id": 3214,
-    "player_name": "Hunter Henry",
-    "pos": "TE",
-    "nfl_team": "NEP"
+    "player_id": 12481,
+    "player_name": "Cam Skattebo",
+    "pos": "RB",
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "FantasyPT",
-    "player_id": 3294,
-    "player_name": "Dak Prescott",
-    "pos": "QB",
-    "nfl_team": "DAL"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "FantasyPT",
-    "player_id": 5022,
-    "player_name": "Dallas Goedert",
-    "pos": "TE",
-    "nfl_team": "PHI"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "FantasyPT",
-    "player_id": 5846,
-    "player_name": "DK Metcalf",
-    "pos": "WR",
-    "nfl_team": "PIT"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "FantasyPT",
-    "player_id": 6797,
-    "player_name": "Justin Herbert",
-    "pos": "QB",
+    "player_id": 12507,
+    "player_name": "Omarion Hampton",
+    "pos": "RB",
     "nfl_team": "LAC"
   },
   {
@@ -1174,10 +1144,70 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "FantasyPT",
-    "player_id": 7525,
-    "player_name": "DeVonta Smith",
-    "pos": "WR",
+    "player_id": 1339,
+    "player_name": "Zach Ertz",
+    "pos": "TE",
     "nfl_team": "PHI"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "FantasyPT",
+    "player_id": 3200,
+    "player_name": "Sterling Shepard",
+    "pos": "WR",
+    "nfl_team": "NYJ"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "FantasyPT",
+    "player_id": 3321,
+    "player_name": "Tyreek Hill",
+    "pos": "WR",
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "FantasyPT",
+    "player_id": 4144,
+    "player_name": "Jonnu Smith",
+    "pos": "TE",
+    "nfl_team": "GBP"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "FantasyPT",
+    "player_id": 4199,
+    "player_name": "Aaron Jones",
+    "pos": "RB",
+    "nfl_team": "MIN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "FantasyPT",
+    "player_id": 4984,
+    "player_name": "Josh Allen",
+    "pos": "QB",
+    "nfl_team": "BUF"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "FantasyPT",
+    "player_id": 6151,
+    "player_name": "Miles Sanders",
+    "pos": "RB",
+    "nfl_team": "FA"
   },
   {
     "league_id": "1180631019983241216",
@@ -1194,40 +1224,30 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "FantasyPT",
-    "player_id": 7571,
-    "player_name": "Rashod Bateman",
+    "player_id": 7553,
+    "player_name": "Kyle Pitts",
+    "pos": "TE",
+    "nfl_team": "ATL"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "FantasyPT",
+    "player_id": 8123,
+    "player_name": "Hassan Haskins",
+    "pos": "RB",
+    "nfl_team": "CLE"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "FantasyPT",
+    "player_id": 8134,
+    "player_name": "Khalil Shakir",
     "pos": "WR",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "FantasyPT",
-    "player_id": 8136,
-    "player_name": "Rachaad White",
-    "pos": "RB",
-    "nfl_team": "TBB"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "FantasyPT",
-    "player_id": 8139,
-    "player_name": "Zamir White",
-    "pos": "RB",
-    "nfl_team": "LVR"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "FantasyPT",
-    "player_id": 8208,
-    "player_name": "Tyler Badie",
-    "pos": "RB",
-    "nfl_team": "DEN"
+    "nfl_team": "BUF"
   },
   {
     "league_id": "1180631019983241216",
@@ -1244,68 +1264,48 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "FantasyPT",
-    "player_id": 9509,
-    "player_name": "Bijan Robinson",
+    "player_id": 9757,
+    "player_name": "Kendre Miller",
     "pos": "RB",
-    "nfl_team": "ATL"
+    "nfl_team": "DAL"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "FantasyPT",
-    "player_id": 9756,
-    "player_name": "Jordan Addison",
+    "team_name": "Galloping Goats",
+    "manager": "DrLieb559",
+    "player_id": 11637,
+    "player_name": "Keon Coleman",
     "pos": "WR",
-    "nfl_team": "MIN"
+    "nfl_team": "BUF"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Galloping Goats",
     "manager": "DrLieb559",
-    "player_id": 11651,
-    "player_name": "Isaac Guerendo",
+    "player_id": 12476,
+    "player_name": "Devin Neal",
     "pos": "RB",
-    "nfl_team": "SFO"
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Galloping Goats",
     "manager": "DrLieb559",
-    "player_id": 1479,
-    "player_name": "Keenan Allen",
+    "player_id": 12484,
+    "player_name": "Jayden Higgins",
     "pos": "WR",
-    "nfl_team": "CHI"
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Galloping Goats",
     "manager": "DrLieb559",
-    "player_id": 2306,
-    "player_name": "Jameis Winston",
-    "pos": "QB",
-    "nfl_team": "NYG"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Galloping Goats",
-    "manager": "DrLieb559",
-    "player_id": 2749,
-    "player_name": "Raheem Mostert",
-    "pos": "RB",
-    "nfl_team": "LVR"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Galloping Goats",
-    "manager": "DrLieb559",
-    "player_id": 4017,
-    "player_name": "Deshaun Watson",
+    "player_id": 12486,
+    "player_name": "Dillon Gabriel",
     "pos": "QB",
     "nfl_team": "CLE"
   },
@@ -1314,70 +1314,40 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Galloping Goats",
     "manager": "DrLieb559",
-    "player_id": 4098,
-    "player_name": "Kareem Hunt",
+    "player_id": 12498,
+    "player_name": "Mason Taylor",
+    "pos": "TE",
+    "nfl_team": "NYJ"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Galloping Goats",
+    "manager": "DrLieb559",
+    "player_id": 4035,
+    "player_name": "Alvin Kamara",
     "pos": "RB",
-    "nfl_team": "KCC"
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Galloping Goats",
     "manager": "DrLieb559",
-    "player_id": 4574,
-    "player_name": "Cooper Rush",
-    "pos": "QB",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Galloping Goats",
-    "manager": "DrLieb559",
-    "player_id": 4866,
-    "player_name": "Saquon Barkley",
-    "pos": "RB",
-    "nfl_team": "PHI"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Galloping Goats",
-    "manager": "DrLieb559",
-    "player_id": 4881,
-    "player_name": "Lamar Jackson",
-    "pos": "QB",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Galloping Goats",
-    "manager": "DrLieb559",
-    "player_id": 5248,
-    "player_name": "Gus Edwards",
-    "pos": "RB",
-    "nfl_team": "FA"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Galloping Goats",
-    "manager": "DrLieb559",
-    "player_id": 5850,
-    "player_name": "Josh Jacobs",
-    "pos": "RB",
-    "nfl_team": "GBP"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Galloping Goats",
-    "manager": "DrLieb559",
-    "player_id": 5872,
-    "player_name": "Deebo Samuel",
+    "player_id": 5846,
+    "player_name": "DK Metcalf",
     "pos": "WR",
-    "nfl_team": "WAS"
+    "nfl_team": "PIT"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Galloping Goats",
+    "manager": "DrLieb559",
+    "player_id": 5947,
+    "player_name": "Jakobi Meyers",
+    "pos": "WR",
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1180631019983241216",
@@ -1394,10 +1364,20 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Galloping Goats",
     "manager": "DrLieb559",
-    "player_id": 6826,
-    "player_name": "Cole Kmet",
-    "pos": "TE",
-    "nfl_team": "CHI"
+    "player_id": 6768,
+    "player_name": "Tua Tagovailoa",
+    "pos": "QB",
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Galloping Goats",
+    "manager": "DrLieb559",
+    "player_id": 6803,
+    "player_name": "Brandon Aiyuk",
+    "pos": "WR",
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1180631019983241216",
@@ -1417,42 +1397,82 @@
     "player_id": 7049,
     "player_name": "Jauan Jennings",
     "pos": "WR",
-    "nfl_team": "SFO"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Galloping Goats",
     "manager": "DrLieb559",
-    "player_id": 8255,
-    "player_name": "Raheem Blackshear",
-    "pos": "RB",
-    "nfl_team": "CAR"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Galloping Goats",
-    "manager": "DrLieb559",
-    "player_id": 9501,
-    "player_name": "Demario Douglas",
+    "player_id": 8121,
+    "player_name": "Romeo Doubs",
     "pos": "WR",
     "nfl_team": "NEP"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
-    "manager": "Shift17",
-    "player_id": 10444,
-    "player_name": "Cedric Tillman",
-    "pos": "WR",
-    "nfl_team": "CLE"
+    "team_name": "Galloping Goats",
+    "manager": "DrLieb559",
+    "player_id": 9225,
+    "player_name": "Tank Bigsby",
+    "pos": "RB",
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
+    "team_name": "Galloping Goats",
+    "manager": "DrLieb559",
+    "player_id": 9504,
+    "player_name": "Kayshon Boutte",
+    "pos": "WR",
+    "nfl_team": "HOU"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Galloping Goats",
+    "manager": "DrLieb559",
+    "player_id": 9753,
+    "player_name": "Zach Charbonnet",
+    "pos": "RB",
+    "nfl_team": "SEA"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Galloping Goats",
+    "manager": "DrLieb559",
+    "player_id": 9754,
+    "player_name": "Quentin Johnston",
+    "pos": "WR",
+    "nfl_team": "LAC"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Fannin the Flames",
+    "manager": "Shift17",
+    "player_id": 10226,
+    "player_name": "Andrei Iosivas",
+    "pos": "WR",
+    "nfl_team": "CIN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Fannin the Flames",
+    "manager": "Shift17",
+    "player_id": 10444,
+    "player_name": "Cedric Tillman",
+    "pos": "WR",
+    "nfl_team": "NOS"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Fannin the Flames",
     "manager": "Shift17",
     "player_id": 10859,
     "player_name": "Sam LaPorta",
@@ -1462,7 +1482,7 @@
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
+    "team_name": "Fannin the Flames",
     "manager": "Shift17",
     "player_id": 11564,
     "player_name": "Drake Maye",
@@ -1472,37 +1492,57 @@
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
+    "team_name": "Fannin the Flames",
     "manager": "Shift17",
-    "player_id": 11643,
-    "player_name": "Jaylen Wright",
-    "pos": "RB",
-    "nfl_team": "MIA"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
-    "manager": "Shift17",
-    "player_id": 1466,
-    "player_name": "Travis Kelce",
-    "pos": "TE",
-    "nfl_team": "KCC"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
-    "manager": "Shift17",
-    "player_id": 2133,
-    "player_name": "Davante Adams",
+    "player_id": 11620,
+    "player_name": "Rome Odunze",
     "pos": "WR",
-    "nfl_team": "LAR"
+    "nfl_team": "CHI"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
+    "team_name": "Fannin the Flames",
+    "manager": "Shift17",
+    "player_id": 11626,
+    "player_name": "Xavier Legette",
+    "pos": "WR",
+    "nfl_team": "CAR"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Fannin the Flames",
+    "manager": "Shift17",
+    "player_id": 1166,
+    "player_name": "Kirk Cousins",
+    "pos": "QB",
+    "nfl_team": "MIN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Fannin the Flames",
+    "manager": "Shift17",
+    "player_id": 12506,
+    "player_name": "Harold Fannin",
+    "pos": "TE",
+    "nfl_team": "CLE"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Fannin the Flames",
+    "manager": "Shift17",
+    "player_id": 4039,
+    "player_name": "Cooper Kupp",
+    "pos": "WR",
+    "nfl_team": "SEA"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Fannin the Flames",
     "manager": "Shift17",
     "player_id": 4046,
     "player_name": "Patrick Mahomes",
@@ -1512,37 +1552,27 @@
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
-    "manager": "Shift17",
-    "player_id": 5012,
-    "player_name": "Mark Andrews",
-    "pos": "TE",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
+    "team_name": "Fannin the Flames",
     "manager": "Shift17",
     "player_id": 5849,
     "player_name": "Kyler Murray",
     "pos": "QB",
-    "nfl_team": "ARI"
+    "nfl_team": "MIN"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
+    "team_name": "Fannin the Flames",
     "manager": "Shift17",
-    "player_id": 5892,
-    "player_name": "David Montgomery",
+    "player_id": 5850,
+    "player_name": "Josh Jacobs",
     "pos": "RB",
-    "nfl_team": "DET"
+    "nfl_team": "GBP"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
+    "team_name": "Fannin the Flames",
     "manager": "Shift17",
     "player_id": 5927,
     "player_name": "Terry McLaurin",
@@ -1552,27 +1582,57 @@
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
+    "team_name": "Fannin the Flames",
     "manager": "Shift17",
-    "player_id": 6945,
-    "player_name": "Antonio Gibson",
+    "player_id": 7021,
+    "player_name": "Rico Dowdle",
+    "pos": "RB",
+    "nfl_team": "PIT"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Fannin the Flames",
+    "manager": "Shift17",
+    "player_id": 7600,
+    "player_name": "Pat Freiermuth",
+    "pos": "TE",
+    "nfl_team": "PIT"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Fannin the Flames",
+    "manager": "Shift17",
+    "player_id": 7611,
+    "player_name": "Rhamondre Stevenson",
     "pos": "RB",
     "nfl_team": "NEP"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
+    "team_name": "Fannin the Flames",
     "manager": "Shift17",
-    "player_id": 7608,
-    "player_name": "Khalil Herbert",
+    "player_id": 8132,
+    "player_name": "Tyler Allgeier",
     "pos": "RB",
-    "nfl_team": "IND"
+    "nfl_team": "ARI"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
+    "team_name": "Fannin the Flames",
+    "manager": "Shift17",
+    "player_id": 8136,
+    "player_name": "Rachaad White",
+    "pos": "RB",
+    "nfl_team": "WAS"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Fannin the Flames",
     "manager": "Shift17",
     "player_id": 8138,
     "player_name": "James Cook",
@@ -1582,122 +1642,92 @@
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
+    "team_name": "Fannin the Flames",
     "manager": "Shift17",
-    "player_id": 8154,
-    "player_name": "Brian Robinson",
+    "player_id": 8144,
+    "player_name": "Chris Olave",
+    "pos": "WR",
+    "nfl_team": "NOS"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Tyreek 2K",
+    "manager": "W00D3Y",
+    "player_id": 11435,
+    "player_name": "Emanuel Wilson",
     "pos": "RB",
-    "nfl_team": "WAS"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
-    "manager": "Shift17",
-    "player_id": 8167,
-    "player_name": "Christian Watson",
-    "pos": "WR",
-    "nfl_team": "GBP"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
-    "manager": "Shift17",
-    "player_id": 9486,
-    "player_name": "Dontayvion Wicks",
-    "pos": "WR",
-    "nfl_team": "GBP"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Let Him Cook",
-    "manager": "Shift17",
-    "player_id": 9500,
-    "player_name": "Josh Downs",
-    "pos": "WR",
-    "nfl_team": "IND"
+    "nfl_team": "SEA"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Tyreek 2K",
     "manager": "W00D3Y",
-    "player_id": 10862,
-    "player_name": "Dorian Thompson-Robinson",
-    "pos": "QB",
-    "nfl_team": "PHI"
+    "player_id": 11608,
+    "player_name": "Isaiah Williams",
+    "pos": "WR",
+    "nfl_team": "NYJ"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Tyreek 2K",
     "manager": "W00D3Y",
-    "player_id": 11584,
-    "player_name": "Bucky Irving",
+    "player_id": 12474,
+    "player_name": "Woody Marks",
     "pos": "RB",
-    "nfl_team": "TBB"
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Tyreek 2K",
     "manager": "W00D3Y",
-    "player_id": 11620,
-    "player_name": "Rome Odunze",
+    "player_id": 12499,
+    "player_name": "Elic Ayomanor",
     "pos": "WR",
-    "nfl_team": "CHI"
+    "nfl_team": "TEN"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Tyreek 2K",
     "manager": "W00D3Y",
-    "player_id": 2028,
-    "player_name": "Derek Carr",
+    "player_id": 12511,
+    "player_name": "Will Howard",
     "pos": "QB",
-    "nfl_team": "FA"
+    "nfl_team": "PIT"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Tyreek 2K",
     "manager": "W00D3Y",
-    "player_id": 2216,
-    "player_name": "Mike Evans",
-    "pos": "WR",
-    "nfl_team": "TBB"
+    "player_id": 12512,
+    "player_name": "Quinshon Judkins",
+    "pos": "RB",
+    "nfl_team": "CLE"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Tyreek 2K",
     "manager": "W00D3Y",
-    "player_id": 4066,
-    "player_name": "Evan Engram",
-    "pos": "TE",
-    "nfl_team": "DEN"
+    "player_id": 4137,
+    "player_name": "James Conner",
+    "pos": "RB",
+    "nfl_team": "ARI"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Tyreek 2K",
     "manager": "W00D3Y",
-    "player_id": 4144,
-    "player_name": "Jonnu Smith",
-    "pos": "TE",
-    "nfl_team": "MIA"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Tyreek 2K",
-    "manager": "W00D3Y",
-    "player_id": 4234,
-    "player_name": "Noah Brown",
-    "pos": "WR",
-    "nfl_team": "WAS"
+    "player_id": 421,
+    "player_name": "Matthew Stafford",
+    "pos": "QB",
+    "nfl_team": "LAR"
   },
   {
     "league_id": "1180631019983241216",
@@ -1714,40 +1744,40 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Tyreek 2K",
     "manager": "W00D3Y",
-    "player_id": 4988,
-    "player_name": "Nick Chubb",
-    "pos": "RB",
-    "nfl_team": "FA"
+    "player_id": 5022,
+    "player_name": "Dallas Goedert",
+    "pos": "TE",
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Tyreek 2K",
     "manager": "W00D3Y",
-    "player_id": 6813,
-    "player_name": "Jonathan Taylor",
-    "pos": "RB",
-    "nfl_team": "IND"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Tyreek 2K",
-    "manager": "W00D3Y",
-    "player_id": 7528,
-    "player_name": "Najee Harris",
-    "pos": "RB",
-    "nfl_team": "LAC"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Tyreek 2K",
-    "manager": "W00D3Y",
-    "player_id": 7564,
-    "player_name": "Ja'Marr Chase",
+    "player_id": 6783,
+    "player_name": "Jerry Jeudy",
     "pos": "WR",
-    "nfl_team": "CIN"
+    "nfl_team": "CLE"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Tyreek 2K",
+    "manager": "W00D3Y",
+    "player_id": 6794,
+    "player_name": "Justin Jefferson",
+    "pos": "WR",
+    "nfl_team": "MIN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Tyreek 2K",
+    "manager": "W00D3Y",
+    "player_id": 6806,
+    "player_name": "J.K. Dobbins",
+    "pos": "RB",
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1180631019983241216",
@@ -1764,10 +1794,30 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Tyreek 2K",
     "manager": "W00D3Y",
-    "player_id": 8111,
-    "player_name": "Cade Otton",
+    "player_id": 8110,
+    "player_name": "Jake Ferguson",
     "pos": "TE",
-    "nfl_team": "TBB"
+    "nfl_team": "DAL"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Tyreek 2K",
+    "manager": "W00D3Y",
+    "player_id": 8112,
+    "player_name": "Drake London",
+    "pos": "WR",
+    "nfl_team": "ATL"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Tyreek 2K",
+    "manager": "W00D3Y",
+    "player_id": 8125,
+    "player_name": "Calvin Austin III",
+    "pos": "WR",
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1180631019983241216",
@@ -1784,30 +1834,20 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Tyreek 2K",
     "manager": "W00D3Y",
-    "player_id": 8151,
-    "player_name": "Kenneth Walker III",
+    "player_id": 9224,
+    "player_name": "Chase Brown",
     "pos": "RB",
-    "nfl_team": "SEA"
+    "nfl_team": "CIN"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Tyreek 2K",
     "manager": "W00D3Y",
-    "player_id": 9753,
-    "player_name": "Zach Charbonnet",
-    "pos": "RB",
-    "nfl_team": "SEA"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Hubris of Man",
-    "manager": "Cookinbythebook",
-    "player_id": 10236,
-    "player_name": "Dalton Kincaid",
-    "pos": "TE",
-    "nfl_team": "BUF"
+    "player_id": 9487,
+    "player_name": "Parker Washington",
+    "pos": "WR",
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1180631019983241216",
@@ -1824,36 +1864,6 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Hubris of Man",
     "manager": "Cookinbythebook",
-    "player_id": 11565,
-    "player_name": "J.J. McCarthy",
-    "pos": "QB",
-    "nfl_team": "MIN"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Hubris of Man",
-    "manager": "Cookinbythebook",
-    "player_id": 11576,
-    "player_name": "Braelon Allen",
-    "pos": "RB",
-    "nfl_team": "NYJ"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Hubris of Man",
-    "manager": "Cookinbythebook",
-    "player_id": 11579,
-    "player_name": "Audric Estime",
-    "pos": "RB",
-    "nfl_team": "DEN"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Hubris of Man",
-    "manager": "Cookinbythebook",
     "player_id": 11600,
     "player_name": "Ja'Tavion Sanders",
     "pos": "TE",
@@ -1864,19 +1874,49 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Hubris of Man",
     "manager": "Cookinbythebook",
-    "player_id": 11626,
-    "player_name": "Xavier Legette",
-    "pos": "WR",
-    "nfl_team": "CAR"
+    "player_id": 12472,
+    "player_name": "Raheim Sanders",
+    "pos": "RB",
+    "nfl_team": "CLE"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Hubris of Man",
     "manager": "Cookinbythebook",
-    "player_id": 4663,
-    "player_name": "Austin Ekeler",
+    "player_id": 12489,
+    "player_name": "RJ Harvey",
     "pos": "RB",
+    "nfl_team": "DEN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Hubris of Man",
+    "manager": "Cookinbythebook",
+    "player_id": 12514,
+    "player_name": "Emeka Egbuka",
+    "pos": "WR",
+    "nfl_team": "TBB"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Hubris of Man",
+    "manager": "Cookinbythebook",
+    "player_id": 12529,
+    "player_name": "TreVeyon Henderson",
+    "pos": "RB",
+    "nfl_team": "NEP"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "Hubris of Man",
+    "manager": "Cookinbythebook",
+    "player_id": 2449,
+    "player_name": "Stefon Diggs",
+    "pos": "WR",
     "nfl_team": "WAS"
   },
   {
@@ -1884,40 +1924,40 @@
     "league_name": "Just Keep Swiming",
     "team_name": "Hubris of Man",
     "manager": "Cookinbythebook",
-    "player_id": 4981,
-    "player_name": "Calvin Ridley",
-    "pos": "WR",
-    "nfl_team": "TEN"
+    "player_id": 3198,
+    "player_name": "Derrick Henry",
+    "pos": "RB",
+    "nfl_team": "BAL"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Hubris of Man",
     "manager": "Cookinbythebook",
-    "player_id": 4984,
-    "player_name": "Josh Allen",
-    "pos": "QB",
-    "nfl_team": "BUF"
+    "player_id": 4037,
+    "player_name": "Chris Godwin",
+    "pos": "WR",
+    "nfl_team": "TBB"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Hubris of Man",
     "manager": "Cookinbythebook",
-    "player_id": 5947,
-    "player_name": "Jakobi Meyers",
-    "pos": "WR",
-    "nfl_team": "LVR"
+    "player_id": 5012,
+    "player_name": "Mark Andrews",
+    "pos": "TE",
+    "nfl_team": "BAL"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Hubris of Man",
     "manager": "Cookinbythebook",
-    "player_id": 6801,
-    "player_name": "Tee Higgins",
+    "player_id": 6786,
+    "player_name": "CeeDee Lamb",
     "pos": "WR",
-    "nfl_team": "CIN"
+    "nfl_team": "DAL"
   },
   {
     "league_id": "1180631019983241216",
@@ -1927,77 +1967,57 @@
     "player_id": 7591,
     "player_name": "Justin Fields",
     "pos": "QB",
-    "nfl_team": "NYJ"
+    "nfl_team": "KCC"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Hubris of Man",
     "manager": "Cookinbythebook",
-    "player_id": 7611,
-    "player_name": "Rhamondre Stevenson",
-    "pos": "RB",
-    "nfl_team": "NEP"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "Hubris of Man",
-    "manager": "Cookinbythebook",
-    "player_id": 8676,
-    "player_name": "Rashid Shaheed",
+    "player_id": 8142,
+    "player_name": "Alec Pierce",
     "pos": "WR",
-    "nfl_team": "NOS"
+    "nfl_team": "IND"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Hubris of Man",
     "manager": "Cookinbythebook",
-    "player_id": 9488,
-    "player_name": "Jaxon Smith-Njigba",
+    "player_id": 8147,
+    "player_name": "John Metchie",
     "pos": "WR",
-    "nfl_team": "SEA"
+    "nfl_team": "CAR"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Hubris of Man",
     "manager": "Cookinbythebook",
-    "player_id": 9754,
-    "player_name": "Quentin Johnston",
+    "player_id": 8167,
+    "player_name": "Christian Watson",
     "pos": "WR",
-    "nfl_team": "LAC"
+    "nfl_team": "GBP"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "Hubris of Man",
     "manager": "Cookinbythebook",
-    "player_id": 9999,
-    "player_name": "Will Levis",
-    "pos": "QB",
-    "nfl_team": "TEN"
+    "player_id": 9480,
+    "player_name": "Brenton Strange",
+    "pos": "TE",
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "SuperSquatch",
-    "player_id": 10226,
-    "player_name": "Andrei Iosivas",
-    "pos": "WR",
-    "nfl_team": "CIN"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "SuperSquatch",
-    "player_id": 11439,
-    "player_name": "Jaleel McLaughlin",
-    "pos": "RB",
-    "nfl_team": "DEN"
+    "player_id": 10236,
+    "player_name": "Dalton Kincaid",
+    "pos": "TE",
+    "nfl_team": "BUF"
   },
   {
     "league_id": "1180631019983241216",
@@ -2014,8 +2034,28 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "SuperSquatch",
-    "player_id": 11646,
-    "player_name": "Jalen Coker",
+    "player_id": 11576,
+    "player_name": "Braelon Allen",
+    "pos": "RB",
+    "nfl_team": "NYJ"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "SuperSquatch",
+    "player_id": 12522,
+    "player_name": "Cam Ward",
+    "pos": "QB",
+    "nfl_team": "TEN"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "SuperSquatch",
+    "player_id": 12526,
+    "player_name": "Tetairoa McMillan",
     "pos": "WR",
     "nfl_team": "CAR"
   },
@@ -2024,10 +2064,30 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "SuperSquatch",
-    "player_id": 1339,
-    "player_name": "Zach Ertz",
-    "pos": "TE",
-    "nfl_team": "WAS"
+    "player_id": 12527,
+    "player_name": "Ashton Jeanty",
+    "pos": "RB",
+    "nfl_team": "LVR"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "SuperSquatch",
+    "player_id": 1479,
+    "player_name": "Keenan Allen",
+    "pos": "WR",
+    "nfl_team": "SFO"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "SuperSquatch",
+    "player_id": 2133,
+    "player_name": "Davante Adams",
+    "pos": "WR",
+    "nfl_team": "LAR"
   },
   {
     "league_id": "1180631019983241216",
@@ -2044,60 +2104,10 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "SuperSquatch",
-    "player_id": 4018,
-    "player_name": "Joe Mixon",
-    "pos": "RB",
-    "nfl_team": "HOU"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "SuperSquatch",
-    "player_id": 4033,
-    "player_name": "David Njoku",
+    "player_id": 3214,
+    "player_name": "Hunter Henry",
     "pos": "TE",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "SuperSquatch",
-    "player_id": 4219,
-    "player_name": "Jeremy McNichols",
-    "pos": "RB",
-    "nfl_team": "WAS"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "SuperSquatch",
-    "player_id": 4943,
-    "player_name": "Sam Darnold",
-    "pos": "QB",
-    "nfl_team": "SEA"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "SuperSquatch",
-    "player_id": 4983,
-    "player_name": "D.J. Moore",
-    "pos": "WR",
-    "nfl_team": "CHI"
-  },
-  {
-    "league_id": "1180631019983241216",
-    "league_name": "Just Keep Swiming",
-    "team_name": "",
-    "manager": "SuperSquatch",
-    "player_id": 5001,
-    "player_name": "Dalton Schultz",
-    "pos": "TE",
-    "nfl_team": "HOU"
+    "nfl_team": "NEP"
   },
   {
     "league_id": "1180631019983241216",
@@ -2114,40 +2124,50 @@
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "SuperSquatch",
-    "player_id": 5096,
-    "player_name": "Ray-Ray McCloud",
-    "pos": "WR",
-    "nfl_team": "ATL"
+    "player_id": 5892,
+    "player_name": "David Montgomery",
+    "pos": "RB",
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "SuperSquatch",
-    "player_id": 5870,
-    "player_name": "Daniel Jones",
+    "player_id": 6770,
+    "player_name": "Joe Burrow",
     "pos": "QB",
-    "nfl_team": "IND"
+    "nfl_team": "CIN"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "SuperSquatch",
-    "player_id": 8132,
-    "player_name": "Tyler Allgeier",
-    "pos": "RB",
-    "nfl_team": "ATL"
+    "player_id": 7090,
+    "player_name": "Darnell Mooney",
+    "pos": "WR",
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1180631019983241216",
     "league_name": "Just Keep Swiming",
     "team_name": "",
     "manager": "SuperSquatch",
-    "player_id": 8155,
-    "player_name": "Breece Hall",
+    "player_id": 827,
+    "player_name": "Tyrod Taylor",
+    "pos": "QB",
+    "nfl_team": "GBP"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "SuperSquatch",
+    "player_id": 8408,
+    "player_name": "Jordan Mason",
     "pos": "RB",
-    "nfl_team": "NYJ"
+    "nfl_team": "MIN"
   },
   {
     "league_id": "1180631019983241216",
@@ -2158,5 +2178,25 @@
     "player_name": "Jahmyr Gibbs",
     "pos": "RB",
     "nfl_team": "DET"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "SuperSquatch",
+    "player_id": 9500,
+    "player_name": "Josh Downs",
+    "pos": "WR",
+    "nfl_team": "KCC"
+  },
+  {
+    "league_id": "1180631019983241216",
+    "league_name": "Just Keep Swiming",
+    "team_name": "",
+    "manager": "SuperSquatch",
+    "player_id": 9508,
+    "player_name": "Tyjae Spears",
+    "pos": "RB",
+    "nfl_team": "TEN"
   }
 ]
