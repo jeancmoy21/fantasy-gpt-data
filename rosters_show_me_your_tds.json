@@ -4,40 +4,20 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
+    "player_id": 10232,
+    "player_name": "Michael Wilson",
+    "pos": "WR",
+    "nfl_team": "ARI"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Los Anchiladas",
+    "manager": "Losanchiladas",
     "player_id": 11566,
     "player_name": "Jayden Daniels",
     "pos": "QB",
     "nfl_team": "WAS"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Los Anchiladas",
-    "manager": "Losanchiladas",
-    "player_id": 11576,
-    "player_name": "Braelon Allen",
-    "pos": "RB",
-    "nfl_team": "NYJ"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Los Anchiladas",
-    "manager": "Losanchiladas",
-    "player_id": 11586,
-    "player_name": "Blake Corum",
-    "pos": "RB",
-    "nfl_team": "LAR"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Los Anchiladas",
-    "manager": "Losanchiladas",
-    "player_id": 11589,
-    "player_name": "Trey Benson",
-    "pos": "RB",
-    "nfl_team": "ARI"
   },
   {
     "league_id": "1182360976637104128",
@@ -54,70 +34,60 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
-    "player_id": 4033,
-    "player_name": "David Njoku",
-    "pos": "TE",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Los Anchiladas",
-    "manager": "Losanchiladas",
-    "player_id": 4037,
-    "player_name": "Chris Godwin",
-    "pos": "WR",
-    "nfl_team": "TBB"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Los Anchiladas",
-    "manager": "Losanchiladas",
-    "player_id": 5248,
-    "player_name": "Gus Edwards",
+    "player_id": 11647,
+    "player_name": "Kimani Vidal",
     "pos": "RB",
-    "nfl_team": "FA"
+    "nfl_team": "LAC"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
-    "player_id": 5872,
-    "player_name": "Deebo Samuel",
-    "pos": "WR",
-    "nfl_team": "WAS"
+    "player_id": 12493,
+    "player_name": "Oronde Gadsden",
+    "pos": "TE",
+    "nfl_team": "LAC"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
-    "player_id": 5927,
-    "player_name": "Terry McLaurin",
-    "pos": "WR",
-    "nfl_team": "WAS"
+    "player_id": 12517,
+    "player_name": "Colston Loveland",
+    "pos": "TE",
+    "nfl_team": "CHI"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
-    "player_id": 5947,
-    "player_name": "Jakobi Meyers",
-    "pos": "WR",
-    "nfl_team": "LVR"
+    "player_id": 12518,
+    "player_name": "Tyler Warren",
+    "pos": "TE",
+    "nfl_team": "IND"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
-    "player_id": 6803,
-    "player_name": "Brandon Aiyuk",
+    "player_id": 12530,
+    "player_name": "Travis Hunter",
     "pos": "WR",
-    "nfl_team": "SFO"
+    "nfl_team": "JAC"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Los Anchiladas",
+    "manager": "Losanchiladas",
+    "player_id": 6130,
+    "player_name": "Devin Singletary",
+    "pos": "RB",
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1182360976637104128",
@@ -134,50 +104,70 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
-    "player_id": 6806,
-    "player_name": "J.K. Dobbins",
-    "pos": "RB",
-    "nfl_team": "LAC"
+    "player_id": 8142,
+    "player_name": "Alec Pierce",
+    "pos": "WR",
+    "nfl_team": "IND"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Los Anchiladas",
     "manager": "Losanchiladas",
-    "player_id": 9488,
-    "player_name": "Jaxon Smith-Njigba",
+    "player_id": 8146,
+    "player_name": "Garrett Wilson",
     "pos": "WR",
-    "nfl_team": "SEA"
+    "nfl_team": "NYJ"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "",
-    "manager": "Bountyhunters1",
-    "player_id": 10232,
-    "player_name": "Michael Wilson",
+    "team_name": "Los Anchiladas",
+    "manager": "Losanchiladas",
+    "player_id": 8167,
+    "player_name": "Christian Watson",
     "pos": "WR",
-    "nfl_team": "ARI"
+    "nfl_team": "GBP"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "",
-    "manager": "Bountyhunters1",
-    "player_id": 1466,
-    "player_name": "Travis Kelce",
+    "team_name": "Los Anchiladas",
+    "manager": "Losanchiladas",
+    "player_id": 9484,
+    "player_name": "Tucker Kraft",
     "pos": "TE",
-    "nfl_team": "KCC"
+    "nfl_team": "GBP"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Los Anchiladas",
+    "manager": "Losanchiladas",
+    "player_id": "SF",
+    "player_name": "",
+    "pos": "",
+    "nfl_team": ""
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": 2359,
-    "player_name": "Ameer Abdullah",
-    "pos": "RB",
+    "player_id": 10213,
+    "player_name": "Tre Tucker",
+    "pos": "WR",
     "nfl_team": "LVR"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "",
+    "manager": "Bountyhunters1",
+    "player_id": 11589,
+    "player_name": "Trey Benson",
+    "pos": "RB",
+    "nfl_team": "ARI"
   },
   {
     "league_id": "1182360976637104128",
@@ -188,6 +178,16 @@
     "player_name": "Alvin Kamara",
     "pos": "RB",
     "nfl_team": "NOS"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "",
+    "manager": "Bountyhunters1",
+    "player_id": 4046,
+    "player_name": "Patrick Mahomes",
+    "pos": "QB",
+    "nfl_team": "KCC"
   },
   {
     "league_id": "1182360976637104128",
@@ -214,39 +214,29 @@
     "league_name": "Show Me Your TDs",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": 6819,
-    "player_name": "Michael Pittman",
-    "pos": "WR",
-    "nfl_team": "IND"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "",
-    "manager": "Bountyhunters1",
-    "player_id": 7588,
-    "player_name": "Javonte Williams",
+    "player_id": 6806,
+    "player_name": "J.K. Dobbins",
     "pos": "RB",
-    "nfl_team": "DAL"
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": 7670,
-    "player_name": "Joshua Palmer",
+    "player_id": 7049,
+    "player_name": "Jauan Jennings",
     "pos": "WR",
-    "nfl_team": "BUF"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": 8117,
-    "player_name": "Jalen Tolbert",
-    "pos": "WR",
+    "player_id": 8110,
+    "player_name": "Jake Ferguson",
+    "pos": "TE",
     "nfl_team": "DAL"
   },
   {
@@ -257,47 +247,57 @@
     "player_id": 8126,
     "player_name": "Wan'Dale Robinson",
     "pos": "WR",
-    "nfl_team": "NYG"
+    "nfl_team": "TEN"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": 8146,
-    "player_name": "Garrett Wilson",
+    "player_id": 8134,
+    "player_name": "Khalil Shakir",
     "pos": "WR",
-    "nfl_team": "NYJ"
+    "nfl_team": "BUF"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": 9997,
-    "player_name": "Zay Flowers",
+    "player_id": 8136,
+    "player_name": "Rachaad White",
+    "pos": "RB",
+    "nfl_team": "WAS"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "",
+    "manager": "Bountyhunters1",
+    "player_id": 8148,
+    "player_name": "Jameson Williams",
     "pos": "WR",
-    "nfl_team": "BAL"
+    "nfl_team": "DET"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "",
     "manager": "Bountyhunters1",
-    "player_id": "LAC",
+    "player_id": 8151,
+    "player_name": "Kenneth Walker III",
+    "pos": "RB",
+    "nfl_team": "KCC"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "",
+    "manager": "Bountyhunters1",
+    "player_id": "GB",
     "player_name": "",
     "pos": "",
     "nfl_team": ""
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "The Fantasy Reaper",
-    "manager": "jeancmoy21",
-    "player_id": 11571,
-    "player_name": "Isaiah Davis",
-    "pos": "RB",
-    "nfl_team": "NYJ"
   },
   {
     "league_id": "1182360976637104128",
@@ -314,9 +314,19 @@
     "league_name": "Show Me Your TDs",
     "team_name": "The Fantasy Reaper",
     "manager": "jeancmoy21",
-    "player_id": 11655,
-    "player_name": "Tyrone Tracy",
+    "player_id": 11586,
+    "player_name": "Blake Corum",
     "pos": "RB",
+    "nfl_team": "LAR"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "The Fantasy Reaper",
+    "manager": "jeancmoy21",
+    "player_id": 11597,
+    "player_name": "Theo Johnson",
+    "pos": "TE",
     "nfl_team": "NYG"
   },
   {
@@ -324,20 +334,60 @@
     "league_name": "Show Me Your TDs",
     "team_name": "The Fantasy Reaper",
     "manager": "jeancmoy21",
-    "player_id": 2309,
-    "player_name": "Amari Cooper",
+    "player_id": 11610,
+    "player_name": "Malik Washington",
     "pos": "WR",
-    "nfl_team": "BUF"
+    "nfl_team": "MIA"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "The Fantasy Reaper",
     "manager": "jeancmoy21",
-    "player_id": 6797,
-    "player_name": "Justin Herbert",
+    "player_id": 12508,
+    "player_name": "Jaxson Dart",
     "pos": "QB",
-    "nfl_team": "LAC"
+    "nfl_team": "NYG"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "The Fantasy Reaper",
+    "manager": "jeancmoy21",
+    "player_id": 12519,
+    "player_name": "Luther Burden",
+    "pos": "WR",
+    "nfl_team": "CHI"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "The Fantasy Reaper",
+    "manager": "jeancmoy21",
+    "player_id": 12534,
+    "player_name": "Kyle Monangai",
+    "pos": "RB",
+    "nfl_team": "CHI"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "The Fantasy Reaper",
+    "manager": "jeancmoy21",
+    "player_id": 5012,
+    "player_name": "Mark Andrews",
+    "pos": "TE",
+    "nfl_team": "BAL"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "The Fantasy Reaper",
+    "manager": "jeancmoy21",
+    "player_id": 7525,
+    "player_name": "DeVonta Smith",
+    "pos": "WR",
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1182360976637104128",
@@ -347,7 +397,7 @@
     "player_id": 7526,
     "player_name": "Jaylen Waddle",
     "pos": "WR",
-    "nfl_team": "MIA"
+    "nfl_team": "DEN"
   },
   {
     "league_id": "1182360976637104128",
@@ -364,49 +414,19 @@
     "league_name": "Show Me Your TDs",
     "team_name": "The Fantasy Reaper",
     "manager": "jeancmoy21",
-    "player_id": 8111,
-    "player_name": "Cade Otton",
-    "pos": "TE",
-    "nfl_team": "TBB"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "The Fantasy Reaper",
-    "manager": "jeancmoy21",
-    "player_id": 8144,
-    "player_name": "Chris Olave",
-    "pos": "WR",
-    "nfl_team": "NOS"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "The Fantasy Reaper",
-    "manager": "jeancmoy21",
-    "player_id": 8150,
-    "player_name": "Kyren Williams",
+    "player_id": 9224,
+    "player_name": "Chase Brown",
     "pos": "RB",
-    "nfl_team": "LAR"
+    "nfl_team": "CIN"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "The Fantasy Reaper",
     "manager": "jeancmoy21",
-    "player_id": 9502,
-    "player_name": "Tank Dell",
+    "player_id": 9488,
+    "player_name": "Jaxon Smith-Njigba",
     "pos": "WR",
-    "nfl_team": "HOU"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "The Fantasy Reaper",
-    "manager": "jeancmoy21",
-    "player_id": 9753,
-    "player_name": "Zach Charbonnet",
-    "pos": "RB",
     "nfl_team": "SEA"
   },
   {
@@ -414,17 +434,7 @@
     "league_name": "Show Me Your TDs",
     "team_name": "The Fantasy Reaper",
     "manager": "jeancmoy21",
-    "player_id": 9754,
-    "player_name": "Quentin Johnston",
-    "pos": "WR",
-    "nfl_team": "LAC"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "The Fantasy Reaper",
-    "manager": "jeancmoy21",
-    "player_id": "ARI",
+    "player_id": "CHI",
     "player_name": "",
     "pos": "",
     "nfl_team": ""
@@ -432,87 +442,77 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "The Fantasy Reaper",
-    "manager": "jeancmoy21",
-    "player_id": "GB",
-    "player_name": "",
-    "pos": "",
-    "nfl_team": ""
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
+    "team_name": "Gibbs me Moore",
     "manager": "davidtaylor13",
-    "player_id": 10444,
-    "player_name": "Cedric Tillman",
-    "pos": "WR",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
-    "manager": "davidtaylor13",
-    "player_id": 11560,
-    "player_name": "Caleb Williams",
-    "pos": "QB",
-    "nfl_team": "CHI"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
-    "manager": "davidtaylor13",
-    "player_id": 1234,
-    "player_name": "Russell Wilson",
-    "pos": "QB",
-    "nfl_team": "NYG"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
-    "manager": "davidtaylor13",
-    "player_id": 4066,
-    "player_name": "Evan Engram",
-    "pos": "TE",
+    "player_id": 12489,
+    "player_name": "RJ Harvey",
+    "pos": "RB",
     "nfl_team": "DEN"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
+    "team_name": "Gibbs me Moore",
     "manager": "davidtaylor13",
-    "player_id": 4983,
-    "player_name": "D.J. Moore",
+    "player_id": 12507,
+    "player_name": "Omarion Hampton",
+    "pos": "RB",
+    "nfl_team": "LAC"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Gibbs me Moore",
+    "manager": "davidtaylor13",
+    "player_id": 2449,
+    "player_name": "Stefon Diggs",
     "pos": "WR",
-    "nfl_team": "CHI"
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
+    "team_name": "Gibbs me Moore",
     "manager": "davidtaylor13",
-    "player_id": 6130,
-    "player_name": "Devin Singletary",
-    "pos": "RB",
-    "nfl_team": "NYG"
+    "player_id": 3214,
+    "player_name": "Hunter Henry",
+    "pos": "TE",
+    "nfl_team": "NEP"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
+    "team_name": "Gibbs me Moore",
     "manager": "davidtaylor13",
-    "player_id": 6938,
-    "player_name": "Cam Akers",
-    "pos": "RB",
-    "nfl_team": "MIN"
+    "player_id": 5947,
+    "player_name": "Jakobi Meyers",
+    "pos": "WR",
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
+    "team_name": "Gibbs me Moore",
+    "manager": "davidtaylor13",
+    "player_id": 6797,
+    "player_name": "Justin Herbert",
+    "pos": "QB",
+    "nfl_team": "LAC"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Gibbs me Moore",
+    "manager": "davidtaylor13",
+    "player_id": 7523,
+    "player_name": "Trevor Lawrence",
+    "pos": "QB",
+    "nfl_team": "JAC"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Gibbs me Moore",
     "manager": "davidtaylor13",
     "player_id": 8112,
     "player_name": "Drake London",
@@ -522,27 +522,17 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
+    "team_name": "Gibbs me Moore",
     "manager": "davidtaylor13",
-    "player_id": 8134,
-    "player_name": "Khalil Shakir",
-    "pos": "WR",
-    "nfl_team": "BUF"
+    "player_id": 8154,
+    "player_name": "Brian Robinson",
+    "pos": "RB",
+    "nfl_team": "ATL"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
-    "manager": "davidtaylor13",
-    "player_id": 8137,
-    "player_name": "George Pickens",
-    "pos": "WR",
-    "nfl_team": "DAL"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
+    "team_name": "Gibbs me Moore",
     "manager": "davidtaylor13",
     "player_id": 9221,
     "player_name": "Jahmyr Gibbs",
@@ -552,29 +542,29 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
+    "team_name": "Gibbs me Moore",
     "manager": "davidtaylor13",
-    "player_id": 9501,
-    "player_name": "Demario Douglas",
+    "player_id": 9493,
+    "player_name": "Puka Nacua",
     "pos": "WR",
-    "nfl_team": "NEP"
+    "nfl_team": "LAR"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
+    "team_name": "Gibbs me Moore",
     "manager": "davidtaylor13",
-    "player_id": 9757,
-    "player_name": "Kendre Miller",
-    "pos": "RB",
-    "nfl_team": "NOS"
+    "player_id": 9997,
+    "player_name": "Zay Flowers",
+    "pos": "WR",
+    "nfl_team": "BAL"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Big Diggs Energy",
+    "team_name": "Gibbs me Moore",
     "manager": "davidtaylor13",
-    "player_id": "CHI",
+    "player_id": "BUF",
     "player_name": "",
     "pos": "",
     "nfl_team": ""
@@ -582,87 +572,77 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
+    "team_name": "Gibbs me Moore",
+    "manager": "davidtaylor13",
+    "player_id": "TB",
+    "player_name": "",
+    "pos": "",
+    "nfl_team": ""
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Swift Waddle to the Pitts",
     "manager": "MrBBQ",
-    "player_id": 11651,
-    "player_name": "Isaac Guerendo",
+    "player_id": 11560,
+    "player_name": "Caleb Williams",
+    "pos": "QB",
+    "nfl_team": "CHI"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Swift Waddle to the Pitts",
+    "manager": "MrBBQ",
+    "player_id": 12490,
+    "player_name": "Bhayshul Tuten",
     "pos": "RB",
-    "nfl_team": "SFO"
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
+    "team_name": "Swift Waddle to the Pitts",
     "manager": "MrBBQ",
-    "player_id": 1426,
-    "player_name": "DeAndre Hopkins",
-    "pos": "WR",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
-    "manager": "MrBBQ",
-    "player_id": 2374,
-    "player_name": "Tyler Lockett",
-    "pos": "WR",
-    "nfl_team": "TEN"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
-    "manager": "MrBBQ",
-    "player_id": 3198,
-    "player_name": "Derrick Henry",
+    "player_id": 12495,
+    "player_name": "Ollie Gordon II",
     "pos": "RB",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
-    "manager": "MrBBQ",
-    "player_id": 4144,
-    "player_name": "Jonnu Smith",
-    "pos": "TE",
     "nfl_team": "MIA"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
+    "team_name": "Swift Waddle to the Pitts",
     "manager": "MrBBQ",
-    "player_id": 5846,
-    "player_name": "DK Metcalf",
-    "pos": "WR",
-    "nfl_team": "PIT"
+    "player_id": 12533,
+    "player_name": "Jacory Croskey-Merritt",
+    "pos": "RB",
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
+    "team_name": "Swift Waddle to the Pitts",
     "manager": "MrBBQ",
-    "player_id": 5849,
-    "player_name": "Kyler Murray",
-    "pos": "QB",
-    "nfl_team": "ARI"
+    "player_id": 4018,
+    "player_name": "Joe Mixon",
+    "pos": "RB",
+    "nfl_team": "SEA"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
+    "team_name": "Swift Waddle to the Pitts",
     "manager": "MrBBQ",
-    "player_id": 6768,
-    "player_name": "Tua Tagovailoa",
-    "pos": "QB",
-    "nfl_team": "MIA"
+    "player_id": 6790,
+    "player_name": "D'Andre Swift",
+    "pos": "RB",
+    "nfl_team": "CHI"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
+    "team_name": "Swift Waddle to the Pitts",
     "manager": "MrBBQ",
     "player_id": 6794,
     "player_name": "Justin Jefferson",
@@ -672,17 +652,27 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
+    "team_name": "Swift Waddle to the Pitts",
     "manager": "MrBBQ",
-    "player_id": 7021,
-    "player_name": "Rico Dowdle",
-    "pos": "RB",
-    "nfl_team": "CAR"
+    "player_id": 6801,
+    "player_name": "Tee Higgins",
+    "pos": "WR",
+    "nfl_team": "CIN"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
+    "team_name": "Swift Waddle to the Pitts",
+    "manager": "MrBBQ",
+    "player_id": 7553,
+    "player_name": "Kyle Pitts",
+    "pos": "TE",
+    "nfl_team": "ATL"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Swift Waddle to the Pitts",
     "manager": "MrBBQ",
     "player_id": 8130,
     "player_name": "Trey McBride",
@@ -692,29 +682,49 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
+    "team_name": "Swift Waddle to the Pitts",
     "manager": "MrBBQ",
-    "player_id": 8136,
-    "player_name": "Rachaad White",
+    "player_id": 9500,
+    "player_name": "Josh Downs",
+    "pos": "WR",
+    "nfl_team": "KCC"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Swift Waddle to the Pitts",
+    "manager": "MrBBQ",
+    "player_id": 9506,
+    "player_name": "Sean Tucker",
     "pos": "RB",
     "nfl_team": "TBB"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
+    "team_name": "Swift Waddle to the Pitts",
     "manager": "MrBBQ",
-    "player_id": 9224,
-    "player_name": "Chase Brown",
-    "pos": "RB",
-    "nfl_team": "CIN"
+    "player_id": 9756,
+    "player_name": "Jordan Addison",
+    "pos": "WR",
+    "nfl_team": "MIN"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "You Wanna Bang My Cousins",
+    "team_name": "Swift Waddle to the Pitts",
     "manager": "MrBBQ",
-    "player_id": "MIA",
+    "player_id": "CLE",
+    "player_name": "",
+    "pos": "",
+    "nfl_team": ""
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Swift Waddle to the Pitts",
+    "manager": "MrBBQ",
+    "player_id": "NE",
     "player_name": "",
     "pos": "",
     "nfl_team": ""
@@ -724,40 +734,10 @@
     "league_name": "Show Me Your TDs",
     "team_name": "OmahaPM18",
     "manager": "gregrr88",
-    "player_id": 10859,
-    "player_name": "Sam LaPorta",
+    "player_id": 1466,
+    "player_name": "Travis Kelce",
     "pos": "TE",
-    "nfl_team": "DET"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "OmahaPM18",
-    "manager": "gregrr88",
-    "player_id": 11626,
-    "player_name": "Xavier Legette",
-    "pos": "WR",
-    "nfl_team": "CAR"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "OmahaPM18",
-    "manager": "gregrr88",
-    "player_id": 1479,
-    "player_name": "Keenan Allen",
-    "pos": "WR",
-    "nfl_team": "CHI"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "OmahaPM18",
-    "manager": "gregrr88",
-    "player_id": 1689,
-    "player_name": "Adam Thielen",
-    "pos": "WR",
-    "nfl_team": "CAR"
+    "nfl_team": "KCC"
   },
   {
     "league_id": "1182360976637104128",
@@ -767,17 +747,47 @@
     "player_id": 2216,
     "player_name": "Mike Evans",
     "pos": "WR",
-    "nfl_team": "TBB"
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "OmahaPM18",
     "manager": "gregrr88",
-    "player_id": 4943,
-    "player_name": "Sam Darnold",
+    "player_id": 3198,
+    "player_name": "Derrick Henry",
+    "pos": "RB",
+    "nfl_team": "BAL"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "OmahaPM18",
+    "manager": "gregrr88",
+    "player_id": 4066,
+    "player_name": "Evan Engram",
+    "pos": "TE",
+    "nfl_team": "DEN"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "OmahaPM18",
+    "manager": "gregrr88",
+    "player_id": 4199,
+    "player_name": "Aaron Jones",
+    "pos": "RB",
+    "nfl_team": "MIN"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "OmahaPM18",
+    "manager": "gregrr88",
+    "player_id": 421,
+    "player_name": "Matthew Stafford",
     "pos": "QB",
-    "nfl_team": "SEA"
+    "nfl_team": "LAR"
   },
   {
     "league_id": "1182360976637104128",
@@ -804,30 +814,30 @@
     "league_name": "Show Me Your TDs",
     "team_name": "OmahaPM18",
     "manager": "gregrr88",
-    "player_id": 5844,
-    "player_name": "T.J. Hockenson",
-    "pos": "TE",
-    "nfl_team": "MIN"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "OmahaPM18",
-    "manager": "gregrr88",
-    "player_id": 6943,
-    "player_name": "Gabriel Davis",
+    "player_id": 5872,
+    "player_name": "Deebo Samuel",
     "pos": "WR",
-    "nfl_team": "FA"
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "OmahaPM18",
     "manager": "gregrr88",
-    "player_id": 7528,
-    "player_name": "Najee Harris",
-    "pos": "RB",
-    "nfl_team": "LAC"
+    "player_id": 6819,
+    "player_name": "Michael Pittman",
+    "pos": "WR",
+    "nfl_team": "PIT"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "OmahaPM18",
+    "manager": "gregrr88",
+    "player_id": 7002,
+    "player_name": "Juwan Johnson",
+    "pos": "TE",
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1182360976637104128",
@@ -837,34 +847,24 @@
     "player_id": 7543,
     "player_name": "Travis Etienne",
     "pos": "RB",
-    "nfl_team": "JAC"
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "OmahaPM18",
     "manager": "gregrr88",
-    "player_id": 7594,
-    "player_name": "Chuba Hubbard",
-    "pos": "RB",
-    "nfl_team": "CAR"
+    "player_id": 8183,
+    "player_name": "Brock Purdy",
+    "pos": "QB",
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "OmahaPM18",
     "manager": "gregrr88",
-    "player_id": 9756,
-    "player_name": "Jordan Addison",
-    "pos": "WR",
-    "nfl_team": "MIN"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "OmahaPM18",
-    "manager": "gregrr88",
-    "player_id": "BUF",
+    "player_id": "LAR",
     "player_name": "",
     "pos": "",
     "nfl_team": ""
@@ -884,48 +884,28 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Robzilla ?",
     "manager": "KingRobzilla",
-    "player_id": 11563,
-    "player_name": "Bo Nix",
-    "pos": "QB",
-    "nfl_team": "DEN"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Robzilla ?",
-    "manager": "KingRobzilla",
-    "player_id": 11579,
-    "player_name": "Audric Estime",
-    "pos": "RB",
-    "nfl_team": "DEN"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Robzilla ?",
-    "manager": "KingRobzilla",
-    "player_id": 11581,
-    "player_name": "MarShawn Lloyd",
-    "pos": "RB",
-    "nfl_team": "GBP"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Robzilla ?",
-    "manager": "KingRobzilla",
-    "player_id": 11618,
-    "player_name": "Jalen McMillan",
+    "player_id": 11620,
+    "player_name": "Rome Odunze",
     "pos": "WR",
-    "nfl_team": "TBB"
+    "nfl_team": "CHI"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Robzilla ?",
     "manager": "KingRobzilla",
-    "player_id": 4018,
-    "player_name": "Joe Mixon",
+    "player_id": 11625,
+    "player_name": "Adonai Mitchell",
+    "pos": "WR",
+    "nfl_team": "NYJ"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Robzilla ?",
+    "manager": "KingRobzilla",
+    "player_id": 12474,
+    "player_name": "Woody Marks",
     "pos": "RB",
     "nfl_team": "HOU"
   },
@@ -934,40 +914,90 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Robzilla ?",
     "manager": "KingRobzilla",
-    "player_id": 5987,
-    "player_name": "Alexander Mattison",
-    "pos": "RB",
-    "nfl_team": "MIA"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Robzilla ?",
-    "manager": "KingRobzilla",
-    "player_id": 8121,
-    "player_name": "Romeo Doubs",
+    "player_id": 12514,
+    "player_name": "Emeka Egbuka",
     "pos": "WR",
-    "nfl_team": "GBP"
+    "nfl_team": "TBB"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Robzilla ?",
     "manager": "KingRobzilla",
-    "player_id": 8210,
-    "player_name": "Chigoziem Okonkwo",
+    "player_id": 3257,
+    "player_name": "Jacoby Brissett",
+    "pos": "QB",
+    "nfl_team": "BAL"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Robzilla ?",
+    "manager": "KingRobzilla",
+    "player_id": 4217,
+    "player_name": "George Kittle",
     "pos": "TE",
-    "nfl_team": "TEN"
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Robzilla ?",
     "manager": "KingRobzilla",
-    "player_id": 9493,
-    "player_name": "Puka Nacua",
+    "player_id": 4381,
+    "player_name": "Taysom Hill",
+    "pos": "TE",
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Robzilla ?",
+    "manager": "KingRobzilla",
+    "player_id": 8132,
+    "player_name": "Tyler Allgeier",
+    "pos": "RB",
+    "nfl_team": "ARI"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Robzilla ?",
+    "manager": "KingRobzilla",
+    "player_id": 8144,
+    "player_name": "Chris Olave",
     "pos": "WR",
+    "nfl_team": "NOS"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Robzilla ?",
+    "manager": "KingRobzilla",
+    "player_id": 8150,
+    "player_name": "Kyren Williams",
+    "pos": "RB",
     "nfl_team": "LAR"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Robzilla ?",
+    "manager": "KingRobzilla",
+    "player_id": 8698,
+    "player_name": "Jake Tonges",
+    "pos": "TE",
+    "nfl_team": "SFO"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Robzilla ?",
+    "manager": "KingRobzilla",
+    "player_id": 9487,
+    "player_name": "Parker Washington",
+    "pos": "WR",
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1182360976637104128",
@@ -984,7 +1014,7 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Robzilla ?",
     "manager": "KingRobzilla",
-    "player_id": "SEA",
+    "player_id": "HOU",
     "player_name": "",
     "pos": "",
     "nfl_team": ""
@@ -992,8 +1022,28 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
+    "team_name": "The new guy!",
+    "manager": "lerer00",
+    "player_id": 10236,
+    "player_name": "Dalton Kincaid",
+    "pos": "TE",
+    "nfl_team": "BUF"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "The new guy!",
+    "manager": "lerer00",
+    "player_id": 11627,
+    "player_name": "Troy Franklin",
+    "pos": "WR",
+    "nfl_team": "DEN"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "The new guy!",
+    "manager": "lerer00",
     "player_id": 11631,
     "player_name": "Brian Thomas Jr.",
     "pos": "WR",
@@ -1002,58 +1052,58 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
-    "player_id": 4039,
-    "player_name": "Cooper Kupp",
-    "pos": "WR",
-    "nfl_team": "SEA"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
-    "player_id": 4137,
-    "player_name": "James Conner",
+    "team_name": "The new guy!",
+    "manager": "lerer00",
+    "player_id": 11655,
+    "player_name": "Tyrone Tracy",
     "pos": "RB",
-    "nfl_team": "ARI"
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
-    "player_id": 4217,
-    "player_name": "George Kittle",
+    "team_name": "The new guy!",
+    "manager": "lerer00",
+    "player_id": 12506,
+    "player_name": "Harold Fannin",
     "pos": "TE",
-    "nfl_team": "SFO"
+    "nfl_team": "CLE"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
-    "player_id": 5022,
-    "player_name": "Dallas Goedert",
-    "pos": "TE",
-    "nfl_team": "PHI"
+    "team_name": "The new guy!",
+    "manager": "lerer00",
+    "player_id": 4988,
+    "player_name": "Nick Chubb",
+    "pos": "RB",
+    "nfl_team": "FA"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
-    "player_id": 5859,
-    "player_name": "A.J. Brown",
+    "team_name": "The new guy!",
+    "manager": "lerer00",
+    "player_id": 5846,
+    "player_name": "DK Metcalf",
     "pos": "WR",
-    "nfl_team": "PHI"
+    "nfl_team": "PIT"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
+    "team_name": "The new guy!",
+    "manager": "lerer00",
+    "player_id": 5927,
+    "player_name": "Terry McLaurin",
+    "pos": "WR",
+    "nfl_team": "WAS"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "The new guy!",
+    "manager": "lerer00",
     "player_id": 6904,
     "player_name": "Jalen Hurts",
     "pos": "QB",
@@ -1062,69 +1112,49 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
-    "player_id": 7049,
-    "player_name": "Jauan Jennings",
+    "team_name": "The new guy!",
+    "manager": "lerer00",
+    "player_id": 8137,
+    "player_name": "George Pickens",
     "pos": "WR",
-    "nfl_team": "SFO"
+    "nfl_team": "DAL"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
-    "player_id": 7090,
-    "player_name": "Darnell Mooney",
+    "team_name": "The new guy!",
+    "manager": "lerer00",
+    "player_id": 8138,
+    "player_name": "James Cook",
+    "pos": "RB",
+    "nfl_team": "BUF"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "The new guy!",
+    "manager": "lerer00",
+    "player_id": 8147,
+    "player_name": "John Metchie",
     "pos": "WR",
-    "nfl_team": "ATL"
+    "nfl_team": "CAR"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
-    "player_id": 8143,
-    "player_name": "Jerome Ford",
-    "pos": "RB",
-    "nfl_team": "CLE"
+    "team_name": "The new guy!",
+    "manager": "lerer00",
+    "player_id": "NO",
+    "player_name": "",
+    "pos": "",
+    "nfl_team": ""
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
-    "player_id": 8151,
-    "player_name": "Kenneth Walker III",
-    "pos": "RB",
-    "nfl_team": "SEA"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
-    "player_id": 8154,
-    "player_name": "Brian Robinson",
-    "pos": "RB",
-    "nfl_team": "WAS"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
-    "player_id": 9500,
-    "player_name": "Josh Downs",
-    "pos": "WR",
-    "nfl_team": "IND"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Willie Beamen",
-    "manager": "DaWanted",
-    "player_id": "JAX",
+    "team_name": "The new guy!",
+    "manager": "lerer00",
+    "player_id": "PIT",
     "player_name": "",
     "pos": "",
     "nfl_team": ""
@@ -1134,60 +1164,90 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Taylor Park Boys",
     "manager": "permanentwaves",
-    "player_id": 11624,
-    "player_name": "Xavier Worthy",
-    "pos": "WR",
-    "nfl_team": "KCC"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Taylor Park Boys",
-    "manager": "permanentwaves",
-    "player_id": 11647,
-    "player_name": "Kimani Vidal",
-    "pos": "RB",
-    "nfl_team": "LAC"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Taylor Park Boys",
-    "manager": "permanentwaves",
-    "player_id": 2133,
-    "player_name": "Davante Adams",
-    "pos": "WR",
-    "nfl_team": "LAR"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Taylor Park Boys",
-    "manager": "permanentwaves",
-    "player_id": 4892,
-    "player_name": "Baker Mayfield",
+    "player_id": 11563,
+    "player_name": "Bo Nix",
     "pos": "QB",
-    "nfl_team": "TBB"
+    "nfl_team": "DEN"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Taylor Park Boys",
     "manager": "permanentwaves",
-    "player_id": 5012,
-    "player_name": "Mark Andrews",
-    "pos": "TE",
-    "nfl_team": "BAL"
+    "player_id": 12481,
+    "player_name": "Cam Skattebo",
+    "pos": "RB",
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Taylor Park Boys",
     "manager": "permanentwaves",
-    "player_id": 6801,
-    "player_name": "Tee Higgins",
+    "player_id": 12526,
+    "player_name": "Tetairoa McMillan",
     "pos": "WR",
-    "nfl_team": "CIN"
+    "nfl_team": "CAR"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Taylor Park Boys",
+    "manager": "permanentwaves",
+    "player_id": 12529,
+    "player_name": "TreVeyon Henderson",
+    "pos": "RB",
+    "nfl_team": "NEP"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Taylor Park Boys",
+    "manager": "permanentwaves",
+    "player_id": 4983,
+    "player_name": "D.J. Moore",
+    "pos": "WR",
+    "nfl_team": "BUF"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Taylor Park Boys",
+    "manager": "permanentwaves",
+    "player_id": 5022,
+    "player_name": "Dallas Goedert",
+    "pos": "TE",
+    "nfl_team": "PHI"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Taylor Park Boys",
+    "manager": "permanentwaves",
+    "player_id": 5859,
+    "player_name": "A.J. Brown",
+    "pos": "WR",
+    "nfl_team": "NEP"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Taylor Park Boys",
+    "manager": "permanentwaves",
+    "player_id": 5892,
+    "player_name": "David Montgomery",
+    "pos": "RB",
+    "nfl_team": "HOU"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Taylor Park Boys",
+    "manager": "permanentwaves",
+    "player_id": 5967,
+    "player_name": "Tony Pollard",
+    "pos": "RB",
+    "nfl_team": "TEN"
   },
   {
     "league_id": "1182360976637104128",
@@ -1214,29 +1274,29 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Taylor Park Boys",
     "manager": "permanentwaves",
-    "player_id": 7611,
-    "player_name": "Rhamondre Stevenson",
+    "player_id": 7588,
+    "player_name": "Javonte Williams",
     "pos": "RB",
-    "nfl_team": "NEP"
+    "nfl_team": "DAL"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Taylor Park Boys",
     "manager": "permanentwaves",
-    "player_id": 8138,
-    "player_name": "James Cook",
+    "player_id": 7607,
+    "player_name": "Michael Carter",
     "pos": "RB",
-    "nfl_team": "BUF"
+    "nfl_team": "TEN"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Taylor Park Boys",
     "manager": "permanentwaves",
-    "player_id": 9225,
-    "player_name": "Tank Bigsby",
-    "pos": "RB",
+    "player_id": 9480,
+    "player_name": "Brenton Strange",
+    "pos": "TE",
     "nfl_team": "JAC"
   },
   {
@@ -1244,17 +1304,7 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Taylor Park Boys",
     "manager": "permanentwaves",
-    "player_id": 9226,
-    "player_name": "De'Von Achane",
-    "pos": "RB",
-    "nfl_team": "MIA"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Taylor Park Boys",
-    "manager": "permanentwaves",
-    "player_id": "IND",
+    "player_id": "DEN",
     "player_name": "",
     "pos": "",
     "nfl_team": ""
@@ -1264,10 +1314,10 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Pats nation",
     "manager": "emile1414",
-    "player_id": 11583,
-    "player_name": "Jonathon Brooks",
-    "pos": "RB",
-    "nfl_team": "CAR"
+    "player_id": 11564,
+    "player_name": "Drake Maye",
+    "pos": "QB",
+    "nfl_team": "NEP"
   },
   {
     "league_id": "1182360976637104128",
@@ -1284,10 +1334,40 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Pats nation",
     "manager": "emile1414",
-    "player_id": 11620,
-    "player_name": "Rome Odunze",
+    "player_id": 11637,
+    "player_name": "Keon Coleman",
     "pos": "WR",
-    "nfl_team": "CHI"
+    "nfl_team": "BUF"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Pats nation",
+    "manager": "emile1414",
+    "player_id": 12512,
+    "player_name": "Quinshon Judkins",
+    "pos": "RB",
+    "nfl_team": "CLE"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Pats nation",
+    "manager": "emile1414",
+    "player_id": 1339,
+    "player_name": "Zach Ertz",
+    "pos": "TE",
+    "nfl_team": "PHI"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Pats nation",
+    "manager": "emile1414",
+    "player_id": 2133,
+    "player_name": "Davante Adams",
+    "pos": "WR",
+    "nfl_team": "LAR"
   },
   {
     "league_id": "1182360976637104128",
@@ -1304,80 +1384,10 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Pats nation",
     "manager": "emile1414",
-    "player_id": 3321,
-    "player_name": "Tyreek Hill",
-    "pos": "WR",
-    "nfl_team": "MIA"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Pats nation",
-    "manager": "emile1414",
     "player_id": 4034,
     "player_name": "Christian McCaffrey",
     "pos": "RB",
     "nfl_team": "SFO"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Pats nation",
-    "manager": "emile1414",
-    "player_id": 4046,
-    "player_name": "Patrick Mahomes",
-    "pos": "QB",
-    "nfl_team": "KCC"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Pats nation",
-    "manager": "emile1414",
-    "player_id": 4098,
-    "player_name": "Kareem Hunt",
-    "pos": "RB",
-    "nfl_team": "KCC"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Pats nation",
-    "manager": "emile1414",
-    "player_id": 4199,
-    "player_name": "Aaron Jones",
-    "pos": "RB",
-    "nfl_team": "MIN"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Pats nation",
-    "manager": "emile1414",
-    "player_id": 4663,
-    "player_name": "Austin Ekeler",
-    "pos": "RB",
-    "nfl_team": "WAS"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Pats nation",
-    "manager": "emile1414",
-    "player_id": 4981,
-    "player_name": "Calvin Ridley",
-    "pos": "WR",
-    "nfl_team": "TEN"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Pats nation",
-    "manager": "emile1414",
-    "player_id": 4988,
-    "player_name": "Nick Chubb",
-    "pos": "RB",
-    "nfl_team": "FA"
   },
   {
     "league_id": "1182360976637104128",
@@ -1394,27 +1404,47 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Pats nation",
     "manager": "emile1414",
-    "player_id": 7525,
-    "player_name": "DeVonta Smith",
-    "pos": "WR",
-    "nfl_team": "PHI"
+    "player_id": 7567,
+    "player_name": "Kenneth Gainwell",
+    "pos": "RB",
+    "nfl_team": "TBB"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Pats nation",
     "manager": "emile1414",
-    "player_id": 7571,
-    "player_name": "Rashod Bateman",
-    "pos": "WR",
-    "nfl_team": "BAL"
+    "player_id": 7611,
+    "player_name": "Rhamondre Stevenson",
+    "pos": "RB",
+    "nfl_team": "NEP"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Pats nation",
     "manager": "emile1414",
-    "player_id": "PHI",
+    "player_id": 9504,
+    "player_name": "Kayshon Boutte",
+    "pos": "WR",
+    "nfl_team": "HOU"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Pats nation",
+    "manager": "emile1414",
+    "player_id": 9754,
+    "player_name": "Quentin Johnston",
+    "pos": "WR",
+    "nfl_team": "LAC"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Pats nation",
+    "manager": "emile1414",
+    "player_id": "DET",
     "player_name": "",
     "pos": "",
     "nfl_team": ""
@@ -1427,27 +1457,67 @@
     "player_id": 11628,
     "player_name": "Marvin Harrison Jr.",
     "pos": "WR",
-    "nfl_team": "ARI"
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Necessary Roughness ?",
     "manager": "Pettrochy",
-    "player_id": 2449,
-    "player_name": "Stefon Diggs",
+    "player_id": 1479,
+    "player_name": "Keenan Allen",
     "pos": "WR",
-    "nfl_team": "NEP"
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Necessary Roughness ?",
     "manager": "Pettrochy",
-    "player_id": 2749,
-    "player_name": "Raheem Mostert",
+    "player_id": 4037,
+    "player_name": "Chris Godwin",
+    "pos": "WR",
+    "nfl_team": "TBB"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Necessary Roughness ?",
+    "manager": "Pettrochy",
+    "player_id": 4039,
+    "player_name": "Cooper Kupp",
+    "pos": "WR",
+    "nfl_team": "SEA"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Necessary Roughness ?",
+    "manager": "Pettrochy",
+    "player_id": 4098,
+    "player_name": "Kareem Hunt",
     "pos": "RB",
-    "nfl_team": "LVR"
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Necessary Roughness ?",
+    "manager": "Pettrochy",
+    "player_id": 4144,
+    "player_name": "Jonnu Smith",
+    "pos": "TE",
+    "nfl_team": "GBP"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Necessary Roughness ?",
+    "manager": "Pettrochy",
+    "player_id": 4663,
+    "player_name": "Austin Ekeler",
+    "pos": "RB",
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1182360976637104128",
@@ -1464,79 +1534,9 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Necessary Roughness ?",
     "manager": "Pettrochy",
-    "player_id": 5892,
-    "player_name": "David Montgomery",
-    "pos": "RB",
-    "nfl_team": "DET"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Necessary Roughness ?",
-    "manager": "Pettrochy",
-    "player_id": 5967,
-    "player_name": "Tony Pollard",
-    "pos": "RB",
-    "nfl_team": "TEN"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Necessary Roughness ?",
-    "manager": "Pettrochy",
-    "player_id": 5995,
-    "player_name": "Justice Hill",
-    "pos": "RB",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Necessary Roughness ?",
-    "manager": "Pettrochy",
-    "player_id": 6149,
-    "player_name": "Darius Slayton",
-    "pos": "WR",
-    "nfl_team": "NYG"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Necessary Roughness ?",
-    "manager": "Pettrochy",
-    "player_id": 6783,
-    "player_name": "Jerry Jeudy",
-    "pos": "WR",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Necessary Roughness ?",
-    "manager": "Pettrochy",
-    "player_id": 6790,
-    "player_name": "D'Andre Swift",
-    "pos": "RB",
-    "nfl_team": "CHI"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Necessary Roughness ?",
-    "manager": "Pettrochy",
-    "player_id": 7496,
-    "player_name": "Nick Westbrook-Ikhine",
-    "pos": "WR",
-    "nfl_team": "MIA"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "Necessary Roughness ?",
-    "manager": "Pettrochy",
-    "player_id": 7553,
-    "player_name": "Kyle Pitts",
-    "pos": "TE",
+    "player_id": 5870,
+    "player_name": "Daniel Jones",
+    "pos": "QB",
     "nfl_team": "ATL"
   },
   {
@@ -1544,20 +1544,20 @@
     "league_name": "Show Me Your TDs",
     "team_name": "Necessary Roughness ?",
     "manager": "Pettrochy",
-    "player_id": 7596,
-    "player_name": "Elijah Moore",
+    "player_id": 8121,
+    "player_name": "Romeo Doubs",
     "pos": "WR",
-    "nfl_team": "BUF"
+    "nfl_team": "NEP"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Necessary Roughness ?",
     "manager": "Pettrochy",
-    "player_id": 8167,
-    "player_name": "Christian Watson",
-    "pos": "WR",
-    "nfl_team": "GBP"
+    "player_id": 8155,
+    "player_name": "Breece Hall",
+    "pos": "RB",
+    "nfl_team": "NYJ"
   },
   {
     "league_id": "1182360976637104128",
@@ -1567,24 +1567,34 @@
     "player_id": 8205,
     "player_name": "Isiah Pacheco",
     "pos": "RB",
-    "nfl_team": "KCC"
+    "nfl_team": "DET"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Necessary Roughness ?",
     "manager": "Pettrochy",
-    "player_id": 9508,
-    "player_name": "Tyjae Spears",
+    "player_id": 8228,
+    "player_name": "Jaylen Warren",
     "pos": "RB",
-    "nfl_team": "TEN"
+    "nfl_team": "PIT"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
     "team_name": "Necessary Roughness ?",
     "manager": "Pettrochy",
-    "player_id": "KC",
+    "player_id": 9226,
+    "player_name": "De'Von Achane",
+    "pos": "RB",
+    "nfl_team": "MIA"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "Necessary Roughness ?",
+    "manager": "Pettrochy",
+    "player_id": "PHI",
     "player_name": "",
     "pos": "",
     "nfl_team": ""
@@ -1592,27 +1602,17 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
+    "team_name": "A Glass of Charbonnet ",
     "manager": "FluentCrab",
-    "player_id": 10222,
-    "player_name": "Jayden Reed",
+    "player_id": 11624,
+    "player_name": "Xavier Worthy",
     "pos": "WR",
-    "nfl_team": "GBP"
+    "nfl_team": "KCC"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
-    "manager": "FluentCrab",
-    "player_id": 10236,
-    "player_name": "Dalton Kincaid",
-    "pos": "TE",
-    "nfl_team": "BUF"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
+    "team_name": "A Glass of Charbonnet ",
     "manager": "FluentCrab",
     "player_id": 11635,
     "player_name": "Ladd McConkey",
@@ -1622,27 +1622,57 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
+    "team_name": "A Glass of Charbonnet ",
     "manager": "FluentCrab",
-    "player_id": 11637,
-    "player_name": "Keon Coleman",
+    "player_id": 11638,
+    "player_name": "Ricky Pearsall",
     "pos": "WR",
-    "nfl_team": "BUF"
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
+    "team_name": "A Glass of Charbonnet ",
     "manager": "FluentCrab",
-    "player_id": 3200,
-    "player_name": "Sterling Shepard",
+    "player_id": 11646,
+    "player_name": "Jalen Coker",
     "pos": "WR",
-    "nfl_team": "TBB"
+    "nfl_team": "CAR"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
+    "team_name": "A Glass of Charbonnet ",
+    "manager": "FluentCrab",
+    "player_id": 12527,
+    "player_name": "Ashton Jeanty",
+    "pos": "RB",
+    "nfl_team": "LVR"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "A Glass of Charbonnet ",
+    "manager": "FluentCrab",
+    "player_id": 2505,
+    "player_name": "Darren Waller",
+    "pos": "TE",
+    "nfl_team": "CAR"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "A Glass of Charbonnet ",
+    "manager": "FluentCrab",
+    "player_id": 3294,
+    "player_name": "Dak Prescott",
+    "pos": "QB",
+    "nfl_team": "DAL"
+  },
+  {
+    "league_id": "1182360976637104128",
+    "league_name": "Show Me Your TDs",
+    "team_name": "A Glass of Charbonnet ",
     "manager": "FluentCrab",
     "player_id": 5850,
     "player_name": "Josh Jacobs",
@@ -1652,17 +1682,17 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
+    "team_name": "A Glass of Charbonnet ",
     "manager": "FluentCrab",
-    "player_id": 7002,
-    "player_name": "Juwan Johnson",
-    "pos": "TE",
-    "nfl_team": "NOS"
+    "player_id": 7021,
+    "player_name": "Rico Dowdle",
+    "pos": "RB",
+    "nfl_team": "PIT"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
+    "team_name": "A Glass of Charbonnet ",
     "manager": "FluentCrab",
     "player_id": 7569,
     "player_name": "Nico Collins",
@@ -1672,59 +1702,39 @@
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
+    "team_name": "A Glass of Charbonnet ",
     "manager": "FluentCrab",
-    "player_id": 8132,
-    "player_name": "Tyler Allgeier",
+    "player_id": 7594,
+    "player_name": "Chuba Hubbard",
     "pos": "RB",
-    "nfl_team": "ATL"
+    "nfl_team": "CAR"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
+    "team_name": "A Glass of Charbonnet ",
     "manager": "FluentCrab",
-    "player_id": 8148,
-    "player_name": "Jameson Williams",
-    "pos": "WR",
-    "nfl_team": "DET"
+    "player_id": 8111,
+    "player_name": "Cade Otton",
+    "pos": "TE",
+    "nfl_team": "TBB"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
+    "team_name": "A Glass of Charbonnet ",
     "manager": "FluentCrab",
-    "player_id": 8155,
-    "player_name": "Breece Hall",
+    "player_id": 9753,
+    "player_name": "Zach Charbonnet",
     "pos": "RB",
-    "nfl_team": "NYJ"
+    "nfl_team": "SEA"
   },
   {
     "league_id": "1182360976637104128",
     "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
+    "team_name": "A Glass of Charbonnet ",
     "manager": "FluentCrab",
-    "player_id": 9758,
-    "player_name": "C.J. Stroud",
-    "pos": "QB",
-    "nfl_team": "HOU"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
-    "manager": "FluentCrab",
-    "player_id": 9999,
-    "player_name": "Will Levis",
-    "pos": "QB",
-    "nfl_team": "TEN"
-  },
-  {
-    "league_id": "1182360976637104128",
-    "league_name": "Show Me Your TDs",
-    "team_name": "The Breece is Right",
-    "manager": "FluentCrab",
-    "player_id": "TB",
+    "player_id": "SEA",
     "player_name": "",
     "pos": "",
     "nfl_team": ""
