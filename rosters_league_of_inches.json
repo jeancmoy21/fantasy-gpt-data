@@ -2,17 +2,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
-    "manager": "HeySanchez",
-    "player_id": 10225,
-    "player_name": "Jonathan Mingo",
-    "pos": "WR",
-    "nfl_team": "DAL"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 10226,
     "player_name": "Andrei Iosivas",
@@ -22,27 +12,17 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 10444,
     "player_name": "Cedric Tillman",
     "pos": "WR",
-    "nfl_team": "CLE"
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
-    "manager": "HeySanchez",
-    "player_id": 11557,
-    "player_name": "Joe Milton",
-    "pos": "QB",
-    "nfl_team": "DAL"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 11563,
     "player_name": "Bo Nix",
@@ -52,7 +32,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 11583,
     "player_name": "Jonathon Brooks",
@@ -62,17 +42,17 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 11625,
     "player_name": "Adonai Mitchell",
     "pos": "WR",
-    "nfl_team": "IND"
+    "nfl_team": "NYJ"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 11637,
     "player_name": "Keon Coleman",
@@ -82,7 +62,27 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
+    "manager": "HeySanchez",
+    "player_id": 12455,
+    "player_name": "Brashard Smith",
+    "pos": "RB",
+    "nfl_team": "KCC"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Judkins and Dragons ",
+    "manager": "HeySanchez",
+    "player_id": 12489,
+    "player_name": "RJ Harvey",
+    "pos": "RB",
+    "nfl_team": "DEN"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 12501,
     "player_name": "Matthew Golden",
@@ -92,7 +92,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 12512,
     "player_name": "Quinshon Judkins",
@@ -102,37 +102,37 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
-    "player_id": 2309,
-    "player_name": "Amari Cooper",
+    "player_id": 12541,
+    "player_name": "Dont'e Thornton",
     "pos": "WR",
+    "nfl_team": "LVR"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Judkins and Dragons ",
+    "manager": "HeySanchez",
+    "player_id": 4033,
+    "player_name": "David Njoku",
+    "pos": "TE",
+    "nfl_team": "LAC"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Judkins and Dragons ",
+    "manager": "HeySanchez",
+    "player_id": 5906,
+    "player_name": "Dawson Knox",
+    "pos": "TE",
     "nfl_team": "BUF"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
-    "manager": "HeySanchez",
-    "player_id": 4033,
-    "player_name": "David Njoku",
-    "pos": "TE",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
-    "manager": "HeySanchez",
-    "player_id": 4144,
-    "player_name": "Jonnu Smith",
-    "pos": "TE",
-    "nfl_team": "MIA"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 5927,
     "player_name": "Terry McLaurin",
@@ -142,27 +142,27 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 5947,
     "player_name": "Jakobi Meyers",
     "pos": "WR",
-    "nfl_team": "LVR"
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
-    "player_id": 5987,
-    "player_name": "Alexander Mattison",
+    "player_id": 6130,
+    "player_name": "Devin Singletary",
     "pos": "RB",
-    "nfl_team": "MIA"
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 6770,
     "player_name": "Joe Burrow",
@@ -172,17 +172,17 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 7049,
     "player_name": "Jauan Jennings",
     "pos": "WR",
-    "nfl_team": "SFO"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 7525,
     "player_name": "DeVonta Smith",
@@ -192,37 +192,27 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
-    "player_id": 8138,
-    "player_name": "James Cook",
-    "pos": "RB",
-    "nfl_team": "BUF"
+    "player_id": 9228,
+    "player_name": "Bryce Young",
+    "pos": "QB",
+    "nfl_team": "CAR"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
-    "manager": "HeySanchez",
-    "player_id": 8143,
-    "player_name": "Jerome Ford",
-    "pos": "RB",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 9486,
     "player_name": "Dontayvion Wicks",
     "pos": "WR",
-    "nfl_team": "GBP"
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 9493,
     "player_name": "Puka Nacua",
@@ -232,12 +222,22 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "Pookie and the Gang",
+    "team_name": "Judkins and Dragons ",
     "manager": "HeySanchez",
     "player_id": 9500,
     "player_name": "Josh Downs",
     "pos": "WR",
-    "nfl_team": "IND"
+    "nfl_team": "KCC"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Judkins and Dragons ",
+    "manager": "HeySanchez",
+    "player_id": 9506,
+    "player_name": "Sean Tucker",
+    "pos": "RB",
+    "nfl_team": "TBB"
   },
   {
     "league_id": "1219823266667974656",
@@ -344,20 +344,10 @@
     "league_name": "League of inches",
     "team_name": "Jewel Runners",
     "manager": "Bholly92",
-    "player_id": 1166,
-    "player_name": "Kirk Cousins",
-    "pos": "QB",
-    "nfl_team": "ATL"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "Jewel Runners",
-    "manager": "Bholly92",
     "player_id": 12457,
     "player_name": "Jaydon Blue",
     "pos": "RB",
-    "nfl_team": "DAL"
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1219823266667974656",
@@ -374,10 +364,30 @@
     "league_name": "League of inches",
     "team_name": "Jewel Runners",
     "manager": "Bholly92",
-    "player_id": 4351,
-    "player_name": "Tim Patrick",
+    "player_id": 3257,
+    "player_name": "Jacoby Brissett",
+    "pos": "QB",
+    "nfl_team": "BAL"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Jewel Runners",
+    "manager": "Bholly92",
+    "player_id": 4147,
+    "player_name": "Samaje Perine",
+    "pos": "RB",
+    "nfl_team": "CIN"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Jewel Runners",
+    "manager": "Bholly92",
+    "player_id": 4454,
+    "player_name": "Kendrick Bourne",
     "pos": "WR",
-    "nfl_team": "DET"
+    "nfl_team": "ARI"
   },
   {
     "league_id": "1219823266667974656",
@@ -387,7 +397,7 @@
     "player_id": 4950,
     "player_name": "Christian Kirk",
     "pos": "WR",
-    "nfl_team": "HOU"
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1219823266667974656",
@@ -404,19 +414,19 @@
     "league_name": "League of inches",
     "team_name": "Jewel Runners",
     "manager": "Bholly92",
-    "player_id": 7591,
-    "player_name": "Justin Fields",
-    "pos": "QB",
-    "nfl_team": "NYJ"
+    "player_id": 7562,
+    "player_name": "Tutu Atwell",
+    "pos": "WR",
+    "nfl_team": "LAR"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "Jewel Runners",
     "manager": "Bholly92",
-    "player_id": 7828,
-    "player_name": "Noah Gray",
-    "pos": "TE",
+    "player_id": 7591,
+    "player_name": "Justin Fields",
+    "pos": "QB",
     "nfl_team": "KCC"
   },
   {
@@ -434,30 +444,10 @@
     "league_name": "League of inches",
     "team_name": "Jewel Runners",
     "manager": "Bholly92",
-    "player_id": 8129,
-    "player_name": "Dameon Pierce",
-    "pos": "RB",
-    "nfl_team": "HOU"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "Jewel Runners",
-    "manager": "Bholly92",
     "player_id": 8132,
     "player_name": "Tyler Allgeier",
     "pos": "RB",
-    "nfl_team": "ATL"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "Jewel Runners",
-    "manager": "Bholly92",
-    "player_id": 8135,
-    "player_name": "Treylon Burks",
-    "pos": "WR",
-    "nfl_team": "TEN"
+    "nfl_team": "ARI"
   },
   {
     "league_id": "1219823266667974656",
@@ -477,7 +467,17 @@
     "player_id": 8205,
     "player_name": "Isiah Pacheco",
     "pos": "RB",
-    "nfl_team": "KCC"
+    "nfl_team": "DET"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Jewel Runners",
+    "manager": "Bholly92",
+    "player_id": 9482,
+    "player_name": "Michael Mayer",
+    "pos": "TE",
+    "nfl_team": "LVR"
   },
   {
     "league_id": "1219823266667974656",
@@ -507,7 +507,7 @@
     "player_id": 11199,
     "player_name": "Emari Demercado",
     "pos": "RB",
-    "nfl_team": "ARI"
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1219823266667974656",
@@ -537,7 +537,7 @@
     "player_id": 12504,
     "player_name": "Kaleb Johnson",
     "pos": "RB",
-    "nfl_team": "PIT"
+    "nfl_team": "GBP"
   },
   {
     "league_id": "1219823266667974656",
@@ -547,7 +547,7 @@
     "player_id": 1339,
     "player_name": "Zach Ertz",
     "pos": "TE",
-    "nfl_team": "WAS"
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1219823266667974656",
@@ -624,10 +624,10 @@
     "league_name": "League of inches",
     "team_name": "HeriTagE not HaTE",
     "manager": "Shift17",
-    "player_id": 5937,
-    "player_name": "Diontae Johnson",
+    "player_id": 5955,
+    "player_name": "Hunter Renfrow",
     "pos": "WR",
-    "nfl_team": "CLE"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1219823266667974656",
@@ -638,16 +638,6 @@
     "player_name": "Justice Hill",
     "pos": "RB",
     "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "HeriTagE not HaTE",
-    "manager": "Shift17",
-    "player_id": 6945,
-    "player_name": "Antonio Gibson",
-    "pos": "RB",
-    "nfl_team": "NEP"
   },
   {
     "league_id": "1219823266667974656",
@@ -667,7 +657,7 @@
     "player_id": 7567,
     "player_name": "Kenneth Gainwell",
     "pos": "RB",
-    "nfl_team": "PIT"
+    "nfl_team": "TBB"
   },
   {
     "league_id": "1219823266667974656",
@@ -687,7 +677,17 @@
     "player_id": 7596,
     "player_name": "Elijah Moore",
     "pos": "WR",
-    "nfl_team": "BUF"
+    "nfl_team": "PHI"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "HeriTagE not HaTE",
+    "manager": "Shift17",
+    "player_id": 8122,
+    "player_name": "Bam Knight",
+    "pos": "RB",
+    "nfl_team": "ARI"
   },
   {
     "league_id": "1219823266667974656",
@@ -727,7 +727,7 @@
     "player_id": 9504,
     "player_name": "Kayshon Boutte",
     "pos": "WR",
-    "nfl_team": "NEP"
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1219823266667974656",
@@ -764,40 +764,20 @@
     "league_name": "League of inches",
     "team_name": "Bouncebacks and Breakouts",
     "manager": "RB37",
-    "player_id": 11577,
-    "player_name": "Will Shipley",
-    "pos": "RB",
-    "nfl_team": "PHI"
+    "player_id": 11610,
+    "player_name": "Malik Washington",
+    "pos": "WR",
+    "nfl_team": "MIA"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "Bouncebacks and Breakouts",
     "manager": "RB37",
-    "player_id": 11600,
-    "player_name": "Ja'Tavion Sanders",
-    "pos": "TE",
-    "nfl_team": "CAR"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "Bouncebacks and Breakouts",
-    "manager": "RB37",
-    "player_id": 11651,
-    "player_name": "Isaac Guerendo",
-    "pos": "RB",
-    "nfl_team": "SFO"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "Bouncebacks and Breakouts",
-    "manager": "RB37",
-    "player_id": 1234,
-    "player_name": "Russell Wilson",
-    "pos": "QB",
-    "nfl_team": "NYG"
+    "player_id": 11834,
+    "player_name": "Devaughn Vele",
+    "pos": "WR",
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1219823266667974656",
@@ -808,16 +788,6 @@
     "player_name": "Dylan Sampson",
     "pos": "RB",
     "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "Bouncebacks and Breakouts",
-    "manager": "RB37",
-    "player_id": 12489,
-    "player_name": "RJ Harvey",
-    "pos": "RB",
-    "nfl_team": "DEN"
   },
   {
     "league_id": "1219823266667974656",
@@ -844,6 +814,26 @@
     "league_name": "League of inches",
     "team_name": "Bouncebacks and Breakouts",
     "manager": "RB37",
+    "player_id": 12500,
+    "player_name": "Quinn Ewers",
+    "pos": "QB",
+    "nfl_team": "JAC"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Bouncebacks and Breakouts",
+    "manager": "RB37",
+    "player_id": 12503,
+    "player_name": "Isaiah Bond",
+    "pos": "WR",
+    "nfl_team": "CLE"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Bouncebacks and Breakouts",
+    "manager": "RB37",
     "player_id": 12540,
     "player_name": "Chimere Dike",
     "pos": "WR",
@@ -864,10 +854,10 @@
     "league_name": "League of inches",
     "team_name": "Bouncebacks and Breakouts",
     "manager": "RB37",
-    "player_id": 2197,
-    "player_name": "Brandin Cooks",
-    "pos": "WR",
-    "nfl_team": "NOS"
+    "player_id": 2307,
+    "player_name": "Marcus Mariota",
+    "pos": "QB",
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1219823266667974656",
@@ -917,7 +907,7 @@
     "player_id": 6803,
     "player_name": "Brandon Aiyuk",
     "pos": "WR",
-    "nfl_team": "SFO"
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1219823266667974656",
@@ -954,10 +944,10 @@
     "league_name": "League of inches",
     "team_name": "Bouncebacks and Breakouts",
     "manager": "RB37",
-    "player_id": 8210,
-    "player_name": "Chigoziem Okonkwo",
-    "pos": "TE",
-    "nfl_team": "TEN"
+    "player_id": 8138,
+    "player_name": "James Cook",
+    "pos": "RB",
+    "nfl_team": "BUF"
   },
   {
     "league_id": "1219823266667974656",
@@ -974,30 +964,20 @@
     "league_name": "League of inches",
     "team_name": "Bouncebacks and Breakouts",
     "manager": "RB37",
+    "player_id": 9481,
+    "player_name": "Luke Musgrave",
+    "pos": "TE",
+    "nfl_team": "GBP"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Bouncebacks and Breakouts",
+    "manager": "RB37",
     "player_id": 9488,
     "player_name": "Jaxon Smith-Njigba",
     "pos": "WR",
     "nfl_team": "SEA"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "brewfasa",
-    "player_id": 10866,
-    "player_name": "Aidan O'Connell",
-    "pos": "QB",
-    "nfl_team": "LVR"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "brewfasa",
-    "player_id": 11559,
-    "player_name": "Michael Penix Jr.",
-    "pos": "QB",
-    "nfl_team": "ATL"
   },
   {
     "league_id": "1219823266667974656",
@@ -1014,6 +994,26 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "brewfasa",
+    "player_id": 11627,
+    "player_name": "Troy Franklin",
+    "pos": "WR",
+    "nfl_team": "DEN"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "brewfasa",
+    "player_id": 12474,
+    "player_name": "Woody Marks",
+    "pos": "RB",
+    "nfl_team": "HOU"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "brewfasa",
     "player_id": 12499,
     "player_name": "Elic Ayomanor",
     "pos": "WR",
@@ -1024,10 +1024,10 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "brewfasa",
-    "player_id": 12508,
-    "player_name": "Jaxson Dart",
-    "pos": "QB",
-    "nfl_team": "NYG"
+    "player_id": 12509,
+    "player_name": "Tre Harris",
+    "pos": "WR",
+    "nfl_team": "LAC"
   },
   {
     "league_id": "1219823266667974656",
@@ -1037,6 +1037,16 @@
     "player_id": 12517,
     "player_name": "Colston Loveland",
     "pos": "TE",
+    "nfl_team": "CHI"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "brewfasa",
+    "player_id": 12534,
+    "player_name": "Kyle Monangai",
+    "pos": "RB",
     "nfl_team": "CHI"
   },
   {
@@ -1054,6 +1064,16 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "brewfasa",
+    "player_id": 4199,
+    "player_name": "Aaron Jones",
+    "pos": "RB",
+    "nfl_team": "MIN"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "brewfasa",
     "player_id": 4984,
     "player_name": "Josh Allen",
     "pos": "QB",
@@ -1064,20 +1084,10 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "brewfasa",
-    "player_id": 5133,
-    "player_name": "Tyler Conklin",
-    "pos": "TE",
-    "nfl_team": "LAC"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "brewfasa",
     "player_id": 5848,
     "player_name": "Marquise Brown",
     "pos": "WR",
-    "nfl_team": "KCC"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1219823266667974656",
@@ -1087,17 +1097,17 @@
     "player_id": 5849,
     "player_name": "Kyler Murray",
     "pos": "QB",
-    "nfl_team": "ARI"
+    "nfl_team": "MIN"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
     "manager": "brewfasa",
-    "player_id": 6011,
-    "player_name": "Gardner Minshew",
+    "player_id": 6768,
+    "player_name": "Tua Tagovailoa",
     "pos": "QB",
-    "nfl_team": "KCC"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1219823266667974656",
@@ -1114,20 +1124,10 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "brewfasa",
-    "player_id": 6806,
-    "player_name": "J.K. Dobbins",
-    "pos": "RB",
-    "nfl_team": "LAC"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "brewfasa",
     "player_id": 7528,
     "player_name": "Najee Harris",
     "pos": "RB",
-    "nfl_team": "LAC"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1219823266667974656",
@@ -1144,20 +1144,10 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "brewfasa",
-    "player_id": 8119,
-    "player_name": "Jahan Dotson",
-    "pos": "WR",
-    "nfl_team": "PHI"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "brewfasa",
     "player_id": 8126,
     "player_name": "Wan'Dale Robinson",
     "pos": "WR",
-    "nfl_team": "NYG"
+    "nfl_team": "TEN"
   },
   {
     "league_id": "1219823266667974656",
@@ -1167,7 +1157,7 @@
     "player_id": 8136,
     "player_name": "Rachaad White",
     "pos": "RB",
-    "nfl_team": "TBB"
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1219823266667974656",
@@ -1187,17 +1177,17 @@
     "player_id": 8151,
     "player_name": "Kenneth Walker III",
     "pos": "RB",
-    "nfl_team": "SEA"
+    "nfl_team": "KCC"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
     "manager": "brewfasa",
-    "player_id": 829,
-    "player_name": "Andy Dalton",
+    "player_id": 827,
+    "player_name": "Tyrod Taylor",
     "pos": "QB",
-    "nfl_team": "CAR"
+    "nfl_team": "GBP"
   },
   {
     "league_id": "1219823266667974656",
@@ -1232,17 +1222,27 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "",
-    "manager": "brewfasa",
-    "player_id": 9757,
-    "player_name": "Kendre Miller",
-    "pos": "RB",
-    "nfl_team": "NOS"
+    "team_name": "Picketts on Picketts",
+    "manager": "Zradsky",
+    "player_id": 10218,
+    "player_name": "Xavier Hutchinson",
+    "pos": "WR",
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
+    "manager": "Zradsky",
+    "player_id": 10219,
+    "player_name": "Chris Rodriguez",
+    "pos": "RB",
+    "nfl_team": "JAC"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 11560,
     "player_name": "Caleb Williams",
@@ -1252,7 +1252,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 11564,
     "player_name": "Drake Maye",
@@ -1262,7 +1262,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 11589,
     "player_name": "Trey Benson",
@@ -1272,7 +1272,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 11620,
     "player_name": "Rome Odunze",
@@ -1282,27 +1282,17 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
-    "manager": "Zradsky",
-    "player_id": 11623,
-    "player_name": "Jordan Whittington",
-    "pos": "WR",
-    "nfl_team": "LAR"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 11628,
     "player_name": "Marvin Harrison Jr.",
     "pos": "WR",
-    "nfl_team": "ARI"
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 12471,
     "player_name": "DJ Giddens",
@@ -1312,17 +1302,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
-    "manager": "Zradsky",
-    "player_id": 12486,
-    "player_name": "Dillon Gabriel",
-    "pos": "QB",
-    "nfl_team": "CLE"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 12490,
     "player_name": "Bhayshul Tuten",
@@ -1332,7 +1312,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 12492,
     "player_name": "Pat Bryant",
@@ -1342,27 +1322,37 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 12495,
-    "player_name": "Ollie Gordon",
+    "player_name": "Ollie Gordon II",
     "pos": "RB",
     "nfl_team": "MIA"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
-    "player_id": 12509,
-    "player_name": "Tre Harris",
+    "player_id": 12497,
+    "player_name": "Tory Horton",
     "pos": "WR",
-    "nfl_team": "LAC"
+    "nfl_team": "SEA"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
+    "manager": "Zradsky",
+    "player_id": 12508,
+    "player_name": "Jaxson Dart",
+    "pos": "QB",
+    "nfl_team": "NYG"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 12510,
     "player_name": "Jalen Milroe",
@@ -1372,7 +1362,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 12511,
     "player_name": "Will Howard",
@@ -1382,17 +1372,17 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
-    "player_id": 6783,
-    "player_name": "Jerry Jeudy",
-    "pos": "WR",
-    "nfl_team": "CLE"
+    "player_id": 6790,
+    "player_name": "D'Andre Swift",
+    "pos": "RB",
+    "nfl_team": "CHI"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 7571,
     "player_name": "Rashod Bateman",
@@ -1402,7 +1392,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 7600,
     "player_name": "Pat Freiermuth",
@@ -1412,7 +1402,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 8111,
     "player_name": "Cade Otton",
@@ -1422,7 +1412,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 8130,
     "player_name": "Trey McBride",
@@ -1432,62 +1422,52 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
-    "player_id": 8160,
-    "player_name": "Kenny Pickett",
-    "pos": "QB",
-    "nfl_team": "CLE"
+    "player_id": 8135,
+    "player_name": "Treylon Burks",
+    "pos": "WR",
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
     "player_id": 8676,
     "player_name": "Rashid Shaheed",
     "pos": "WR",
-    "nfl_team": "NOS"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "2little2late",
-    "manager": "Zradsky",
-    "player_id": 9225,
-    "player_name": "Tank Bigsby",
-    "pos": "RB",
-    "nfl_team": "JAC"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "2little2late",
-    "manager": "Zradsky",
-    "player_id": 9753,
-    "player_name": "Zach Charbonnet",
-    "pos": "RB",
     "nfl_team": "SEA"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "2little2late",
+    "team_name": "Picketts on Picketts",
     "manager": "Zradsky",
-    "player_id": 9999,
-    "player_name": "Will Levis",
-    "pos": "QB",
-    "nfl_team": "TEN"
+    "player_id": 9225,
+    "player_name": "Tank Bigsby",
+    "pos": "RB",
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 10229,
-    "player_name": "Rashee Rice",
-    "pos": "WR",
-    "nfl_team": "KCC"
+    "team_name": "Picketts on Picketts",
+    "manager": "Zradsky",
+    "player_id": 9511,
+    "player_name": "Keaton Mitchell",
+    "pos": "RB",
+    "nfl_team": "LAC"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Picketts on Picketts",
+    "manager": "Zradsky",
+    "player_id": 9753,
+    "player_name": "Zach Charbonnet",
+    "pos": "RB",
+    "nfl_team": "SEA"
   },
   {
     "league_id": "1219823266667974656",
@@ -1507,7 +1487,7 @@
     "player_id": 11565,
     "player_name": "J.J. McCarthy",
     "pos": "QB",
-    "nfl_team": "MIN"
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1219823266667974656",
@@ -1517,7 +1497,7 @@
     "player_id": 11569,
     "player_name": "Jarquez Hunter",
     "pos": "RB",
-    "nfl_team": "LAR"
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1219823266667974656",
@@ -1528,16 +1508,6 @@
     "player_name": "Bucky Irving",
     "pos": "RB",
     "nfl_team": "TBB"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 11592,
-    "player_name": "Erick All",
-    "pos": "TE",
-    "nfl_team": "CIN"
   },
   {
     "league_id": "1219823266667974656",
@@ -1584,6 +1554,16 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "jeancmoy21",
+    "player_id": 11783,
+    "player_name": "Ryan Flournoy",
+    "pos": "WR",
+    "nfl_team": "DAL"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "jeancmoy21",
     "player_id": 12467,
     "player_name": "Jordan James",
     "pos": "RB",
@@ -1608,16 +1588,6 @@
     "player_name": "Emeka Egbuka",
     "pos": "WR",
     "nfl_team": "TBB"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "jeancmoy21",
-    "player_id": 12524,
-    "player_name": "Shedeur Sanders",
-    "pos": "QB",
-    "nfl_team": "CLE"
   },
   {
     "league_id": "1219823266667974656",
@@ -1674,10 +1644,20 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "jeancmoy21",
+    "player_id": 4037,
+    "player_name": "Chris Godwin",
+    "pos": "WR",
+    "nfl_team": "TBB"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "jeancmoy21",
     "player_id": 5870,
     "player_name": "Daniel Jones",
     "pos": "QB",
-    "nfl_team": "IND"
+    "nfl_team": "ATL"
   },
   {
     "league_id": "1219823266667974656",
@@ -1694,20 +1674,30 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 6943,
-    "player_name": "Gabriel Davis",
-    "pos": "WR",
-    "nfl_team": "FA"
+    "player_id": 6806,
+    "player_name": "J.K. Dobbins",
+    "pos": "RB",
+    "nfl_team": "JAC"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
     "manager": "jeancmoy21",
-    "player_id": 9228,
-    "player_name": "Bryce Young",
-    "pos": "QB",
-    "nfl_team": "CAR"
+    "player_id": 7828,
+    "player_name": "Noah Gray",
+    "pos": "TE",
+    "nfl_team": "KCC"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "jeancmoy21",
+    "player_id": 8188,
+    "player_name": "Tyquan Thornton",
+    "pos": "WR",
+    "nfl_team": "KCC"
   },
   {
     "league_id": "1219823266667974656",
@@ -1724,6 +1714,16 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "jeancmoy21",
+    "player_id": 9758,
+    "player_name": "C.J. Stroud",
+    "pos": "QB",
+    "nfl_team": "HOU"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "jeancmoy21",
     "player_id": 9997,
     "player_name": "Zay Flowers",
     "pos": "WR",
@@ -1734,20 +1734,10 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "FSJames",
-    "player_id": 10214,
-    "player_name": "Davis Allen",
-    "pos": "TE",
-    "nfl_team": "LAR"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "FSJames",
     "player_id": 10216,
     "player_name": "Kenny McIntosh",
     "pos": "RB",
-    "nfl_team": "SEA"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1219823266667974656",
@@ -1778,6 +1768,26 @@
     "player_name": "Jalen Coker",
     "pos": "WR",
     "nfl_team": "CAR"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "FSJames",
+    "player_id": 11647,
+    "player_name": "Kimani Vidal",
+    "pos": "RB",
+    "nfl_team": "LAC"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "FSJames",
+    "player_id": 12412,
+    "player_name": "Terrell Jennings",
+    "pos": "RB",
+    "nfl_team": "NEP"
   },
   {
     "league_id": "1219823266667974656",
@@ -1824,30 +1834,10 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "FSJames",
-    "player_id": 2028,
-    "player_name": "Derek Carr",
+    "player_id": 19,
+    "player_name": "Joe Flacco",
     "pos": "QB",
-    "nfl_team": "FA"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "FSJames",
-    "player_id": 4037,
-    "player_name": "Chris Godwin",
-    "pos": "WR",
-    "nfl_team": "TBB"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "FSJames",
-    "player_id": 4040,
-    "player_name": "JuJu Smith-Schuster",
-    "pos": "WR",
-    "nfl_team": "KCC"
+    "nfl_team": "CIN"
   },
   {
     "league_id": "1219823266667974656",
@@ -1874,16 +1864,6 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "FSJames",
-    "player_id": 4973,
-    "player_name": "Hayden Hurst",
-    "pos": "TE",
-    "nfl_team": "LAC"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "FSJames",
     "player_id": 4993,
     "player_name": "Mike Gesicki",
     "pos": "TE",
@@ -1898,16 +1878,6 @@
     "player_name": "Courtland Sutton",
     "pos": "WR",
     "nfl_team": "DEN"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "FSJames",
-    "player_id": 5096,
-    "player_name": "Ray-Ray McCloud",
-    "pos": "WR",
-    "nfl_team": "ATL"
   },
   {
     "league_id": "1219823266667974656",
@@ -1937,7 +1907,7 @@
     "player_id": 6819,
     "player_name": "Michael Pittman",
     "pos": "WR",
-    "nfl_team": "IND"
+    "nfl_team": "PIT"
   },
   {
     "league_id": "1219823266667974656",
@@ -1947,7 +1917,7 @@
     "player_id": 8125,
     "player_name": "Calvin Austin III",
     "pos": "WR",
-    "nfl_team": "PIT"
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1219823266667974656",
@@ -1977,17 +1947,17 @@
     "player_id": 8162,
     "player_name": "Sam Howell",
     "pos": "QB",
-    "nfl_team": "MIN"
+    "nfl_team": "DAL"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
     "manager": "FSJames",
-    "player_id": 8220,
-    "player_name": "Sincere McCormick",
-    "pos": "RB",
-    "nfl_team": "LVR"
+    "player_id": 8210,
+    "player_name": "Chigoziem Okonkwo",
+    "pos": "TE",
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1219823266667974656",
@@ -1997,6 +1967,16 @@
     "player_id": 9480,
     "player_name": "Brenton Strange",
     "pos": "TE",
+    "nfl_team": "JAC"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "FSJames",
+    "player_id": 9487,
+    "player_name": "Parker Washington",
+    "pos": "WR",
     "nfl_team": "JAC"
   },
   {
@@ -2027,7 +2007,17 @@
     "player_id": 10863,
     "player_name": "A.T. Perry",
     "pos": "WR",
-    "nfl_team": "DEN"
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "twosmart2reed",
+    "player_id": 11559,
+    "player_name": "Michael Penix Jr.",
+    "pos": "QB",
+    "nfl_team": "ATL"
   },
   {
     "league_id": "1219823266667974656",
@@ -2057,7 +2047,7 @@
     "player_id": 3321,
     "player_name": "Tyreek Hill",
     "pos": "WR",
-    "nfl_team": "MIA"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1219823266667974656",
@@ -2067,7 +2057,7 @@
     "player_id": 4018,
     "player_name": "Joe Mixon",
     "pos": "RB",
-    "nfl_team": "HOU"
+    "nfl_team": "SEA"
   },
   {
     "league_id": "1219823266667974656",
@@ -2104,16 +2094,6 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "twosmart2reed",
-    "player_id": 4199,
-    "player_name": "Aaron Jones",
-    "pos": "RB",
-    "nfl_team": "MIN"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "twosmart2reed",
     "player_id": 4217,
     "player_name": "George Kittle",
     "pos": "TE",
@@ -2137,7 +2117,7 @@
     "player_id": 4983,
     "player_name": "D.J. Moore",
     "pos": "WR",
-    "nfl_team": "CHI"
+    "nfl_team": "BUF"
   },
   {
     "league_id": "1219823266667974656",
@@ -2147,17 +2127,7 @@
     "player_id": 5859,
     "player_name": "A.J. Brown",
     "pos": "WR",
-    "nfl_team": "PHI"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "twosmart2reed",
-    "player_id": 6768,
-    "player_name": "Tua Tagovailoa",
-    "pos": "QB",
-    "nfl_team": "MIA"
+    "nfl_team": "NEP"
   },
   {
     "league_id": "1219823266667974656",
@@ -2177,7 +2147,7 @@
     "player_id": 7561,
     "player_name": "Elijah Mitchell",
     "pos": "RB",
-    "nfl_team": "KCC"
+    "nfl_team": "PHI"
   },
   {
     "league_id": "1219823266667974656",
@@ -2187,7 +2157,7 @@
     "player_id": 7608,
     "player_name": "Khalil Herbert",
     "pos": "RB",
-    "nfl_team": "IND"
+    "nfl_team": "ATL"
   },
   {
     "league_id": "1219823266667974656",
@@ -2207,7 +2177,7 @@
     "player_id": 8121,
     "player_name": "Romeo Doubs",
     "pos": "WR",
-    "nfl_team": "GBP"
+    "nfl_team": "NEP"
   },
   {
     "league_id": "1219823266667974656",
@@ -2217,16 +2187,6 @@
     "player_id": 8142,
     "player_name": "Alec Pierce",
     "pos": "WR",
-    "nfl_team": "IND"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "twosmart2reed",
-    "player_id": 8219,
-    "player_name": "Jelani Woods",
-    "pos": "TE",
     "nfl_team": "IND"
   },
   {
@@ -2247,7 +2207,7 @@
     "player_id": 9495,
     "player_name": "Rakim Jarrett",
     "pos": "WR",
-    "nfl_team": "TBB"
+    "nfl_team": "PIT"
   },
   {
     "league_id": "1219823266667974656",
@@ -2277,7 +2237,17 @@
     "player_id": 11619,
     "player_name": "Ja'Lynn Polk",
     "pos": "WR",
-    "nfl_team": "NEP"
+    "nfl_team": "FA"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "mhulme",
+    "player_id": 1166,
+    "player_name": "Kirk Cousins",
+    "pos": "QB",
+    "nfl_team": "MIN"
   },
   {
     "league_id": "1219823266667974656",
@@ -2288,6 +2258,16 @@
     "player_name": "Jayden Higgins",
     "pos": "WR",
     "nfl_team": "HOU"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "mhulme",
+    "player_id": 12496,
+    "player_name": "Tai Felton",
+    "pos": "WR",
+    "nfl_team": "MIN"
   },
   {
     "league_id": "1219823266667974656",
@@ -2327,27 +2307,7 @@
     "player_id": 1373,
     "player_name": "Geno Smith",
     "pos": "QB",
-    "nfl_team": "LVR"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "mhulme",
-    "player_id": 1426,
-    "player_name": "DeAndre Hopkins",
-    "pos": "WR",
-    "nfl_team": "BAL"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "mhulme",
-    "player_id": 2749,
-    "player_name": "Raheem Mostert",
-    "pos": "RB",
-    "nfl_team": "LVR"
+    "nfl_team": "NYJ"
   },
   {
     "league_id": "1219823266667974656",
@@ -2394,30 +2354,30 @@
     "league_name": "League of inches",
     "team_name": "",
     "manager": "mhulme",
+    "player_id": 4177,
+    "player_name": "Mack Hollins",
+    "pos": "WR",
+    "nfl_team": "NEP"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "mhulme",
     "player_id": 5872,
     "player_name": "Deebo Samuel",
     "pos": "WR",
-    "nfl_team": "WAS"
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
     "manager": "mhulme",
-    "player_id": 6790,
-    "player_name": "D'Andre Swift",
-    "pos": "RB",
-    "nfl_team": "CHI"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "mhulme",
-    "player_id": 6826,
-    "player_name": "Cole Kmet",
-    "pos": "TE",
-    "nfl_team": "CHI"
+    "player_id": 6783,
+    "player_name": "Jerry Jeudy",
+    "pos": "WR",
+    "nfl_team": "CLE"
   },
   {
     "league_id": "1219823266667974656",
@@ -2427,7 +2387,7 @@
     "player_id": 7090,
     "player_name": "Darnell Mooney",
     "pos": "WR",
-    "nfl_team": "ATL"
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1219823266667974656",
@@ -2437,7 +2397,17 @@
     "player_id": 7526,
     "player_name": "Jaylen Waddle",
     "pos": "WR",
-    "nfl_team": "MIA"
+    "nfl_team": "DEN"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "mhulme",
+    "player_id": 7607,
+    "player_name": "Michael Carter",
+    "pos": "RB",
+    "nfl_team": "TEN"
   },
   {
     "league_id": "1219823266667974656",
@@ -2447,7 +2417,7 @@
     "player_id": 8131,
     "player_name": "Isaiah Likely",
     "pos": "TE",
-    "nfl_team": "BAL"
+    "nfl_team": "NYG"
   },
   {
     "league_id": "1219823266667974656",
@@ -2467,7 +2437,7 @@
     "player_id": 8154,
     "player_name": "Brian Robinson",
     "pos": "RB",
-    "nfl_team": "WAS"
+    "nfl_team": "ATL"
   },
   {
     "league_id": "1219823266667974656",
@@ -2492,47 +2462,37 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "",
-    "manager": "mhulme",
-    "player_id": 9998,
-    "player_name": "Hendon Hooker",
-    "pos": "QB",
-    "nfl_team": "DET"
+    "team_name": "Rice Me Baby One More Ham",
+    "manager": "cmess91",
+    "player_id": 10213,
+    "player_name": "Tre Tucker",
+    "pos": "WR",
+    "nfl_team": "LVR"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
-    "player_id": 10215,
-    "player_name": "Jake Haener",
-    "pos": "QB",
-    "nfl_team": "NOS"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
-    "manager": "cmess91",
-    "player_id": 11435,
-    "player_name": "Emanuel Wilson",
-    "pos": "RB",
-    "nfl_team": "GBP"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
-    "manager": "cmess91",
-    "player_id": 11595,
-    "player_name": "Jared Wiley",
-    "pos": "TE",
+    "player_id": 10229,
+    "player_name": "Rashee Rice",
+    "pos": "WR",
     "nfl_team": "KCC"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
+    "manager": "cmess91",
+    "player_id": 11435,
+    "player_name": "Emanuel Wilson",
+    "pos": "RB",
+    "nfl_team": "SEA"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
     "player_id": 11596,
     "player_name": "Ben Sinnott",
@@ -2542,27 +2502,17 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
-    "player_id": 11621,
-    "player_name": "Brenden Rice",
-    "pos": "WR",
-    "nfl_team": "LAC"
+    "player_id": 11603,
+    "player_name": "AJ Barner",
+    "pos": "TE",
+    "nfl_team": "SEA"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
-    "manager": "cmess91",
-    "player_id": 11630,
-    "player_name": "Roman Wilson",
-    "pos": "WR",
-    "nfl_team": "PIT"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
     "player_id": 11638,
     "player_name": "Ricky Pearsall",
@@ -2572,17 +2522,37 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
-    "player_id": 12476,
-    "player_name": "Devin Neal",
-    "pos": "RB",
-    "nfl_team": "NOS"
+    "player_id": 12470,
+    "player_name": "Riley Leonard",
+    "pos": "QB",
+    "nfl_team": "IND"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
+    "manager": "cmess91",
+    "player_id": 12476,
+    "player_name": "Devin Neal",
+    "pos": "RB",
+    "nfl_team": "WAS"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Rice Me Baby One More Ham",
+    "manager": "cmess91",
+    "player_id": 12485,
+    "player_name": "Tez Johnson",
+    "pos": "WR",
+    "nfl_team": "TBB"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
     "player_id": 12507,
     "player_name": "Omarion Hampton",
@@ -2592,7 +2562,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
     "player_id": 12519,
     "player_name": "Luther Burden",
@@ -2602,17 +2572,27 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
-    "player_id": 19,
-    "player_name": "Joe Flacco",
+    "player_id": 12524,
+    "player_name": "Shedeur Sanders",
     "pos": "QB",
     "nfl_team": "CLE"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
+    "manager": "cmess91",
+    "player_id": 12533,
+    "player_name": "Jacory Croskey-Merritt",
+    "pos": "RB",
+    "nfl_team": "WAS"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
     "player_id": 2133,
     "player_name": "Davante Adams",
@@ -2622,37 +2602,37 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
     "player_id": 2216,
     "player_name": "Mike Evans",
     "pos": "WR",
-    "nfl_team": "TBB"
+    "nfl_team": "SFO"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
-    "player_id": 3202,
-    "player_name": "Austin Hooper",
+    "player_id": 2505,
+    "player_name": "Darren Waller",
     "pos": "TE",
-    "nfl_team": "NEP"
+    "nfl_team": "CAR"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
     "player_id": 4098,
     "player_name": "Kareem Hunt",
     "pos": "RB",
-    "nfl_team": "KCC"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
     "player_id": 421,
     "player_name": "Matthew Stafford",
@@ -2662,7 +2642,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
     "player_id": 4988,
     "player_name": "Nick Chubb",
@@ -2672,7 +2652,7 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
     "player_id": 6813,
     "player_name": "Jonathan Taylor",
@@ -2682,37 +2662,27 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
-    "player_id": 6845,
-    "player_name": "Zack Moss",
-    "pos": "RB",
-    "nfl_team": "CIN"
+    "player_id": 6865,
+    "player_name": "Colby Parkinson",
+    "pos": "TE",
+    "nfl_team": "LAR"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
     "player_id": 7021,
     "player_name": "Rico Dowdle",
     "pos": "RB",
-    "nfl_team": "CAR"
+    "nfl_team": "PIT"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
-    "manager": "cmess91",
-    "player_id": 7553,
-    "player_name": "Kyle Pitts",
-    "pos": "TE",
-    "nfl_team": "ATL"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
     "player_id": 7594,
     "player_name": "Chuba Hubbard",
@@ -2722,38 +2692,28 @@
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
+    "team_name": "Rice Me Baby One More Ham",
     "manager": "cmess91",
-    "player_id": 9506,
-    "player_name": "Sean Tucker",
-    "pos": "RB",
-    "nfl_team": "TBB"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "All Hope No Pope",
-    "manager": "cmess91",
-    "player_id": 9758,
-    "player_name": "C.J. Stroud",
+    "player_id": 96,
+    "player_name": "Aaron Rodgers",
     "pos": "QB",
-    "nfl_team": "HOU"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 10223,
     "player_name": "Eric Gray",
     "pos": "RB",
-    "nfl_team": "NYG"
+    "nfl_team": "IND"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 11581,
     "player_name": "MarShawn Lloyd",
     "pos": "RB",
@@ -2763,7 +2723,7 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 11597,
     "player_name": "Theo Johnson",
     "pos": "TE",
@@ -2773,7 +2733,7 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 11629,
     "player_name": "Devontez Walker",
     "pos": "WR",
@@ -2783,7 +2743,7 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 12481,
     "player_name": "Cam Skattebo",
     "pos": "RB",
@@ -2793,7 +2753,7 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 12483,
     "player_name": "Jack Bech",
     "pos": "WR",
@@ -2803,7 +2763,7 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 12529,
     "player_name": "TreVeyon Henderson",
     "pos": "RB",
@@ -2813,7 +2773,7 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 12536,
     "player_name": "Jaylin Noel",
     "pos": "WR",
@@ -2823,39 +2783,9 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 1479,
     "player_name": "Keenan Allen",
-    "pos": "WR",
-    "nfl_team": "CHI"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "cambrian",
-    "player_id": 2359,
-    "player_name": "Ameer Abdullah",
-    "pos": "RB",
-    "nfl_team": "LVR"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "cambrian",
-    "player_id": 2449,
-    "player_name": "Stefon Diggs",
-    "pos": "WR",
-    "nfl_team": "NEP"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "cambrian",
-    "player_id": 3286,
-    "player_name": "Demarcus Robinson",
     "pos": "WR",
     "nfl_team": "SFO"
   },
@@ -2863,27 +2793,37 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
-    "player_id": 4068,
-    "player_name": "Mike Williams",
+    "manager": "",
+    "player_id": 2449,
+    "player_name": "Stefon Diggs",
     "pos": "WR",
-    "nfl_team": "LAC"
+    "nfl_team": "WAS"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
-    "player_id": 4082,
-    "player_name": "Curtis Samuel",
-    "pos": "WR",
-    "nfl_team": "BUF"
+    "manager": "",
+    "player_id": 3271,
+    "player_name": "Tyler Higbee",
+    "pos": "TE",
+    "nfl_team": "LAR"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
+    "player_id": 5285,
+    "player_name": "Ross Dwelley",
+    "pos": "TE",
+    "nfl_team": "CAR"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "",
     "player_id": 5844,
     "player_name": "T.J. Hockenson",
     "pos": "TE",
@@ -2893,37 +2833,37 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 5892,
     "player_name": "David Montgomery",
     "pos": "RB",
-    "nfl_team": "DET"
+    "nfl_team": "HOU"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
-    "player_id": 5906,
-    "player_name": "Dawson Knox",
-    "pos": "TE",
+    "manager": "",
+    "player_id": 5970,
+    "player_name": "Greg Dortch",
+    "pos": "WR",
     "nfl_team": "BUF"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 6149,
     "player_name": "Darius Slayton",
     "pos": "WR",
-    "nfl_team": "NYG"
+    "nfl_team": "FA"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 6904,
     "player_name": "Jalen Hurts",
     "pos": "QB",
@@ -2933,7 +2873,17 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
+    "player_id": 6943,
+    "player_name": "Gabriel Davis",
+    "pos": "WR",
+    "nfl_team": "BUF"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "",
     "player_id": 7527,
     "player_name": "Mac Jones",
     "pos": "QB",
@@ -2943,17 +2893,27 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 7543,
     "player_name": "Travis Etienne",
     "pos": "RB",
-    "nfl_team": "JAC"
+    "nfl_team": "NOS"
   },
   {
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
+    "player_id": 7553,
+    "player_name": "Kyle Pitts",
+    "pos": "TE",
+    "nfl_team": "ATL"
+  },
+  {
+    "league_id": "1219823266667974656",
+    "league_name": "League of inches",
+    "team_name": "",
+    "manager": "",
     "player_id": 7611,
     "player_name": "Rhamondre Stevenson",
     "pos": "RB",
@@ -2963,7 +2923,7 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 8134,
     "player_name": "Khalil Shakir",
     "pos": "WR",
@@ -2973,7 +2933,7 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 8137,
     "player_name": "George Pickens",
     "pos": "WR",
@@ -2983,17 +2943,7 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
-    "player_id": 8161,
-    "player_name": "Malik Willis",
-    "pos": "QB",
-    "nfl_team": "GBP"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 8183,
     "player_name": "Brock Purdy",
     "pos": "QB",
@@ -3003,20 +2953,10 @@
     "league_id": "1219823266667974656",
     "league_name": "League of inches",
     "team_name": "",
-    "manager": "cambrian",
+    "manager": "",
     "player_id": 9502,
     "player_name": "Tank Dell",
     "pos": "WR",
     "nfl_team": "HOU"
-  },
-  {
-    "league_id": "1219823266667974656",
-    "league_name": "League of inches",
-    "team_name": "",
-    "manager": "cambrian",
-    "player_id": 96,
-    "player_name": "Aaron Rodgers",
-    "pos": "QB",
-    "nfl_team": "NYJ"
   }
 ]
