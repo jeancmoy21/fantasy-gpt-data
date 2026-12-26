@@ -1,1270 +1,1291 @@
 [
   {
     "player": "Jaxon Smith-Njigba",
-    "age": "24.8",
-    "ecr_1qb": "1.2",
-    "ecr_2qb": "5",
-    "ecr_pos": "1.2"
+    "age": "24.9",
+    "ecr_1qb": "1.7",
+    "ecr_2qb": "7.5",
+    "ecr_pos": "1.8"
   },
   {
     "player": "Ja'Marr Chase",
     "age": "26.8",
-    "ecr_1qb": "2.1",
-    "ecr_2qb": "6.9",
-    "ecr_pos": "1.8"
+    "ecr_1qb": "2.3",
+    "ecr_2qb": "8.3",
+    "ecr_pos": "2.2"
   },
   {
     "player": "Bijan Robinson",
     "age": "24.9",
     "ecr_1qb": "3.9",
-    "ecr_2qb": "9.3",
-    "ecr_pos": "1.8"
-  },
-  {
-    "player": "Jahmyr Gibbs",
-    "age": "24.7",
-    "ecr_1qb": "5",
-    "ecr_2qb": "11.8",
-    "ecr_pos": "1.2"
-  },
-  {
-    "player": "Amon-Ra St. Brown",
-    "age": "27.2",
-    "ecr_1qb": "5.4",
-    "ecr_2qb": "11",
-    "ecr_pos": "4"
+    "ecr_2qb": "9.9",
+    "ecr_pos": "1.6"
   },
   {
     "player": "CeeDee Lamb",
     "age": "27.7",
-    "ecr_1qb": "5.8",
+    "ecr_1qb": "5.4",
     "ecr_2qb": "11.4",
-    "ecr_pos": "4.8"
+    "ecr_pos": "4.2"
   },
   {
-    "player": "Justin Jefferson",
-    "age": "27.5",
-    "ecr_1qb": "7.6",
-    "ecr_2qb": "13",
-    "ecr_pos": "7"
+    "player": "Jahmyr Gibbs",
+    "age": "24.8",
+    "ecr_1qb": "5.7",
+    "ecr_2qb": "13.9",
+    "ecr_pos": "1.6"
+  },
+  {
+    "player": "Amon-Ra St. Brown",
+    "age": "27.2",
+    "ecr_1qb": "5.9",
+    "ecr_2qb": "12.8",
+    "ecr_pos": "5"
   },
   {
     "player": "Puka Nacua",
     "age": "25.6",
-    "ecr_1qb": "8.7",
-    "ecr_2qb": "16.1",
-    "ecr_pos": "4.2"
+    "ecr_1qb": "8",
+    "ecr_2qb": "15.7",
+    "ecr_pos": "3"
+  },
+  {
+    "player": "Justin Jefferson",
+    "age": "27.5",
+    "ecr_1qb": "8.6",
+    "ecr_2qb": "15.1",
+    "ecr_pos": "8"
   },
   {
     "player": "Kenneth Walker III",
     "age": "26.2",
-    "ecr_1qb": "10.3",
-    "ecr_2qb": "18.7",
-    "ecr_pos": "4.2"
+    "ecr_1qb": "9.7",
+    "ecr_2qb": "19.3",
+    "ecr_pos": "3.8"
   },
   {
     "player": "Malik Nabers",
     "age": "23.4",
-    "ecr_1qb": "10.5",
-    "ecr_2qb": "20.3",
-    "ecr_pos": "6"
+    "ecr_1qb": "11.7",
+    "ecr_2qb": "22.8",
+    "ecr_pos": "7.2"
   },
   {
-    "player": "Jeremiyah Love",
-    "age": "21.5",
+    "player": "Ashton Jeanty",
+    "age": "23.1",
     "ecr_1qb": "12.5",
-    "ecr_2qb": "22.2",
-    "ecr_pos": "4.8"
+    "ecr_2qb": "23",
+    "ecr_pos": "5.4"
   },
   {
     "player": "James Cook III",
     "age": "27.2",
-    "ecr_1qb": "13.5",
-    "ecr_2qb": "22.8",
-    "ecr_pos": "5"
-  },
-  {
-    "player": "Ashton Jeanty",
-    "age": "23",
-    "ecr_1qb": "13.7",
-    "ecr_2qb": "23.3",
-    "ecr_pos": "5.2"
+    "ecr_1qb": "13.2",
+    "ecr_2qb": "24",
+    "ecr_pos": "5.4"
   },
   {
     "player": "Drake London",
     "age": "25.4",
-    "ecr_1qb": "15.5",
-    "ecr_2qb": "24.6",
-    "ecr_pos": "7.8"
-  },
-  {
-    "player": "Josh Allen",
-    "age": "30.6",
-    "ecr_1qb": "19.3",
-    "ecr_2qb": "1.8",
-    "ecr_pos": "1"
+    "ecr_1qb": "16.8",
+    "ecr_2qb": "26.6",
+    "ecr_pos": "9.5"
   },
   {
     "player": "Tetairoa McMillan",
     "age": "23.7",
-    "ecr_1qb": "20",
-    "ecr_2qb": "32",
-    "ecr_pos": "12"
+    "ecr_1qb": "18.2",
+    "ecr_2qb": "30.8",
+    "ecr_pos": "10.8"
+  },
+  {
+    "player": "Josh Allen",
+    "age": "30.6",
+    "ecr_1qb": "19.1",
+    "ecr_2qb": "1.7",
+    "ecr_pos": "1.2"
   },
   {
     "player": "Matthew Golden",
     "age": "23.4",
-    "ecr_1qb": "20.5",
-    "ecr_2qb": "31.8",
-    "ecr_pos": "10.5"
+    "ecr_1qb": "19.8",
+    "ecr_2qb": "32.3",
+    "ecr_pos": "10"
   },
   {
     "player": "Chris Olave",
     "age": "26.5",
-    "ecr_1qb": "21",
-    "ecr_2qb": "34.1",
-    "ecr_pos": "12.2"
-  },
-  {
-    "player": "Brock Bowers",
-    "age": "24",
-    "ecr_1qb": "22.7",
-    "ecr_2qb": "33.4",
-    "ecr_pos": "1"
+    "ecr_1qb": "20.6",
+    "ecr_2qb": "34.3",
+    "ecr_pos": "11.2"
   },
   {
     "player": "Jonathan Taylor",
     "age": "27.9",
-    "ecr_1qb": "23.1",
+    "ecr_1qb": "22.8",
     "ecr_2qb": "36.1",
-    "ecr_pos": "7.7"
+    "ecr_pos": "7.8"
   },
   {
-    "player": "Garrett Wilson",
-    "age": "26.4",
-    "ecr_1qb": "25.1",
-    "ecr_2qb": "37.9",
-    "ecr_pos": "20.5"
+    "player": "Brock Bowers",
+    "age": "24",
+    "ecr_1qb": "23.2",
+    "ecr_2qb": "34.8",
+    "ecr_pos": "1"
   },
   {
-    "player": "Trey McBride",
-    "age": "27.1",
-    "ecr_1qb": "25.3",
-    "ecr_2qb": "37",
-    "ecr_pos": "2"
-  },
-  {
-    "player": "Nico Collins",
-    "age": "27.8",
-    "ecr_1qb": "25.6",
-    "ecr_2qb": "39",
-    "ecr_pos": "12.8"
+    "player": "Jeremiyah Love",
+    "age": "21.6",
+    "ecr_1qb": "24.3",
+    "ecr_2qb": "34.2",
+    "ecr_pos": "8.2"
   },
   {
     "player": "Carnell Tate",
     "age": "21.9",
-    "ecr_1qb": "27.3",
-    "ecr_2qb": "40.3",
-    "ecr_pos": "15"
+    "ecr_1qb": "25.7",
+    "ecr_2qb": "39.7",
+    "ecr_pos": "14"
   },
   {
-    "player": "Parker Washington",
-    "age": "24.7",
-    "ecr_1qb": "29",
-    "ecr_2qb": "41",
-    "ecr_pos": "18"
-  },
-  {
-    "player": "Drake Maye",
-    "age": "24.3",
-    "ecr_1qb": "30.2",
-    "ecr_2qb": "22.4",
-    "ecr_pos": "2.8"
-  },
-  {
-    "player": "Christian McCaffrey",
-    "age": "30.5",
-    "ecr_1qb": "30.4",
-    "ecr_2qb": "41.6",
-    "ecr_pos": "12.7"
-  },
-  {
-    "player": "Luther Burden III",
-    "age": "23",
-    "ecr_1qb": "30.5",
-    "ecr_2qb": "44.2",
-    "ecr_pos": "19.8"
+    "player": "Garrett Wilson",
+    "age": "26.4",
+    "ecr_1qb": "26.6",
+    "ecr_2qb": "39.6",
+    "ecr_pos": "22"
   },
   {
     "player": "De'Von Achane",
     "age": "25.2",
-    "ecr_1qb": "30.6",
-    "ecr_2qb": "42.5",
-    "ecr_pos": "9.2"
+    "ecr_1qb": "27",
+    "ecr_2qb": "39.5",
+    "ecr_pos": "8"
   },
   {
-    "player": "Breece Hall",
-    "age": "25.5",
-    "ecr_1qb": "30.6",
-    "ecr_2qb": "42.5",
-    "ecr_pos": "14.8"
+    "player": "Trey McBride",
+    "age": "27.1",
+    "ecr_1qb": "27.7",
+    "ecr_2qb": "39.9",
+    "ecr_pos": "2.2"
+  },
+  {
+    "player": "Nico Collins",
+    "age": "27.8",
+    "ecr_1qb": "27.7",
+    "ecr_2qb": "41.4",
+    "ecr_pos": "15.5"
+  },
+  {
+    "player": "Drake Maye",
+    "age": "24.3",
+    "ecr_1qb": "29.3",
+    "ecr_2qb": "21.8",
+    "ecr_pos": "3"
+  },
+  {
+    "player": "Parker Washington",
+    "age": "24.8",
+    "ecr_1qb": "29.8",
+    "ecr_2qb": "42.2",
+    "ecr_pos": "18.8"
   },
   {
     "player": "Zay Flowers",
     "age": "26.3",
-    "ecr_1qb": "30.7",
-    "ecr_2qb": "36.3",
-    "ecr_pos": "15.5"
+    "ecr_1qb": "30.6",
+    "ecr_2qb": "36.5",
+    "ecr_pos": "15"
   },
   {
     "player": "Christian Watson",
     "age": "27.6",
-    "ecr_1qb": "31",
-    "ecr_2qb": "44.3",
-    "ecr_pos": "17"
+    "ecr_1qb": "30.7",
+    "ecr_2qb": "44.5",
+    "ecr_pos": "16.2"
+  },
+  {
+    "player": "Christian McCaffrey",
+    "age": "30.5",
+    "ecr_1qb": "30.9",
+    "ecr_2qb": "42.7",
+    "ecr_pos": "13.6"
   },
   {
     "player": "DeVonta Smith",
     "age": "28.1",
-    "ecr_1qb": "33",
-    "ecr_2qb": "46.9",
-    "ecr_pos": "20"
+    "ecr_1qb": "31.1",
+    "ecr_2qb": "45.2",
+    "ecr_pos": "17.5"
+  },
+  {
+    "player": "Luther Burden III",
+    "age": "23",
+    "ecr_1qb": "31.8",
+    "ecr_2qb": "46",
+    "ecr_pos": "20.8"
   },
   {
     "player": "George Pickens",
     "age": "25.8",
-    "ecr_1qb": "33.7",
+    "ecr_1qb": "33.3",
     "ecr_2qb": "37.7",
-    "ecr_pos": "11.5"
+    "ecr_pos": "11"
   },
   {
-    "player": "Bucky Irving",
-    "age": "24.3",
-    "ecr_1qb": "35.2",
-    "ecr_2qb": "48.7",
-    "ecr_pos": "10.2"
-  },
-  {
-    "player": "Bhayshul Tuten",
-    "age": "23.8",
-    "ecr_1qb": "37.7",
-    "ecr_2qb": "51.5",
-    "ecr_pos": "11.5"
+    "player": "Breece Hall",
+    "age": "25.6",
+    "ecr_1qb": "35",
+    "ecr_2qb": "46.5",
+    "ecr_pos": "16"
   },
   {
     "player": "Joe Burrow",
     "age": "30",
-    "ecr_1qb": "37.8",
-    "ecr_2qb": "8.4",
-    "ecr_pos": "2.5"
+    "ecr_1qb": "36.6",
+    "ecr_2qb": "7.9",
+    "ecr_pos": "2.2"
+  },
+  {
+    "player": "Bhayshul Tuten",
+    "age": "23.9",
+    "ecr_1qb": "37.3",
+    "ecr_2qb": "51.3",
+    "ecr_pos": "10.6"
   },
   {
     "player": "Rome Odunze",
-    "age": "24.5",
-    "ecr_1qb": "39.4",
-    "ecr_2qb": "52.4",
-    "ecr_pos": "24"
+    "age": "24.6",
+    "ecr_1qb": "38.3",
+    "ecr_2qb": "51.1",
+    "ecr_pos": "23.8"
   },
   {
     "player": "Tee Higgins",
     "age": "27.9",
-    "ecr_1qb": "39.5",
-    "ecr_2qb": "46.3",
-    "ecr_pos": "18.5"
+    "ecr_1qb": "38.7",
+    "ecr_2qb": "45.2",
+    "ecr_pos": "16.8"
   },
   {
     "player": "Caleb Williams",
     "age": "25.1",
     "ecr_1qb": "39.5",
-    "ecr_2qb": "8.8",
-    "ecr_pos": "4"
-  },
-  {
-    "player": "Colston Loveland",
-    "age": "22.7",
-    "ecr_1qb": "40",
-    "ecr_2qb": "53.8",
-    "ecr_pos": "3.2"
+    "ecr_2qb": "8.5",
+    "ecr_pos": "4.2"
   },
   {
     "player": "Emeka Egbuka",
     "age": "24.2",
-    "ecr_1qb": "40.7",
-    "ecr_2qb": "55",
-    "ecr_pos": "21.2"
+    "ecr_1qb": "41.5",
+    "ecr_2qb": "55.5",
+    "ecr_pos": "22.2"
+  },
+  {
+    "player": "Colston Loveland",
+    "age": "22.7",
+    "ecr_1qb": "42.5",
+    "ecr_2qb": "55.7",
+    "ecr_pos": "4"
   },
   {
     "player": "Sam LaPorta",
     "age": "25.9",
-    "ecr_1qb": "42.9",
-    "ecr_2qb": "53",
-    "ecr_pos": "6.8"
-  },
-  {
-    "player": "Omarion Hampton",
-    "age": "23.8",
-    "ecr_1qb": "43.2",
-    "ecr_2qb": "56",
-    "ecr_pos": "13"
+    "ecr_1qb": "42.8",
+    "ecr_2qb": "52.6",
+    "ecr_pos": "7"
   },
   {
     "player": "Patrick Mahomes II",
     "age": "31.3",
-    "ecr_1qb": "43.2",
-    "ecr_2qb": "12.7",
-    "ecr_pos": "9"
-  },
-  {
-    "player": "Lamar Jackson",
-    "age": "29.9",
-    "ecr_1qb": "43.6",
-    "ecr_2qb": "12.4",
-    "ecr_pos": "6.2"
+    "ecr_1qb": "44.4",
+    "ecr_2qb": "12.5",
+    "ecr_pos": "10.2"
   },
   {
     "player": "KC Concepcion Jr.",
-    "age": "22.2",
-    "ecr_1qb": "47.3",
-    "ecr_2qb": "60.3",
-    "ecr_pos": "23.5"
+    "age": "22.3",
+    "ecr_1qb": "45.5",
+    "ecr_2qb": "58.7",
+    "ecr_pos": "23.2"
   },
   {
-    "player": "Jordyn Tyson",
-    "age": "22.3",
-    "ecr_1qb": "47.7",
-    "ecr_2qb": "60.5",
-    "ecr_pos": "27.2"
+    "player": "Javonte Williams",
+    "age": "26.7",
+    "ecr_1qb": "45.8",
+    "ecr_2qb": "59",
+    "ecr_pos": "13.2"
   },
   {
     "player": "Brock Purdy",
     "age": "27",
-    "ecr_1qb": "49.5",
-    "ecr_2qb": "18.2",
-    "ecr_pos": "6"
+    "ecr_1qb": "46.5",
+    "ecr_2qb": "17.2",
+    "ecr_pos": "5.5"
+  },
+  {
+    "player": "Omarion Hampton",
+    "age": "23.8",
+    "ecr_1qb": "48.3",
+    "ecr_2qb": "60.3",
+    "ecr_pos": "14.6"
   },
   {
     "player": "Tyler Warren",
     "age": "24.6",
-    "ecr_1qb": "49.5",
-    "ecr_2qb": "62.7",
+    "ecr_1qb": "48.3",
+    "ecr_2qb": "61",
     "ecr_pos": "4.8"
   },
   {
-    "player": "Jayden Daniels",
-    "age": "26",
-    "ecr_1qb": "49.8",
-    "ecr_2qb": "20.1",
-    "ecr_pos": "7.5"
-  },
-  {
-    "player": "Javonte Williams",
-    "age": "26.6",
-    "ecr_1qb": "50",
-    "ecr_2qb": "62.2",
-    "ecr_pos": "14.5"
-  },
-  {
-    "player": "Trevor Lawrence",
-    "age": "27.2",
-    "ecr_1qb": "50.7",
-    "ecr_2qb": "18.5",
-    "ecr_pos": "7"
-  },
-  {
-    "player": "A.J. Brown",
-    "age": "29.5",
-    "ecr_1qb": "52.1",
-    "ecr_2qb": "63.3",
-    "ecr_pos": "30"
-  },
-  {
-    "player": "Harold Fannin Jr.",
-    "age": "22.4",
-    "ecr_1qb": "52.3",
-    "ecr_2qb": "65.3",
-    "ecr_pos": "5.7"
+    "player": "Lamar Jackson",
+    "age": "30",
+    "ecr_1qb": "48.7",
+    "ecr_2qb": "15.4",
+    "ecr_pos": "8.8"
   },
   {
     "player": "Jameson Williams",
     "age": "25.7",
-    "ecr_1qb": "52.8",
-    "ecr_2qb": "67",
-    "ecr_pos": "27.5"
-  },
-  {
-    "player": "Ladd McConkey",
-    "age": "25.1",
-    "ecr_1qb": "53",
-    "ecr_2qb": "65.5",
-    "ecr_pos": "24.8"
+    "ecr_1qb": "49.5",
+    "ecr_2qb": "63.3",
+    "ecr_pos": "26.2"
   },
   {
     "player": "Isaiah Likely",
     "age": "26.7",
-    "ecr_1qb": "53.8",
-    "ecr_2qb": "67",
-    "ecr_pos": "5.3"
+    "ecr_1qb": "50",
+    "ecr_2qb": "63.2",
+    "ecr_pos": "4.5"
+  },
+  {
+    "player": "A.J. Brown",
+    "age": "29.5",
+    "ecr_1qb": "51.4",
+    "ecr_2qb": "62.5",
+    "ecr_pos": "30.8"
+  },
+  {
+    "player": "Harold Fannin Jr.",
+    "age": "22.4",
+    "ecr_1qb": "51.5",
+    "ecr_2qb": "64.5",
+    "ecr_pos": "5.8"
+  },
+  {
+    "player": "Jordyn Tyson",
+    "age": "22.4",
+    "ecr_1qb": "51.7",
+    "ecr_2qb": "64.2",
+    "ecr_pos": "29"
+  },
+  {
+    "player": "Trevor Lawrence",
+    "age": "27.2",
+    "ecr_1qb": "51.8",
+    "ecr_2qb": "17.6",
+    "ecr_pos": "8"
   },
   {
     "player": "C.J. Stroud",
     "age": "25.2",
-    "ecr_1qb": "54.8",
-    "ecr_2qb": "19.2",
-    "ecr_pos": "12.5"
+    "ecr_1qb": "53",
+    "ecr_2qb": "17.1",
+    "ecr_pos": "12"
   },
   {
-    "player": "Jaylen Waddle",
-    "age": "28.1",
-    "ecr_1qb": "56.5",
-    "ecr_2qb": "68",
-    "ecr_pos": "35.5"
-  },
-  {
-    "player": "Jonah Coleman",
-    "age": "23.3",
-    "ecr_1qb": "57.8",
-    "ecr_2qb": "71.5",
-    "ecr_pos": "17"
-  },
-  {
-    "player": "Kyren Williams",
-    "age": "26.3",
-    "ecr_1qb": "58",
-    "ecr_2qb": "77.5",
-    "ecr_pos": "18.5"
+    "player": "Ladd McConkey",
+    "age": "25.1",
+    "ecr_1qb": "55",
+    "ecr_2qb": "66.7",
+    "ecr_pos": "26.2"
   },
   {
     "player": "Jordan Love",
     "age": "28.1",
-    "ecr_1qb": "59.5",
-    "ecr_2qb": "19.1",
-    "ecr_pos": "9.8"
+    "ecr_1qb": "56.8",
+    "ecr_2qb": "17.5",
+    "ecr_pos": "9.2"
   },
   {
-    "player": "Chase Brown",
-    "age": "26.7",
-    "ecr_1qb": "59.8",
-    "ecr_2qb": "72.5",
-    "ecr_pos": "18"
+    "player": "Kyren Williams",
+    "age": "26.3",
+    "ecr_1qb": "57.9",
+    "ecr_2qb": "77",
+    "ecr_pos": "16.6"
+  },
+  {
+    "player": "Jayden Daniels",
+    "age": "26",
+    "ecr_1qb": "58.8",
+    "ecr_2qb": "23.4",
+    "ecr_pos": "10"
+  },
+  {
+    "player": "Jonah Coleman",
+    "age": "23.3",
+    "ecr_1qb": "59",
+    "ecr_2qb": "72.7",
+    "ecr_pos": "14.8"
+  },
+  {
+    "player": "Bucky Irving",
+    "age": "24.4",
+    "ecr_1qb": "59.5",
+    "ecr_2qb": "70.7",
+    "ecr_pos": "16"
   },
   {
     "player": "Blake Corum",
     "age": "26.1",
-    "ecr_1qb": "60.8",
-    "ecr_2qb": "73.3",
-    "ecr_pos": "17"
-  },
-  {
-    "player": "Denzel Boston",
-    "age": "23",
-    "ecr_1qb": "61.5",
-    "ecr_2qb": "74",
-    "ecr_pos": "31"
+    "ecr_1qb": "61.2",
+    "ecr_2qb": "72.8",
+    "ecr_pos": "14.8"
   },
   {
     "player": "Makai Lemon",
-    "age": "22.5",
-    "ecr_1qb": "61.8",
-    "ecr_2qb": "73.8",
-    "ecr_pos": "28.8"
+    "age": "22.6",
+    "ecr_1qb": "61.5",
+    "ecr_2qb": "72.8",
+    "ecr_pos": "29.2"
+  },
+  {
+    "player": "Denzel Boston",
+    "age": "23.1",
+    "ecr_1qb": "63.8",
+    "ecr_2qb": "76",
+    "ecr_pos": "33.5"
   },
   {
     "player": "Jalen Hurts",
     "age": "28.4",
-    "ecr_1qb": "62.4",
-    "ecr_2qb": "22.6",
+    "ecr_1qb": "64",
+    "ecr_2qb": "20",
     "ecr_pos": "13.5"
   },
   {
-    "player": "Rashee Rice",
-    "age": "26.7",
-    "ecr_1qb": "63",
-    "ecr_2qb": "74.8",
-    "ecr_pos": "25"
-  },
-  {
-    "player": "Quinshon Judkins",
-    "age": "23.1",
-    "ecr_1qb": "64.3",
-    "ecr_2qb": "77.5",
-    "ecr_pos": "19.2"
-  },
-  {
-    "player": "Dalton Kincaid",
-    "age": "27.2",
-    "ecr_1qb": "65.3",
-    "ecr_2qb": "76.5",
-    "ecr_pos": "9.8"
+    "player": "Jaylen Waddle",
+    "age": "28.1",
+    "ecr_1qb": "64.1",
+    "ecr_2qb": "74.4",
+    "ecr_pos": "44"
   },
   {
     "player": "DJ Moore",
     "age": "29.7",
-    "ecr_1qb": "65.9",
-    "ecr_2qb": "91.7",
+    "ecr_1qb": "64.9",
+    "ecr_2qb": "90.5",
     "ecr_pos": "34"
+  },
+  {
+    "player": "Dalton Kincaid",
+    "age": "27.2",
+    "ecr_1qb": "66.4",
+    "ecr_2qb": "76.8",
+    "ecr_pos": "10.8"
+  },
+  {
+    "player": "Chase Brown",
+    "age": "26.8",
+    "ecr_1qb": "67.5",
+    "ecr_2qb": "79.2",
+    "ecr_pos": "20.6"
+  },
+  {
+    "player": "Quinshon Judkins",
+    "age": "23.2",
+    "ecr_1qb": "67.7",
+    "ecr_2qb": "80.2",
+    "ecr_pos": "20.8"
   },
   {
     "player": "D'Andre Swift",
     "age": "27.9",
-    "ecr_1qb": "66.2",
-    "ecr_2qb": "78.7",
-    "ecr_pos": "18.8"
-  },
-  {
-    "player": "Saquon Barkley",
-    "age": "29.9",
-    "ecr_1qb": "67.2",
-    "ecr_2qb": "95.7",
-    "ecr_pos": "23.8"
-  },
-  {
-    "player": "Travis Etienne Jr.",
-    "age": "27.9",
-    "ecr_1qb": "73",
-    "ecr_2qb": "85.5",
-    "ecr_pos": "28.5"
+    "ecr_1qb": "67.8",
+    "ecr_2qb": "80",
+    "ecr_pos": "17.8"
   },
   {
     "player": "Chuba Hubbard",
     "age": "27.5",
-    "ecr_1qb": "73.3",
-    "ecr_2qb": "85",
-    "ecr_pos": "20.2"
+    "ecr_1qb": "69.3",
+    "ecr_2qb": "81.7",
+    "ecr_pos": "16.8"
+  },
+  {
+    "player": "Rashee Rice",
+    "age": "26.7",
+    "ecr_1qb": "71.8",
+    "ecr_2qb": "82.8",
+    "ecr_pos": "31.2"
   },
   {
     "player": "Kyle Pitts Sr.",
     "age": "26.2",
-    "ecr_1qb": "74.2",
-    "ecr_2qb": "104.5",
-    "ecr_pos": "11"
+    "ecr_1qb": "74.5",
+    "ecr_2qb": "104.2",
+    "ecr_pos": "11.2"
+  },
+  {
+    "player": "Travis Etienne Jr.",
+    "age": "27.9",
+    "ecr_1qb": "75.2",
+    "ecr_2qb": "87.4",
+    "ecr_pos": "29.8"
+  },
+  {
+    "player": "Saquon Barkley",
+    "age": "29.9",
+    "ecr_1qb": "77",
+    "ecr_2qb": "109.5",
+    "ecr_pos": "28.8"
+  },
+  {
+    "player": "Jalen Coker",
+    "age": "25.2",
+    "ecr_1qb": "79.2",
+    "ecr_2qb": "89.8",
+    "ecr_pos": "37.8"
   },
   {
     "player": "DK Metcalf",
     "age": "29",
-    "ecr_1qb": "75.4",
-    "ecr_2qb": "112.8",
-    "ecr_pos": "43.5"
-  },
-  {
-    "player": "Tucker Kraft",
-    "age": "26.1",
-    "ecr_1qb": "78.5",
-    "ecr_2qb": "90.3",
-    "ecr_pos": "9.3"
-  },
-  {
-    "player": "Jalen Coker",
-    "age": "25.1",
-    "ecr_1qb": "79.8",
-    "ecr_2qb": "91",
-    "ecr_pos": "37.5"
-  },
-  {
-    "player": "Jaylen Warren",
-    "age": "28.1",
-    "ecr_1qb": "81",
-    "ecr_2qb": "92.3",
-    "ecr_pos": "22.3"
-  },
-  {
-    "player": "Kenyon Sadiq",
-    "age": "21.8",
-    "ecr_1qb": "83.3",
-    "ecr_2qb": "95.8",
-    "ecr_pos": "9.8"
+    "ecr_1qb": "80.2",
+    "ecr_2qb": "118.8",
+    "ecr_pos": "49.5"
   },
   {
     "player": "Michael Wilson",
     "age": "26.8",
-    "ecr_1qb": "86.5",
-    "ecr_2qb": "98.3",
-    "ecr_pos": "36.2"
+    "ecr_1qb": "81.8",
+    "ecr_2qb": "94",
+    "ecr_pos": "35"
+  },
+  {
+    "player": "Kenyon Sadiq",
+    "age": "21.8",
+    "ecr_1qb": "83.5",
+    "ecr_2qb": "95.7",
+    "ecr_pos": "10.5"
+  },
+  {
+    "player": "Jaylen Warren",
+    "age": "28.1",
+    "ecr_1qb": "84",
+    "ecr_2qb": "95",
+    "ecr_pos": "21"
+  },
+  {
+    "player": "Tucker Kraft",
+    "age": "26.1",
+    "ecr_1qb": "84.2",
+    "ecr_2qb": "95.3",
+    "ecr_pos": "10.8"
   },
   {
     "player": "Omar Cooper Jr.",
     "age": "23",
-    "ecr_1qb": "86.7",
-    "ecr_2qb": "96.8",
-    "ecr_pos": "41.8"
-  },
-  {
-    "player": "Josh Downs",
-    "age": "NA",
-    "ecr_1qb": "86.7",
-    "ecr_2qb": "99",
-    "ecr_pos": "40.8"
-  },
-  {
-    "player": "George Kittle",
-    "age": "33.2",
-    "ecr_1qb": "88.7",
-    "ecr_2qb": "101.7",
-    "ecr_pos": "11.5"
-  },
-  {
-    "player": "Cam Skattebo",
-    "age": "24.9",
-    "ecr_1qb": "88.8",
-    "ecr_2qb": "100.8",
-    "ecr_pos": "25.3"
-  },
-  {
-    "player": "Fernando Mendoza",
-    "age": "23.2",
-    "ecr_1qb": "89.5",
-    "ecr_2qb": "40.8",
-    "ecr_pos": "15.5"
-  },
-  {
-    "player": "Marvin Harrison Jr.",
-    "age": "NA",
-    "ecr_1qb": "91.3",
-    "ecr_2qb": "103.3",
-    "ecr_pos": "41.2"
-  },
-  {
-    "player": "Dak Prescott",
-    "age": "33.4",
-    "ecr_1qb": "91.7",
-    "ecr_2qb": "39.3",
-    "ecr_pos": "13.8"
+    "ecr_1qb": "87.5",
+    "ecr_2qb": "97.3",
+    "ecr_pos": "43.5"
   },
   {
     "player": "Brian Thomas Jr.",
     "age": "24.2",
-    "ecr_1qb": "92.3",
-    "ecr_2qb": "104.5",
-    "ecr_pos": "40.5"
+    "ecr_1qb": "88.6",
+    "ecr_2qb": "101",
+    "ecr_pos": "50.5"
   },
   {
-    "player": "Jadarian Price",
-    "age": "23.2",
-    "ecr_1qb": "95.2",
-    "ecr_2qb": "106.8",
-    "ecr_pos": "26.8"
-  },
-  {
-    "player": "Jordan Addison",
-    "age": "24.9",
-    "ecr_1qb": "96",
-    "ecr_2qb": "107.3",
-    "ecr_pos": "40.2"
-  },
-  {
-    "player": "TreVeyon Henderson",
-    "age": "24.2",
-    "ecr_1qb": "96.2",
-    "ecr_2qb": "108.3",
-    "ecr_pos": "27.7"
-  },
-  {
-    "player": "Zach Charbonnet",
-    "age": "25.9",
-    "ecr_1qb": "96.7",
-    "ecr_2qb": "107.3",
-    "ecr_pos": "27.3"
-  },
-  {
-    "player": "Derrick Henry",
-    "age": "33",
-    "ecr_1qb": "97.5",
-    "ecr_2qb": "110.8",
-    "ecr_pos": "27.8"
+    "player": "Dak Prescott",
+    "age": "33.4",
+    "ecr_1qb": "89",
+    "ecr_2qb": "37.1",
+    "ecr_pos": "12.8"
   },
   {
     "player": "Antonio Williams",
     "age": "22.4",
-    "ecr_1qb": "97.7",
-    "ecr_2qb": "110.3",
-    "ecr_pos": "48.2"
+    "ecr_1qb": "90.2",
+    "ecr_2qb": "102.7",
+    "ecr_pos": "44.8"
   },
   {
-    "player": "Alec Pierce",
-    "age": "26.6",
-    "ecr_1qb": "98.2",
-    "ecr_2qb": "109.8",
-    "ecr_pos": "40.8"
+    "player": "George Kittle",
+    "age": "33.2",
+    "ecr_1qb": "91",
+    "ecr_2qb": "103.5",
+    "ecr_pos": "11.5"
   },
   {
-    "player": "Mike Evans",
-    "age": "33.3",
-    "ecr_1qb": "99.2",
-    "ecr_2qb": "112.3",
-    "ecr_pos": "45.2"
+    "player": "Marvin Harrison Jr.",
+    "age": "NA",
+    "ecr_1qb": "92.5",
+    "ecr_2qb": "104.2",
+    "ecr_pos": "44.2"
   },
   {
-    "player": "Jared Goff",
-    "age": "32.2",
-    "ecr_1qb": "99.5",
-    "ecr_2qb": "49",
-    "ecr_pos": "15.5"
+    "player": "Jordan Addison",
+    "age": "24.9",
+    "ecr_1qb": "92.8",
+    "ecr_2qb": "103.5",
+    "ecr_pos": "40.5"
+  },
+  {
+    "player": "Zach Charbonnet",
+    "age": "26",
+    "ecr_1qb": "94.8",
+    "ecr_2qb": "105.5",
+    "ecr_pos": "20.8"
+  },
+  {
+    "player": "Cam Skattebo",
+    "age": "24.9",
+    "ecr_1qb": "95.3",
+    "ecr_2qb": "106.5",
+    "ecr_pos": "26"
+  },
+  {
+    "player": "Fernando Mendoza",
+    "age": "23.2",
+    "ecr_1qb": "96.8",
+    "ecr_2qb": "49.3",
+    "ecr_pos": "17.8"
+  },
+  {
+    "player": "Josh Downs",
+    "age": "NA",
+    "ecr_1qb": "98",
+    "ecr_2qb": "108.7",
+    "ecr_pos": "48.8"
   },
   {
     "player": "Davante Adams",
     "age": "34",
-    "ecr_1qb": "100.5",
-    "ecr_2qb": "113.3",
-    "ecr_pos": "44.5"
+    "ecr_1qb": "98",
+    "ecr_2qb": "110.5",
+    "ecr_pos": "44.2"
+  },
+  {
+    "player": "Jared Goff",
+    "age": "32.2",
+    "ecr_1qb": "98.8",
+    "ecr_2qb": "46.9",
+    "ecr_pos": "16"
   },
   {
     "player": "Cam Ward",
     "age": "24.6",
-    "ecr_1qb": "104.8",
-    "ecr_2qb": "50.5",
-    "ecr_pos": "16.8"
+    "ecr_1qb": "99.3",
+    "ecr_2qb": "42.5",
+    "ecr_pos": "15.5"
   },
   {
-    "player": "Bo Nix",
-    "age": "26.8",
-    "ecr_1qb": "105.5",
-    "ecr_2qb": "45.2",
-    "ecr_pos": "16"
-  },
-  {
-    "player": "Michael Pittman Jr.",
-    "age": "29.2",
-    "ecr_1qb": "106.2",
-    "ecr_2qb": "163.3",
-    "ecr_pos": "60"
-  },
-  {
-    "player": "Justin Herbert",
-    "age": "28.8",
-    "ecr_1qb": "106.3",
-    "ecr_2qb": "33.7",
-    "ecr_pos": "17"
-  },
-  {
-    "player": "Emmett Johnson",
-    "age": "23.2",
-    "ecr_1qb": "107.7",
-    "ecr_2qb": "118.7",
-    "ecr_pos": "30.5"
-  },
-  {
-    "player": "De'Zhaun Stribling",
-    "age": "24",
-    "ecr_1qb": "108.8",
-    "ecr_2qb": "120.2",
-    "ecr_pos": "53"
-  },
-  {
-    "player": "Germie Bernard",
-    "age": "23",
-    "ecr_1qb": "110.6",
-    "ecr_2qb": "121",
-    "ecr_pos": "50.3"
-  },
-  {
-    "player": "Kyle Monangai",
-    "age": "24.5",
-    "ecr_1qb": "110.7",
-    "ecr_2qb": "121.8",
-    "ecr_pos": "29.8"
-  },
-  {
-    "player": "Caleb Douglas",
-    "age": "23.3",
-    "ecr_1qb": "112.7",
-    "ecr_2qb": "124.2",
-    "ecr_pos": "55.8"
-  },
-  {
-    "player": "Jaxson Dart",
-    "age": "23.6",
-    "ecr_1qb": "113.7",
-    "ecr_2qb": "55.2",
-    "ecr_pos": "18.2"
-  },
-  {
-    "player": "Josh Jacobs",
-    "age": "28.8",
-    "ecr_1qb": "114",
-    "ecr_2qb": "126.7",
-    "ecr_pos": "31.5"
-  },
-  {
-    "player": "T.J. Hockenson",
-    "age": "29.5",
-    "ecr_1qb": "115.2",
-    "ecr_2qb": "126.3",
-    "ecr_pos": "13.8"
-  },
-  {
-    "player": "Jayden Higgins",
-    "age": "24",
-    "ecr_1qb": "116",
-    "ecr_2qb": "127.7",
-    "ecr_pos": "54.2"
-  },
-  {
-    "player": "Adonai Mitchell",
+    "player": "TreVeyon Henderson",
     "age": "24.2",
-    "ecr_1qb": "116.4",
-    "ecr_2qb": "128.2",
-    "ecr_pos": "57.5"
+    "ecr_1qb": "100.7",
+    "ecr_2qb": "112",
+    "ecr_pos": "28.8"
   },
   {
     "player": "Pat Bryant",
     "age": "24",
-    "ecr_1qb": "116.7",
-    "ecr_2qb": "127.8",
-    "ecr_pos": "52.8"
+    "ecr_1qb": "102.3",
+    "ecr_2qb": "112.3",
+    "ecr_pos": "44.8"
   },
   {
     "player": "Bryce Young",
     "age": "25.4",
-    "ecr_1qb": "116.7",
-    "ecr_2qb": "55.5",
+    "ecr_1qb": "103.5",
+    "ecr_2qb": "44.7",
+    "ecr_pos": "14"
+  },
+  {
+    "player": "Caleb Douglas",
+    "age": "23.3",
+    "ecr_1qb": "103.7",
+    "ecr_2qb": "115.3",
+    "ecr_pos": "51.8"
+  },
+  {
+    "player": "Michael Pittman Jr.",
+    "age": "29.2",
+    "ecr_1qb": "104.6",
+    "ecr_2qb": "159.6",
+    "ecr_pos": "73"
+  },
+  {
+    "player": "Jadarian Price",
+    "age": "23.2",
+    "ecr_1qb": "104.8",
+    "ecr_2qb": "115.2",
+    "ecr_pos": "30.2"
+  },
+  {
+    "player": "De'Zhaun Stribling",
+    "age": "24",
+    "ecr_1qb": "105.2",
+    "ecr_2qb": "116.3",
+    "ecr_pos": "52"
+  },
+  {
+    "player": "Germie Bernard",
+    "age": "23.1",
+    "ecr_1qb": "105.6",
+    "ecr_2qb": "115.6",
+    "ecr_pos": "48.3"
+  },
+  {
+    "player": "Alec Pierce",
+    "age": "26.6",
+    "ecr_1qb": "105.8",
+    "ecr_2qb": "115.5",
+    "ecr_pos": "46.5"
+  },
+  {
+    "player": "Kyle Monangai",
+    "age": "24.6",
+    "ecr_1qb": "106.2",
+    "ecr_2qb": "117.5",
+    "ecr_pos": "26.4"
+  },
+  {
+    "player": "Derrick Henry",
+    "age": "33",
+    "ecr_1qb": "106.8",
+    "ecr_2qb": "118.7",
+    "ecr_pos": "30.2"
+  },
+  {
+    "player": "Jaxson Dart",
+    "age": "23.6",
+    "ecr_1qb": "107.3",
+    "ecr_2qb": "48.5",
+    "ecr_pos": "16.8"
+  },
+  {
+    "player": "Mike Evans",
+    "age": "33.3",
+    "ecr_1qb": "107.7",
+    "ecr_2qb": "119.3",
+    "ecr_pos": "51"
+  },
+  {
+    "player": "Bo Nix",
+    "age": "26.8",
+    "ecr_1qb": "109.7",
+    "ecr_2qb": "45.5",
+    "ecr_pos": "16.8"
+  },
+  {
+    "player": "T.J. Hockenson",
+    "age": "29.5",
+    "ecr_1qb": "110",
+    "ecr_2qb": "120.5",
+    "ecr_pos": "13.2"
+  },
+  {
+    "player": "Anthony Richardson Sr.",
+    "age": "24.6",
+    "ecr_1qb": "110.7",
+    "ecr_2qb": "74.3",
+    "ecr_pos": "25.5"
+  },
+  {
+    "player": "Adonai Mitchell",
+    "age": "24.2",
+    "ecr_1qb": "111.6",
+    "ecr_2qb": "122.4",
+    "ecr_pos": "56.5"
+  },
+  {
+    "player": "Emmett Johnson",
+    "age": "23.2",
+    "ecr_1qb": "111.7",
+    "ecr_2qb": "122.2",
+    "ecr_pos": "28.6"
+  },
+  {
+    "player": "Josh Jacobs",
+    "age": "28.9",
+    "ecr_1qb": "111.8",
+    "ecr_2qb": "124",
+    "ecr_pos": "32.4"
+  },
+  {
+    "player": "Chris Bell",
+    "age": "22.5",
+    "ecr_1qb": "112.2",
+    "ecr_2qb": "124",
+    "ecr_pos": "63"
+  },
+  {
+    "player": "Jayden Higgins",
+    "age": "24",
+    "ecr_1qb": "114",
+    "ecr_2qb": "124",
+    "ecr_pos": "54"
+  },
+  {
+    "player": "Terry McLaurin",
+    "age": "31.3",
+    "ecr_1qb": "114.6",
+    "ecr_2qb": "126.8",
+    "ecr_pos": "54.5"
+  },
+  {
+    "player": "Khalil Shakir",
+    "age": "26.9",
+    "ecr_1qb": "115.4",
+    "ecr_2qb": "125.4",
+    "ecr_pos": "53"
+  },
+  {
+    "player": "Tyler Shough",
+    "age": "27.2",
+    "ecr_1qb": "115.8",
+    "ecr_2qb": "46.2",
+    "ecr_pos": "17.5"
+  },
+  {
+    "player": "Justin Herbert",
+    "age": "28.8",
+    "ecr_1qb": "116.2",
+    "ecr_2qb": "31.3",
+    "ecr_pos": "19.5"
+  },
+  {
+    "player": "Tony Pollard",
+    "age": "29.7",
+    "ecr_1qb": "119.7",
+    "ecr_2qb": "130.5",
+    "ecr_pos": "31"
+  },
+  {
+    "player": "Terrance Ferguson",
+    "age": "23.8",
+    "ecr_1qb": "119.7",
+    "ecr_2qb": "128.5",
     "ecr_pos": "18"
   },
   {
     "player": "Braelon Allen",
     "age": "22.9",
-    "ecr_1qb": "118.2",
-    "ecr_2qb": "127.8",
-    "ecr_pos": "32.3"
-  },
-  {
-    "player": "Terrance Ferguson",
-    "age": "23.8",
-    "ecr_1qb": "119.2",
-    "ecr_2qb": "131.2",
-    "ecr_pos": "15.8"
+    "ecr_1qb": "121.5",
+    "ecr_2qb": "129.8",
+    "ecr_pos": "30.8"
   },
   {
     "player": "Jonathon Brooks",
     "age": "23.4",
-    "ecr_1qb": "119.3",
-    "ecr_2qb": "178.5",
-    "ecr_pos": "47.5"
-  },
-  {
-    "player": "Terry McLaurin",
-    "age": "31.3",
-    "ecr_1qb": "119.7",
-    "ecr_2qb": "132.7",
-    "ecr_pos": "46.8"
-  },
-  {
-    "player": "Tank Dell",
-    "age": "27.1",
-    "ecr_1qb": "120.3",
-    "ecr_2qb": "184.8",
-    "ecr_pos": "79"
-  },
-  {
-    "player": "Anthony Richardson Sr.",
-    "age": "24.6",
-    "ecr_1qb": "120.3",
-    "ecr_2qb": "75.6",
-    "ecr_pos": "29"
+    "ecr_1qb": "122.9",
+    "ecr_2qb": "181.5",
+    "ecr_pos": "49.4"
   },
   {
     "player": "Brenton Strange",
     "age": "26",
-    "ecr_1qb": "120.8",
-    "ecr_2qb": "133.7",
-    "ecr_pos": "15.3"
+    "ecr_1qb": "123.3",
+    "ecr_2qb": "134.5",
+    "ecr_pos": "16"
+  },
+  {
+    "player": "Xavier Worthy",
+    "age": "23.7",
+    "ecr_1qb": "124",
+    "ecr_2qb": "134",
+    "ecr_pos": "51.2"
+  },
+  {
+    "player": "Eli Raridon",
+    "age": "22.9",
+    "ecr_1qb": "124.2",
+    "ecr_2qb": "134.4",
+    "ecr_pos": "16"
+  },
+  {
+    "player": "Tank Dell",
+    "age": "27.2",
+    "ecr_1qb": "125.4",
+    "ecr_2qb": "189",
+    "ecr_pos": "83.7"
   },
   {
     "player": "Stefon Diggs",
     "age": "33.1",
-    "ecr_1qb": "122.4",
-    "ecr_2qb": "133.8",
-    "ecr_pos": "56.7"
-  },
-  {
-    "player": "Tony Pollard",
-    "age": "29.6",
-    "ecr_1qb": "123.7",
-    "ecr_2qb": "134.7",
-    "ecr_pos": "33.2"
-  },
-  {
-    "player": "Chris Bell",
-    "age": "22.5",
-    "ecr_1qb": "123.8",
-    "ecr_2qb": "136.7",
-    "ecr_pos": "59"
-  },
-  {
-    "player": "Rhamondre Stevenson",
-    "age": "28.8",
-    "ecr_1qb": "124.5",
-    "ecr_2qb": "134.3",
-    "ecr_pos": "34"
-  },
-  {
-    "player": "Tyler Shough",
-    "age": "27.2",
-    "ecr_1qb": "124.8",
-    "ecr_2qb": "56.5",
-    "ecr_pos": "19.5"
+    "ecr_1qb": "126.4",
+    "ecr_2qb": "134.8",
+    "ecr_pos": "59.7"
   },
   {
     "player": "Jakobi Meyers",
     "age": "30.1",
-    "ecr_1qb": "128",
-    "ecr_2qb": "138.3",
-    "ecr_pos": "54"
-  },
-  {
-    "player": "Khalil Shakir",
-    "age": "26.9",
-    "ecr_1qb": "129.6",
-    "ecr_2qb": "141.4",
-    "ecr_pos": "60"
-  },
-  {
-    "player": "Xavier Worthy",
-    "age": "23.6",
-    "ecr_1qb": "134.2",
-    "ecr_2qb": "145.5",
-    "ecr_pos": "57.2"
+    "ecr_1qb": "126.8",
+    "ecr_2qb": "135.8",
+    "ecr_pos": "54.8"
   },
   {
     "player": "Eli Stowers",
     "age": "23.7",
-    "ecr_1qb": "134.3",
-    "ecr_2qb": "144.7",
-    "ecr_pos": "17.2"
+    "ecr_1qb": "126.8",
+    "ecr_2qb": "136",
+    "ecr_pos": "21.5"
   },
   {
-    "player": "Romeo Doubs",
-    "age": "26.7",
-    "ecr_1qb": "134.4",
-    "ecr_2qb": "145.6",
-    "ecr_pos": "58.7"
-  },
-  {
-    "player": "Eli Raridon",
-    "age": "22.8",
-    "ecr_1qb": "134.8",
-    "ecr_2qb": "145.8",
-    "ecr_pos": "16.8"
-  },
-  {
-    "player": "Malachi Fields",
-    "age": "23.3",
-    "ecr_1qb": "135.2",
-    "ecr_2qb": "146",
-    "ecr_pos": "64.5"
-  },
-  {
-    "player": "RJ Harvey",
-    "age": "25.9",
-    "ecr_1qb": "136.5",
-    "ecr_2qb": "145.8",
-    "ecr_pos": "36.3"
-  },
-  {
-    "player": "Chig Okonkwo",
-    "age": "27.3",
-    "ecr_1qb": "137.2",
-    "ecr_2qb": "149",
-    "ecr_pos": "18"
-  },
-  {
-    "player": "Michael Mayer",
-    "age": "25.5",
-    "ecr_1qb": "140.2",
-    "ecr_2qb": "153",
-    "ecr_pos": "18.2"
+    "player": "Rhamondre Stevenson",
+    "age": "28.8",
+    "ecr_1qb": "128.2",
+    "ecr_2qb": "137.3",
+    "ecr_pos": "34"
   },
   {
     "player": "Tre Tucker",
     "age": "25.8",
-    "ecr_1qb": "144.2",
-    "ecr_2qb": "153.2",
-    "ecr_pos": "62.3"
+    "ecr_1qb": "130.8",
+    "ecr_2qb": "138.8",
+    "ecr_pos": "53.3"
   },
   {
-    "player": "Deebo Samuel Sr.",
-    "age": "30.9",
-    "ecr_1qb": "144.2",
-    "ecr_2qb": "157",
-    "ecr_pos": "62.7"
-  },
-  {
-    "player": "Ollie Gordon II",
-    "age": "22.9",
-    "ecr_1qb": "145",
-    "ecr_2qb": "152.7",
-    "ecr_pos": "40.5"
-  },
-  {
-    "player": "Jacory Croskey-Merritt",
-    "age": "25.7",
-    "ecr_1qb": "145",
-    "ecr_2qb": "153.8",
-    "ecr_pos": "39"
-  },
-  {
-    "player": "Wan'Dale Robinson",
-    "age": "25.9",
-    "ecr_1qb": "145.3",
-    "ecr_2qb": "155.8",
-    "ecr_pos": "55.2"
+    "player": "Malachi Fields",
+    "age": "23.3",
+    "ecr_1qb": "131.8",
+    "ecr_2qb": "142.3",
+    "ecr_pos": "63.8"
   },
   {
     "player": "Tre' Harris",
     "age": "24.8",
-    "ecr_1qb": "147.4",
-    "ecr_2qb": "156.8",
-    "ecr_pos": "68.7"
+    "ecr_1qb": "133",
+    "ecr_2qb": "140.2",
+    "ecr_pos": "60"
   },
   {
-    "player": "David Montgomery",
-    "age": "29.5",
-    "ecr_1qb": "148.5",
-    "ecr_2qb": "157.5",
-    "ecr_pos": "40.7"
+    "player": "Deebo Samuel Sr.",
+    "age": "30.9",
+    "ecr_1qb": "134.4",
+    "ecr_2qb": "145.6",
+    "ecr_pos": "57.3"
   },
   {
-    "player": "Malik Washington",
-    "age": "26",
-    "ecr_1qb": "148.8",
-    "ecr_2qb": "161.8",
-    "ecr_pos": "58"
+    "player": "RJ Harvey",
+    "age": "25.9",
+    "ecr_1qb": "135.2",
+    "ecr_2qb": "143.8",
+    "ecr_pos": "34.4"
   },
   {
-    "player": "Mike Washington Jr.",
-    "age": "23.5",
-    "ecr_1qb": "149.2",
-    "ecr_2qb": "157.2",
-    "ecr_pos": "40.7"
+    "player": "Romeo Doubs",
+    "age": "26.7",
+    "ecr_1qb": "137.2",
+    "ecr_2qb": "144.4",
+    "ecr_pos": "59.7"
+  },
+  {
+    "player": "Michael Mayer",
+    "age": "25.5",
+    "ecr_1qb": "137.5",
+    "ecr_2qb": "147.2",
+    "ecr_pos": "16"
+  },
+  {
+    "player": "Chig Okonkwo",
+    "age": "27.3",
+    "ecr_1qb": "137.7",
+    "ecr_2qb": "146.2",
+    "ecr_pos": "19"
   },
   {
     "player": "Ted Hurst III",
     "age": "22.5",
-    "ecr_1qb": "149.4",
-    "ecr_2qb": "159.2",
-    "ecr_pos": "69.3"
+    "ecr_1qb": "141",
+    "ecr_2qb": "149.8",
+    "ecr_pos": "64.3"
   },
   {
-    "player": "Kaelon Black",
-    "age": "25.2",
-    "ecr_1qb": "149.5",
-    "ecr_2qb": "158",
-    "ecr_pos": "42.3"
-  },
-  {
-    "player": "Sam Darnold",
-    "age": "29.5",
-    "ecr_1qb": "149.5",
-    "ecr_2qb": "86.8",
-    "ecr_pos": "24.5"
-  },
-  {
-    "player": "Baker Mayfield",
-    "age": "31.7",
-    "ecr_1qb": "150.7",
-    "ecr_2qb": "87.2",
-    "ecr_pos": "23.5"
-  },
-  {
-    "player": "Rico Dowdle",
-    "age": "28.5",
-    "ecr_1qb": "150.8",
-    "ecr_2qb": "161.2",
-    "ecr_pos": "41"
-  },
-  {
-    "player": "Travis Kelce",
-    "age": "37.2",
-    "ecr_1qb": "152.7",
-    "ecr_2qb": "163",
-    "ecr_pos": "21.3"
+    "player": "Wan'Dale Robinson",
+    "age": "26",
+    "ecr_1qb": "142.3",
+    "ecr_2qb": "151.7",
+    "ecr_pos": "55"
   },
   {
     "player": "Quentin Johnston",
     "age": "25.3",
-    "ecr_1qb": "153",
-    "ecr_2qb": "164.7",
-    "ecr_pos": "59.2"
+    "ecr_1qb": "144.8",
+    "ecr_2qb": "155",
+    "ecr_pos": "55"
+  },
+  {
+    "player": "Sam Darnold",
+    "age": "29.6",
+    "ecr_1qb": "145.2",
+    "ecr_2qb": "86.8",
+    "ecr_pos": "24.2"
+  },
+  {
+    "player": "Jacory Croskey-Merritt",
+    "age": "25.7",
+    "ecr_1qb": "146.7",
+    "ecr_2qb": "154.3",
+    "ecr_pos": "38.8"
   },
   {
     "player": "Ricky Pearsall",
     "age": "26.3",
-    "ecr_1qb": "153",
-    "ecr_2qb": "166.8",
-    "ecr_pos": "65"
+    "ecr_1qb": "146.8",
+    "ecr_2qb": "157.2",
+    "ecr_pos": "62"
+  },
+  {
+    "player": "Rico Dowdle",
+    "age": "28.5",
+    "ecr_1qb": "147.6",
+    "ecr_2qb": "156.6",
+    "ecr_pos": "43.8"
+  },
+  {
+    "player": "Baker Mayfield",
+    "age": "31.7",
+    "ecr_1qb": "148.8",
+    "ecr_2qb": "86.7",
+    "ecr_pos": "23.2"
+  },
+  {
+    "player": "Mike Washington Jr.",
+    "age": "23.5",
+    "ecr_1qb": "151.5",
+    "ecr_2qb": "157.7",
+    "ecr_pos": "38.4"
+  },
+  {
+    "player": "Ty Simpson",
+    "age": "24",
+    "ecr_1qb": "153.4",
+    "ecr_2qb": "102",
+    "ecr_pos": "26.7"
+  },
+  {
+    "player": "Travis Kelce",
+    "age": "37.2",
+    "ecr_1qb": "154.7",
+    "ecr_2qb": "162.3",
+    "ecr_pos": "21.2"
+  },
+  {
+    "player": "Ryan Flournoy",
+    "age": "27.2",
+    "ecr_1qb": "155",
+    "ecr_2qb": "163",
+    "ecr_pos": "79"
+  },
+  {
+    "player": "David Montgomery",
+    "age": "29.5",
+    "ecr_1qb": "155.3",
+    "ecr_2qb": "161.8",
+    "ecr_pos": "43.8"
+  },
+  {
+    "player": "Jayden Reed",
+    "age": "26.7",
+    "ecr_1qb": "155.7",
+    "ecr_2qb": "163",
+    "ecr_pos": "66.2"
+  },
+  {
+    "player": "Courtland Sutton",
+    "age": "31.2",
+    "ecr_1qb": "156.2",
+    "ecr_2qb": "167.4",
+    "ecr_pos": "73.5"
+  },
+  {
+    "player": "Malik Washington",
+    "age": "26",
+    "ecr_1qb": "156.8",
+    "ecr_2qb": "165.4",
+    "ecr_pos": "62.7"
   },
   {
     "player": "Oronde Gadsden II",
     "age": "23.5",
-    "ecr_1qb": "153.8",
-    "ecr_2qb": "164",
-    "ecr_pos": "21.2"
-  },
-  {
-    "player": "Jayden Reed",
-    "age": "26.6",
-    "ecr_1qb": "155.3",
-    "ecr_2qb": "166.2",
-    "ecr_pos": "67.2"
+    "ecr_1qb": "157",
+    "ecr_2qb": "164.8",
+    "ecr_pos": "21.8"
   },
   {
     "player": "Tyler Allgeier",
     "age": "26.7",
-    "ecr_1qb": "155.7",
-    "ecr_2qb": "164.8",
-    "ecr_pos": "42"
+    "ecr_1qb": "158",
+    "ecr_2qb": "164.7",
+    "ecr_pos": "40.4"
+  },
+  {
+    "player": "Michael Penix Jr.",
+    "age": "26.6",
+    "ecr_1qb": "158.8",
+    "ecr_2qb": "94.2",
+    "ecr_pos": "28.8"
   },
   {
     "player": "Dallas Goedert",
     "age": "32",
-    "ecr_1qb": "158.6",
-    "ecr_2qb": "167.6",
-    "ecr_pos": "22"
+    "ecr_1qb": "159",
+    "ecr_2qb": "166.2",
+    "ecr_pos": "21.2"
   },
   {
     "player": "Chris Godwin Jr.",
     "age": "30.8",
     "ecr_1qb": "159",
     "ecr_2qb": "171.5",
-    "ecr_pos": "57"
+    "ecr_pos": "81"
   },
   {
-    "player": "Ja'Kobi Lane",
-    "age": "22.4",
-    "ecr_1qb": "159.3",
-    "ecr_2qb": "169",
-    "ecr_pos": "76"
+    "player": "Ollie Gordon II",
+    "age": "22.9",
+    "ecr_1qb": "160.3",
+    "ecr_2qb": "165.7",
+    "ecr_pos": "39.4"
   },
   {
-    "player": "Michael Penix Jr.",
-    "age": "26.6",
-    "ecr_1qb": "159.3",
-    "ecr_2qb": "95",
-    "ecr_pos": "24.5"
-  },
-  {
-    "player": "Courtland Sutton",
-    "age": "31.2",
-    "ecr_1qb": "159.7",
-    "ecr_2qb": "171.8",
-    "ecr_pos": "62"
-  },
-  {
-    "player": "J.J. McCarthy",
-    "age": "NA",
-    "ecr_1qb": "161",
-    "ecr_2qb": "101.7",
-    "ecr_pos": "26.8"
-  },
-  {
-    "player": "Ryan Flournoy",
-    "age": "27.1",
-    "ecr_1qb": "161.6",
-    "ecr_2qb": "171.4",
-    "ecr_pos": "77"
-  },
-  {
-    "player": "Travis Hunter",
-    "age": "23.6",
-    "ecr_1qb": "162.3",
-    "ecr_2qb": "172.3",
-    "ecr_pos": "72.8"
+    "player": "Kaelon Black",
+    "age": "25.2",
+    "ecr_1qb": "160.7",
+    "ecr_2qb": "167",
+    "ecr_pos": "41.4"
   },
   {
     "player": "Jake Ferguson",
     "age": "27.9",
-    "ecr_1qb": "164.3",
-    "ecr_2qb": "175.7",
-    "ecr_pos": "23.5"
+    "ecr_1qb": "161.6",
+    "ecr_2qb": "171.6",
+    "ecr_pos": "26.2"
   },
   {
-    "player": "Woody Marks",
-    "age": "26",
-    "ecr_1qb": "166.7",
-    "ecr_2qb": "176.7",
-    "ecr_pos": "46.3"
-  },
-  {
-    "player": "Ty Simpson",
-    "age": "24",
-    "ecr_1qb": "167.6",
-    "ecr_2qb": "111.6",
-    "ecr_pos": "29"
-  },
-  {
-    "player": "Jordan Mason",
+    "player": "Malik Willis",
     "age": "27.6",
-    "ecr_1qb": "167.8",
-    "ecr_2qb": "176.3",
-    "ecr_pos": "46.3"
+    "ecr_1qb": "162.6",
+    "ecr_2qb": "98.4",
+    "ecr_pos": "27"
+  },
+  {
+    "player": "Matthew Stafford",
+    "age": "38.9",
+    "ecr_1qb": "163.3",
+    "ecr_2qb": "113.3",
+    "ecr_pos": "26.5"
+  },
+  {
+    "player": "Kenny Gainwell",
+    "age": "27.8",
+    "ecr_1qb": "164.3",
+    "ecr_2qb": "170.7",
+    "ecr_pos": "44.6"
+  },
+  {
+    "player": "Dylan Sampson",
+    "age": "22.3",
+    "ecr_1qb": "164.7",
+    "ecr_2qb": "172.3",
+    "ecr_pos": "42.6"
+  },
+  {
+    "player": "Ja'Kobi Lane",
+    "age": "22.4",
+    "ecr_1qb": "165.5",
+    "ecr_2qb": "171.7",
+    "ecr_pos": "79.5"
+  },
+  {
+    "player": "AJ Barner",
+    "age": "24.6",
+    "ecr_1qb": "166",
+    "ecr_2qb": "172.5",
+    "ecr_pos": "22.8"
   },
   {
     "player": "Juwan Johnson",
     "age": "30.3",
     "ecr_1qb": "168.2",
     "ecr_2qb": "176.6",
-    "ecr_pos": "24.2"
+    "ecr_pos": "25.5"
   },
   {
     "player": "Rashid Shaheed",
     "age": "28.3",
     "ecr_1qb": "168.2",
     "ecr_2qb": "176",
-    "ecr_pos": "68.5"
+    "ecr_pos": "84"
   },
   {
-    "player": "Aaron Jones Sr.",
-    "age": "32",
-    "ecr_1qb": "168.7",
-    "ecr_2qb": "177.8",
-    "ecr_pos": "47"
+    "player": "J.J. McCarthy",
+    "age": "NA",
+    "ecr_1qb": "168.3",
+    "ecr_2qb": "102.8",
+    "ecr_pos": "28.8"
   },
   {
-    "player": "Kenny Gainwell",
-    "age": "27.8",
+    "player": "Woody Marks",
+    "age": "26",
     "ecr_1qb": "169",
-    "ecr_2qb": "178.5",
-    "ecr_pos": "46.3"
-  },
-  {
-    "player": "Malik Willis",
-    "age": "27.6",
-    "ecr_1qb": "169.3",
-    "ecr_2qb": "103.7",
-    "ecr_pos": "26"
+    "ecr_2qb": "176.3",
+    "ecr_pos": "45.6"
   },
   {
     "player": "Josh Cameron",
     "age": "NA",
-    "ecr_1qb": "169.5",
-    "ecr_2qb": "182.2",
-    "ecr_pos": "75"
+    "ecr_1qb": "169",
+    "ecr_2qb": "176.5",
+    "ecr_pos": "74.5"
   },
   {
-    "player": "Matthew Stafford",
-    "age": "38.9",
-    "ecr_1qb": "171.8",
-    "ecr_2qb": "110.5",
-    "ecr_pos": "27"
+    "player": "Travis Hunter",
+    "age": "23.6",
+    "ecr_1qb": "170",
+    "ecr_2qb": "179.6",
+    "ecr_pos": "86.5"
   },
   {
-    "player": "Dylan Sampson",
-    "age": "22.3",
-    "ecr_1qb": "171.8",
-    "ecr_2qb": "181",
-    "ecr_pos": "48"
+    "player": "Jordan Mason",
+    "age": "27.6",
+    "ecr_1qb": "170.2",
+    "ecr_2qb": "175.3",
+    "ecr_pos": "44.8"
   },
   {
-    "player": "AJ Barner",
-    "age": "24.6",
-    "ecr_1qb": "172",
+    "player": "Aaron Jones Sr.",
+    "age": "32.1",
+    "ecr_1qb": "170.3",
+    "ecr_2qb": "176.7",
+    "ecr_pos": "47.8"
+  },
+  {
+    "player": "Keon Coleman",
+    "age": "23.6",
+    "ecr_1qb": "173.6",
     "ecr_2qb": "179.4",
-    "ecr_pos": "24"
+    "ecr_pos": "79"
   },
   {
     "player": "Rachaad White",
-    "age": "27.9",
-    "ecr_1qb": "174",
-    "ecr_2qb": "181",
-    "ecr_pos": "46.4"
+    "age": "28",
+    "ecr_1qb": "174.6",
+    "ecr_2qb": "181.6",
+    "ecr_pos": "51"
+  },
+  {
+    "player": "Jaylin Noel",
+    "age": "24.3",
+    "ecr_1qb": "175",
+    "ecr_2qb": "183.6",
+    "ecr_pos": "73"
+  },
+  {
+    "player": "Pat Freiermuth",
+    "age": "28.2",
+    "ecr_1qb": "175",
+    "ecr_2qb": "182.2",
+    "ecr_pos": "23.3"
   },
   {
     "player": "Tyreek Hill",
@@ -1274,417 +1295,438 @@
     "ecr_pos": "105"
   },
   {
-    "player": "Keon Coleman",
-    "age": "23.6",
-    "ecr_1qb": "177.8",
-    "ecr_2qb": "185.5",
-    "ecr_pos": "85.5"
-  },
-  {
     "player": "Chris Rodriguez Jr.",
     "age": "26.2",
-    "ecr_1qb": "178",
-    "ecr_2qb": "186.7",
-    "ecr_pos": "51.5"
+    "ecr_1qb": "180",
+    "ecr_2qb": "185.3",
+    "ecr_pos": "52.6"
   },
   {
-    "player": "Pat Freiermuth",
-    "age": "28.1",
-    "ecr_1qb": "178.6",
-    "ecr_2qb": "189.4",
-    "ecr_pos": "24"
+    "player": "Dontayvion Wicks",
+    "age": "25.5",
+    "ecr_1qb": "181.4",
+    "ecr_2qb": "187.4",
+    "ecr_pos": "75"
   },
   {
     "player": "Isaac TeSlaa",
     "age": "24.8",
     "ecr_1qb": "182.8",
     "ecr_2qb": "191",
-    "ecr_pos": "71.5"
+    "ecr_pos": "81.3"
   },
   {
     "player": "Konata Mumpfield",
     "age": "24.2",
     "ecr_1qb": "183",
     "ecr_2qb": "194",
-    "ecr_pos": "101"
+    "ecr_pos": "92.5"
+  },
+  {
+    "player": "Mason Taylor",
+    "age": "22.6",
+    "ecr_1qb": "184.4",
+    "ecr_2qb": "188.8",
+    "ecr_pos": "24.7"
   },
   {
     "player": "Darnell Washington",
-    "age": "25.3",
+    "age": "25.4",
     "ecr_1qb": "184.7",
     "ecr_2qb": "196",
-    "ecr_pos": "27.3"
-  },
-  {
-    "player": "Brandon Aiyuk",
-    "age": "NA",
-    "ecr_1qb": "184.8",
-    "ecr_2qb": "192.8",
-    "ecr_pos": "80.5"
-  },
-  {
-    "player": "Dontayvion Wicks",
-    "age": "25.5",
-    "ecr_1qb": "187.2",
-    "ecr_2qb": "196.8",
-    "ecr_pos": "80.3"
+    "ecr_pos": "28.5"
   },
   {
     "player": "Shedeur Sanders",
     "age": "24.9",
-    "ecr_1qb": "188.2",
-    "ecr_2qb": "121.2",
-    "ecr_pos": "27.5"
+    "ecr_1qb": "185.4",
+    "ecr_2qb": "121.4",
+    "ecr_pos": "29.8"
   },
   {
     "player": "Gunnar Helm",
     "age": "24.3",
-    "ecr_1qb": "189.6",
-    "ecr_2qb": "196.4",
-    "ecr_pos": "28.6"
+    "ecr_1qb": "186.7",
+    "ecr_2qb": "191.7",
+    "ecr_pos": "27"
   },
   {
-    "player": "Jaylin Noel",
-    "age": "24.3",
-    "ecr_1qb": "191",
-    "ecr_2qb": "200",
-    "ecr_pos": "83"
+    "player": "Mark Andrews",
+    "age": "31.3",
+    "ecr_1qb": "190",
+    "ecr_2qb": "197.6",
+    "ecr_pos": "31.2"
   },
   {
     "player": "Hunter Henry",
     "age": "32",
     "ecr_1qb": "191.2",
-    "ecr_2qb": "201.2",
-    "ecr_pos": "29.2"
-  },
-  {
-    "player": "Mark Andrews",
-    "age": "31.3",
-    "ecr_1qb": "191.7",
-    "ecr_2qb": "200.5",
-    "ecr_pos": "28.2"
+    "ecr_2qb": "197.5",
+    "ecr_pos": "30.2"
   },
   {
     "player": "Kirk Cousins",
     "age": "NA",
-    "ecr_1qb": "196.7",
-    "ecr_2qb": "126.6",
+    "ecr_1qb": "192.2",
+    "ecr_2qb": "129.5",
     "ecr_pos": "31.2"
   },
   {
-    "player": "Nicholas Singleton",
-    "age": "22.9",
-    "ecr_1qb": "197.8",
-    "ecr_2qb": "204.3",
-    "ecr_pos": "56"
+    "player": "DeMario Douglas",
+    "age": "26",
+    "ecr_1qb": "192.8",
+    "ecr_2qb": "198.2",
+    "ecr_pos": "69"
   },
   {
-    "player": "Kayshon Boutte",
-    "age": "24.6",
-    "ecr_1qb": "198.6",
-    "ecr_2qb": "210.4",
-    "ecr_pos": "87"
+    "player": "Brandon Aiyuk",
+    "age": "NA",
+    "ecr_1qb": "195",
+    "ecr_2qb": "200.3",
+    "ecr_pos": "93"
+  },
+  {
+    "player": "Daniel Jones",
+    "age": "NA",
+    "ecr_1qb": "195.5",
+    "ecr_2qb": "103.7",
+    "ecr_pos": "33.2"
+  },
+  {
+    "player": "Elic Ayomanor",
+    "age": "23.6",
+    "ecr_1qb": "197.2",
+    "ecr_2qb": "198.8",
+    "ecr_pos": "82"
+  },
+  {
+    "player": "Devaughn Vele",
+    "age": "29",
+    "ecr_1qb": "198.4",
+    "ecr_2qb": "201.4",
+    "ecr_pos": "85"
   },
   {
     "player": "Keenan Allen",
     "age": "NA",
     "ecr_1qb": "198.7",
     "ecr_2qb": "207.3",
-    "ecr_pos": "94.5"
+    "ecr_pos": "97.7"
   },
   {
-    "player": "Daniel Jones",
-    "age": "NA",
-    "ecr_1qb": "198.8",
-    "ecr_2qb": "120.8",
-    "ecr_pos": "32.5"
+    "player": "Mac Jones",
+    "age": "28.3",
+    "ecr_1qb": "199.2",
+    "ecr_2qb": "149.8",
+    "ecr_pos": "41.7"
   },
   {
     "player": "Tyrone Tracy Jr.",
     "age": "27.1",
     "ecr_1qb": "200.6",
     "ecr_2qb": "207.2",
-    "ecr_pos": "57.2"
+    "ecr_pos": "61.6"
   },
   {
     "player": "Oscar Delp",
     "age": "23.4",
     "ecr_1qb": "200.7",
     "ecr_2qb": "202",
-    "ecr_pos": "27.7"
-  },
-  {
-    "player": "Mac Jones",
-    "age": "28.3",
-    "ecr_1qb": "201.2",
-    "ecr_2qb": "151.2",
-    "ecr_pos": "37.3"
+    "ecr_pos": "39.5"
   },
   {
     "player": "Jerry Jeudy",
     "age": "27.7",
     "ecr_1qb": "201.5",
     "ecr_2qb": "206.2",
-    "ecr_pos": "72.5"
+    "ecr_pos": "79.7"
+  },
+  {
+    "player": "Kayshon Boutte",
+    "age": "24.6",
+    "ecr_1qb": "201.5",
+    "ecr_2qb": "212",
+    "ecr_pos": "88.3"
   },
   {
     "player": "Kimani Vidal",
     "age": "25.3",
     "ecr_1qb": "202.2",
     "ecr_2qb": "210.5",
-    "ecr_pos": "56.8"
+    "ecr_pos": "58"
   },
   {
-    "player": "Devaughn Vele",
-    "age": "29",
-    "ecr_1qb": "202.8",
-    "ecr_2qb": "207.5",
-    "ecr_pos": "89.5"
+    "player": "Nicholas Singleton",
+    "age": "23",
+    "ecr_1qb": "202.6",
+    "ecr_2qb": "207.2",
+    "ecr_pos": "61.4"
   },
   {
-    "player": "Brian Robinson Jr.",
-    "age": "27.7",
-    "ecr_1qb": "203.7",
-    "ecr_2qb": "206.5",
-    "ecr_pos": "56.3"
+    "player": "Xavier Hutchinson",
+    "age": "26.6",
+    "ecr_1qb": "203",
+    "ecr_2qb": "201.8",
+    "ecr_pos": "66"
   },
   {
     "player": "Max Klare",
-    "age": "23.4",
+    "age": "23.5",
     "ecr_1qb": "203.8",
     "ecr_2qb": "210.8",
-    "ecr_pos": "32.2"
-  },
-  {
-    "player": "DeMario Douglas",
-    "age": "26",
-    "ecr_1qb": "203.8",
-    "ecr_2qb": "213.8",
-    "ecr_pos": "79.5"
-  },
-  {
-    "player": "Elic Ayomanor",
-    "age": "23.5",
-    "ecr_1qb": "204.8",
-    "ecr_2qb": "207.2",
-    "ecr_pos": "86.5"
+    "ecr_pos": "34.2"
   },
   {
     "player": "Kyler Murray",
     "age": "29.4",
-    "ecr_1qb": "205.8",
-    "ecr_2qb": "88.2",
-    "ecr_pos": "32"
+    "ecr_1qb": "204.4",
+    "ecr_2qb": "81.4",
+    "ecr_pos": "30.2"
   },
   {
-    "player": "Seth McGowan",
-    "age": "25.2",
-    "ecr_1qb": "206.2",
-    "ecr_2qb": "208",
-    "ecr_pos": "58.2"
-  },
-  {
-    "player": "Kaleb Johnson",
-    "age": "23.3",
-    "ecr_1qb": "207",
-    "ecr_2qb": "209.5",
-    "ecr_pos": "60.7"
-  },
-  {
-    "player": "Tank Bigsby",
-    "age": "25.3",
-    "ecr_1qb": "207",
-    "ecr_2qb": "215.8",
-    "ecr_pos": "58.2"
-  },
-  {
-    "player": "Chimere Dike",
-    "age": "25",
-    "ecr_1qb": "208",
-    "ecr_2qb": "218.8",
-    "ecr_pos": "98.3"
+    "player": "Brian Robinson Jr.",
+    "age": "27.8",
+    "ecr_1qb": "205",
+    "ecr_2qb": "204",
+    "ecr_pos": "56"
   },
   {
     "player": "Tyjae Spears",
     "age": "25.5",
     "ecr_1qb": "208.6",
     "ecr_2qb": "208",
-    "ecr_pos": "56.4"
+    "ecr_pos": "60.2"
   },
   {
     "player": "Dalton Schultz",
-    "age": "30.4",
+    "age": "30.5",
     "ecr_1qb": "209",
     "ecr_2qb": "216.8",
-    "ecr_pos": "31.2"
-  },
-  {
-    "player": "Jalen McMillan",
-    "age": "25",
-    "ecr_1qb": "209.8",
-    "ecr_2qb": "215.4",
-    "ecr_pos": "77.8"
-  },
-  {
-    "player": "Jack Bech",
-    "age": "24",
-    "ecr_1qb": "210",
-    "ecr_2qb": "217.6",
-    "ecr_pos": "86.7"
+    "ecr_pos": "30.7"
   },
   {
     "player": "Rashod Bateman",
     "age": "27.1",
     "ecr_1qb": "210",
     "ecr_2qb": "216.2",
-    "ecr_pos": "85.5"
+    "ecr_pos": "90"
   },
   {
     "player": "Cyrus Allen",
-    "age": "23.8",
+    "age": "23.9",
     "ecr_1qb": "211",
     "ecr_2qb": "217",
-    "ecr_pos": "98.5"
+    "ecr_pos": "102"
   },
   {
     "player": "Bryce Lance",
     "age": "24.3",
     "ecr_1qb": "211.7",
     "ecr_2qb": "218.7",
-    "ecr_pos": "89"
+    "ecr_pos": "108"
   },
   {
-    "player": "Mason Taylor",
-    "age": "22.6",
-    "ecr_1qb": "215.2",
-    "ecr_2qb": "218.2",
-    "ecr_pos": "32.5"
+    "player": "Jalen McMillan",
+    "age": "25",
+    "ecr_1qb": "212.5",
+    "ecr_2qb": "215.8",
+    "ecr_pos": "77"
   },
   {
-    "player": "Zachariah Branch",
-    "age": "22.7",
-    "ecr_1qb": "215.6",
-    "ecr_2qb": "225",
-    "ecr_pos": "87.3"
+    "player": "Chimere Dike",
+    "age": "25",
+    "ecr_1qb": "212.8",
+    "ecr_2qb": "222",
+    "ecr_pos": "103.7"
   },
   {
-    "player": "Kendrick Bourne",
-    "age": "31.4",
-    "ecr_1qb": "216",
-    "ecr_2qb": "233",
-    "ecr_pos": "91.5"
+    "player": "Kaleb Johnson",
+    "age": "23.4",
+    "ecr_1qb": "213.4",
+    "ecr_2qb": "213",
+    "ecr_pos": "58.4"
+  },
+  {
+    "player": "Seth McGowan",
+    "age": "25.2",
+    "ecr_1qb": "215.8",
+    "ecr_2qb": "214",
+    "ecr_pos": "55.8"
+  },
+  {
+    "player": "Jack Bech",
+    "age": "24",
+    "ecr_1qb": "216.8",
+    "ecr_2qb": "220",
+    "ecr_pos": "90"
   },
   {
     "player": "Adam Randall",
     "age": "22.4",
     "ecr_1qb": "217",
     "ecr_2qb": "224.3",
-    "ecr_pos": "70.5"
+    "ecr_pos": "63"
+  },
+  {
+    "player": "Tank Bigsby",
+    "age": "25.3",
+    "ecr_1qb": "217.8",
+    "ecr_2qb": "224.8",
+    "ecr_pos": "63.6"
+  },
+  {
+    "player": "Jacoby Brissett",
+    "age": "NA",
+    "ecr_1qb": "218.4",
+    "ecr_2qb": "137.3",
+    "ecr_pos": "31"
   },
   {
     "player": "Ray Davis",
     "age": "27.1",
     "ecr_1qb": "218.8",
     "ecr_2qb": "221.2",
-    "ecr_pos": "61.5"
+    "ecr_pos": "65"
   },
   {
-    "player": "Xavier Hutchinson",
-    "age": "26.5",
-    "ecr_1qb": "219",
-    "ecr_2qb": "218",
-    "ecr_pos": "67"
+    "player": "J.K. Dobbins",
+    "age": "NA",
+    "ecr_1qb": "219.3",
+    "ecr_2qb": "215.2",
+    "ecr_pos": "60.4"
+  },
+  {
+    "player": "Geno Smith",
+    "age": "36.2",
+    "ecr_1qb": "219.8",
+    "ecr_2qb": "158.2",
+    "ecr_pos": "31.2"
+  },
+  {
+    "player": "Roman Wilson",
+    "age": "NA",
+    "ecr_1qb": "219.8",
+    "ecr_2qb": "211.5",
+    "ecr_pos": "74.5"
   },
   {
     "player": "Greg Dulcich",
     "age": "26.7",
     "ecr_1qb": "221.7",
     "ecr_2qb": "232.7",
-    "ecr_pos": "36"
+    "ecr_pos": "38.5"
   },
   {
-    "player": "Geno Smith",
-    "age": "36.2",
+    "player": "Tommy Tremble",
+    "age": "26.6",
     "ecr_1qb": "222.7",
-    "ecr_2qb": "156.4",
-    "ecr_pos": "32.5"
+    "ecr_2qb": "212",
+    "ecr_pos": "23"
+  },
+  {
+    "player": "Raheim Sanders",
+    "age": "24.5",
+    "ecr_1qb": "222.7",
+    "ecr_2qb": "209.7",
+    "ecr_pos": "70"
   },
   {
     "player": "Matt Hibner",
     "age": "NA",
     "ecr_1qb": "223",
     "ecr_2qb": "232",
-    "ecr_pos": "36.3"
+    "ecr_pos": "41"
   },
   {
     "player": "Keaton Mitchell",
     "age": "24.9",
     "ecr_1qb": "226.8",
     "ecr_2qb": "220.6",
-    "ecr_pos": "59.4"
+    "ecr_pos": "63"
   },
   {
-    "player": "Jauan Jennings",
-    "age": "NA",
+    "player": "Chris Brazzell II",
+    "age": "23.2",
     "ecr_1qb": "227.2",
-    "ecr_2qb": "223.8",
-    "ecr_pos": "79.7"
+    "ecr_2qb": "217.5",
+    "ecr_pos": "70.5"
+  },
+  {
+    "player": "Marlin Klein",
+    "age": "24.3",
+    "ecr_1qb": "227.7",
+    "ecr_2qb": "212.3",
+    "ecr_pos": "47.5"
   },
   {
     "player": "Colby Parkinson",
-    "age": "27.9",
+    "age": "28",
     "ecr_1qb": "227.7",
     "ecr_2qb": "226.3",
-    "ecr_pos": "47.5"
+    "ecr_pos": "50.3"
+  },
+  {
+    "player": "Treylon Burks",
+    "age": "26.8",
+    "ecr_1qb": "229.2",
+    "ecr_2qb": "227.2",
+    "ecr_pos": "84.5"
+  },
+  {
+    "player": "Zachariah Branch",
+    "age": "22.7",
+    "ecr_1qb": "229.5",
+    "ecr_2qb": "237.2",
+    "ecr_pos": "95.7"
+  },
+  {
+    "player": "Emanuel Wilson",
+    "age": "27.6",
+    "ecr_1qb": "230.2",
+    "ecr_2qb": "221.6",
+    "ecr_pos": "61.8"
   },
   {
     "player": "Alvin Kamara",
     "age": "31.4",
     "ecr_1qb": "230.4",
     "ecr_2qb": "223.2",
-    "ecr_pos": "61.6"
+    "ecr_pos": "65.2"
   },
   {
     "player": "Kyle Williams",
     "age": "24.1",
     "ecr_1qb": "230.8",
     "ecr_2qb": "231.2",
-    "ecr_pos": "106"
-  },
-  {
-    "player": "Jacoby Brissett",
-    "age": "NA",
-    "ecr_1qb": "231.2",
-    "ecr_2qb": "140.5",
-    "ecr_pos": "34"
+    "ecr_pos": "108.3"
   },
   {
     "player": "Cade Otton",
     "age": "27.7",
     "ecr_1qb": "231.4",
     "ecr_2qb": "227.8",
-    "ecr_pos": "36.4"
-  },
-  {
-    "player": "J.K. Dobbins",
-    "age": "NA",
-    "ecr_1qb": "232",
-    "ecr_2qb": "227.4",
-    "ecr_pos": "61"
+    "ecr_pos": "32"
   },
   {
     "player": "MarShawn Lloyd",
-    "age": "25.9",
+    "age": "26",
     "ecr_1qb": "235.2",
     "ecr_2qb": "232.5",
-    "ecr_pos": "63.8"
+    "ecr_pos": "64.2"
   },
   {
-    "player": "Tez Johnson",
-    "age": "24.6",
-    "ecr_1qb": "236.7",
-    "ecr_2qb": "237",
-    "ecr_pos": "86"
+    "player": "Deshaun Watson",
+    "age": "31.3",
+    "ecr_1qb": "235.8",
+    "ecr_2qb": "167.3",
+    "ecr_pos": "32"
+  },
+  {
+    "player": "Jauan Jennings",
+    "age": "NA",
+    "ecr_1qb": "235.8",
+    "ecr_2qb": "227.5",
+    "ecr_pos": "76.5"
   },
   {
     "player": "Kevin Coleman Jr.",
@@ -1694,27 +1736,6 @@
     "ecr_pos": "110"
   },
   {
-    "player": "Emanuel Wilson",
-    "age": "27.6",
-    "ecr_1qb": "241.2",
-    "ecr_2qb": "231.5",
-    "ecr_pos": "61.8"
-  },
-  {
-    "player": "Darnell Mooney",
-    "age": "29.1",
-    "ecr_1qb": "241.8",
-    "ecr_2qb": "239.8",
-    "ecr_pos": "90.7"
-  },
-  {
-    "player": "Joe Milton III",
-    "age": "NA",
-    "ecr_1qb": "242",
-    "ecr_2qb": "172.8",
-    "ecr_pos": "37"
-  },
-  {
     "player": "Elijah Sarratt",
     "age": "23.6",
     "ecr_1qb": "243.5",
@@ -1722,81 +1743,39 @@
     "ecr_pos": "99"
   },
   {
-    "player": "Carson Beck",
-    "age": "25.1",
-    "ecr_1qb": "244.8",
-    "ecr_2qb": "160.7",
-    "ecr_pos": "34"
-  },
-  {
-    "player": "Roman Wilson",
-    "age": "NA",
-    "ecr_1qb": "245.3",
-    "ecr_2qb": "234.7",
-    "ecr_pos": "88"
-  },
-  {
     "player": "Samaje Perine",
     "age": "31.3",
     "ecr_1qb": "246.8",
     "ecr_2qb": "245.2",
-    "ecr_pos": "69.2"
-  },
-  {
-    "player": "Marlin Klein",
-    "age": "24.3",
-    "ecr_1qb": "247",
-    "ecr_2qb": "226",
-    "ecr_pos": "47"
-  },
-  {
-    "player": "Deshaun Watson",
-    "age": "31.3",
-    "ecr_1qb": "247.6",
-    "ecr_2qb": "155",
-    "ecr_pos": "33"
+    "ecr_pos": "67.8"
   },
   {
     "player": "Troy Franklin",
     "age": "23.9",
     "ecr_1qb": "247.8",
     "ecr_2qb": "234",
-    "ecr_pos": "79.5"
-  },
-  {
-    "player": "Tyquan Thornton",
-    "age": "26.4",
-    "ecr_1qb": "247.8",
-    "ecr_2qb": "252",
-    "ecr_pos": "100"
+    "ecr_pos": "88.3"
   },
   {
     "player": "Nate Boerkircher",
     "age": "NA",
     "ecr_1qb": "248",
     "ecr_2qb": "245",
-    "ecr_pos": "38.7"
+    "ecr_pos": "40"
   },
   {
     "player": "Jalen Nailor",
     "age": "27.8",
     "ecr_1qb": "250.5",
     "ecr_2qb": "252.2",
-    "ecr_pos": "106"
+    "ecr_pos": "118.7"
   },
   {
     "player": "Mike Gesicki",
     "age": "31.2",
     "ecr_1qb": "251.7",
     "ecr_2qb": "254.3",
-    "ecr_pos": "38.7"
-  },
-  {
-    "player": "Treylon Burks",
-    "age": "26.7",
-    "ecr_1qb": "251.7",
-    "ecr_2qb": "249.7",
-    "ecr_pos": "99"
+    "ecr_pos": "50"
   },
   {
     "player": "Skyler Bell",
@@ -1806,39 +1785,53 @@
     "ecr_pos": "105"
   },
   {
-    "player": "David Njoku",
-    "age": "30.4",
-    "ecr_1qb": "254.2",
-    "ecr_2qb": "242.8",
-    "ecr_pos": "40.6"
+    "player": "Darnell Mooney",
+    "age": "29.2",
+    "ecr_1qb": "253.8",
+    "ecr_2qb": "247.2",
+    "ecr_pos": "102"
   },
   {
-    "player": "Chris Brazzell II",
-    "age": "23.2",
-    "ecr_1qb": "254.7",
-    "ecr_2qb": "242.3",
-    "ecr_pos": "79"
+    "player": "Joe Milton III",
+    "age": "NA",
+    "ecr_1qb": "254.3",
+    "ecr_2qb": "184.3",
+    "ecr_pos": "40.5"
+  },
+  {
+    "player": "David Njoku",
+    "age": "30.5",
+    "ecr_1qb": "254.4",
+    "ecr_2qb": "243",
+    "ecr_pos": "41.5"
   },
   {
     "player": "Jaylen Wright",
     "age": "23.7",
     "ecr_1qb": "255.5",
     "ecr_2qb": "249.2",
-    "ecr_pos": "67.8"
+    "ecr_pos": "71.8"
   },
   {
     "player": "Will Shipley",
     "age": "24.3",
     "ecr_1qb": "256.3",
     "ecr_2qb": "245",
-    "ecr_pos": "68.7"
+    "ecr_pos": "72.8"
   },
   {
     "player": "Cole Payton",
-    "age": "24.1",
+    "age": "24.2",
     "ecr_1qb": "257.5",
-    "ecr_2qb": "360",
-    "ecr_pos": "59"
+    "ecr_2qb": "358.5",
+    "ecr_pos": "65.5"
+  },
+  {
+    "player": "Carson Beck",
+    "age": "25.1",
+    "ecr_1qb": "257.7",
+    "ecr_2qb": "170.5",
+    "ecr_pos": "33.5"
   },
   {
     "player": "Barion Brown",
@@ -1848,95 +1841,81 @@
     "ecr_pos": "119"
   },
   {
+    "player": "Jahan Dotson",
+    "age": "26.8",
+    "ecr_1qb": "260",
+    "ecr_2qb": "242.5",
+    "ecr_pos": "80"
+  },
+  {
     "player": "Sam Roush",
     "age": "23.3",
     "ecr_1qb": "260",
     "ecr_2qb": "263",
-    "ecr_pos": "40.3"
-  },
-  {
-    "player": "Raheim Sanders",
-    "age": "24.5",
-    "ecr_1qb": "260",
-    "ecr_2qb": "241.5",
-    "ecr_pos": "80.3"
+    "ecr_pos": "43"
   },
   {
     "player": "Sione Vaki",
     "age": "25.4",
     "ecr_1qb": "261",
     "ecr_2qb": "251",
-    "ecr_pos": "71.5"
-  },
-  {
-    "player": "Drew Allar",
-    "age": "22.8",
-    "ecr_1qb": "261.5",
-    "ecr_2qb": "170",
-    "ecr_pos": "39"
-  },
-  {
-    "player": "Tommy Tremble",
-    "age": "26.5",
-    "ecr_1qb": "265",
-    "ecr_2qb": "248.5",
-    "ecr_pos": "52.3"
-  },
-  {
-    "player": "Drew Lock",
-    "age": "30.1",
-    "ecr_1qb": "265.5",
-    "ecr_2qb": "246.5",
-    "ecr_pos": "49"
+    "ecr_pos": "73"
   },
   {
     "player": "Justice Hill",
     "age": "29.1",
     "ecr_1qb": "266",
     "ecr_2qb": "251.2",
-    "ecr_pos": "72.8"
+    "ecr_pos": "69"
   },
   {
     "player": "Tory Horton",
     "age": "24.1",
     "ecr_1qb": "266",
     "ecr_2qb": "258.8",
-    "ecr_pos": "103"
+    "ecr_pos": "107.3"
   },
   {
-    "player": "Christian Kirk",
-    "age": "30.1",
-    "ecr_1qb": "268.5",
-    "ecr_2qb": "265.2",
-    "ecr_pos": "102"
+    "player": "Audric Estime",
+    "age": "23.3",
+    "ecr_1qb": "268.7",
+    "ecr_2qb": "260.3",
+    "ecr_pos": "71.3"
   },
   {
     "player": "Kaytron Allen",
     "age": "NA",
     "ecr_1qb": "269.5",
     "ecr_2qb": "250.5",
-    "ecr_pos": "69"
+    "ecr_pos": "71"
+  },
+  {
+    "player": "Tyquan Thornton",
+    "age": "26.4",
+    "ecr_1qb": "270",
+    "ecr_2qb": "269.7",
+    "ecr_pos": "121"
   },
   {
     "player": "Bam Knight",
     "age": "25.7",
     "ecr_1qb": "270.3",
     "ecr_2qb": "268.7",
-    "ecr_pos": "71.7"
+    "ecr_pos": "73.2"
   },
   {
     "player": "Tyson Bagent",
     "age": "26.5",
     "ecr_1qb": "272.7",
     "ecr_2qb": "179.5",
-    "ecr_pos": "38"
+    "ecr_pos": "57"
   },
   {
     "player": "Savion Williams",
     "age": "25.1",
     "ecr_1qb": "273",
     "ecr_2qb": "271.3",
-    "ecr_pos": "122"
+    "ecr_pos": "106.5"
   },
   {
     "player": "Colbie Young",
@@ -1950,56 +1929,77 @@
     "age": "32",
     "ecr_1qb": "275",
     "ecr_2qb": "262.2",
-    "ecr_pos": "99"
+    "ecr_pos": "104"
   },
   {
     "player": "Mack Hollins",
     "age": "33.3",
     "ecr_1qb": "275.2",
     "ecr_2qb": "265.8",
-    "ecr_pos": "107"
+    "ecr_pos": "110.3"
   },
   {
-    "player": "Jordan James",
-    "age": "22.7",
-    "ecr_1qb": "276.4",
-    "ecr_2qb": "261",
-    "ecr_pos": "72.8"
-  },
-  {
-    "player": "Marcus Mariota",
-    "age": "33.1",
-    "ecr_1qb": "277.8",
-    "ecr_2qb": "215",
-    "ecr_pos": "46.5"
+    "player": "Darius Cooper",
+    "age": "NA",
+    "ecr_1qb": "277.5",
+    "ecr_2qb": "262",
+    "ecr_pos": "94"
   },
   {
     "player": "Marvin Mims Jr.",
     "age": "24.8",
     "ecr_1qb": "278",
     "ecr_2qb": "258.3",
-    "ecr_pos": "128.5"
+    "ecr_pos": "115"
+  },
+  {
+    "player": "Drew Allar",
+    "age": "22.8",
+    "ecr_1qb": "278.3",
+    "ecr_2qb": "330.5",
+    "ecr_pos": "37.5"
   },
   {
     "player": "Jalen Milroe",
     "age": "24",
     "ecr_1qb": "278.3",
     "ecr_2qb": "210",
-    "ecr_pos": "40"
+    "ecr_pos": "48.5"
   },
   {
     "player": "Cade Klubnik",
     "age": "23.2",
     "ecr_1qb": "279",
-    "ecr_2qb": "349",
-    "ecr_pos": "48"
+    "ecr_2qb": "347",
+    "ecr_pos": "54"
+  },
+  {
+    "player": "Darren Waller",
+    "age": "34.3",
+    "ecr_1qb": "279.3",
+    "ecr_2qb": "250.7",
+    "ecr_pos": "45"
+  },
+  {
+    "player": "Tez Johnson",
+    "age": "24.6",
+    "ecr_1qb": "280.5",
+    "ecr_2qb": "272.5",
+    "ecr_pos": "105.5"
   },
   {
     "player": "Sean Tucker",
-    "age": "25.1",
+    "age": "25.2",
     "ecr_1qb": "281.5",
     "ecr_2qb": "269.2",
-    "ecr_pos": "73"
+    "ecr_pos": "75.8"
+  },
+  {
+    "player": "Drew Lock",
+    "age": "30.1",
+    "ecr_1qb": "282.3",
+    "ecr_2qb": "342.5",
+    "ecr_pos": "49.5"
   },
   {
     "player": "Dohnte Meyers",
@@ -2013,21 +2013,21 @@
     "age": "33.5",
     "ecr_1qb": "286.5",
     "ecr_2qb": "271.8",
-    "ecr_pos": "103"
+    "ecr_pos": "113"
   },
   {
     "player": "Trevor Etienne",
-    "age": "22.4",
+    "age": "22.5",
     "ecr_1qb": "287",
     "ecr_2qb": "264.5",
-    "ecr_pos": "95"
+    "ecr_pos": "87.2"
   },
   {
     "player": "Evan Engram",
     "age": "32.3",
     "ecr_1qb": "287.2",
     "ecr_2qb": "271.5",
-    "ecr_pos": "45.2"
+    "ecr_pos": "47"
   },
   {
     "player": "Devontez Walker",
@@ -2044,18 +2044,11 @@
     "ecr_pos": "38.7"
   },
   {
-    "player": "Jahan Dotson",
-    "age": "26.7",
-    "ecr_1qb": "290",
-    "ecr_2qb": "267.7",
-    "ecr_pos": "86"
-  },
-  {
     "player": "Ty Johnson",
     "age": "29.3",
     "ecr_1qb": "291.5",
     "ecr_2qb": "264.2",
-    "ecr_pos": "75.5"
+    "ecr_pos": "78.8"
   },
   {
     "player": "Darius Slayton",
@@ -2069,77 +2062,84 @@
     "age": "27.8",
     "ecr_1qb": "291.7",
     "ecr_2qb": "272.7",
-    "ecr_pos": "46"
+    "ecr_pos": "50.5"
+  },
+  {
+    "player": "Christian Kirk",
+    "age": "30.1",
+    "ecr_1qb": "292",
+    "ecr_2qb": "282.7",
+    "ecr_pos": "108.5"
   },
   {
     "player": "Isiah Pacheco",
     "age": "27.8",
     "ecr_1qb": "292.8",
     "ecr_2qb": "269",
-    "ecr_pos": "75.5"
+    "ecr_pos": "81.7"
   },
   {
     "player": "Isaiah Davis",
     "age": "24.8",
     "ecr_1qb": "292.8",
     "ecr_2qb": "267",
-    "ecr_pos": "75.5"
+    "ecr_pos": "75.7"
   },
   {
     "player": "Elijah Arroyo",
     "age": "23.7",
     "ecr_1qb": "294",
     "ecr_2qb": "272",
-    "ecr_pos": "44.7"
+    "ecr_pos": "42.5"
+  },
+  {
+    "player": "Kendre Miller",
+    "age": "NA",
+    "ecr_1qb": "294.2",
+    "ecr_2qb": "262.5",
+    "ecr_pos": "79.2"
   },
   {
     "player": "Malik Davis",
     "age": "28.1",
     "ecr_1qb": "294.5",
     "ecr_2qb": "291",
-    "ecr_pos": "91.5"
+    "ecr_pos": "98"
   },
   {
     "player": "Tommy DeVito",
     "age": "NA",
     "ecr_1qb": "294.5",
-    "ecr_2qb": "345",
-    "ecr_pos": "44"
-  },
-  {
-    "player": "Theo Johnson",
-    "age": "25.8",
-    "ecr_1qb": "294.6",
-    "ecr_2qb": "278.4",
-    "ecr_pos": "46.2"
+    "ecr_2qb": "341",
+    "ecr_pos": "48"
   },
   {
     "player": "Justin Fields",
     "age": "27.8",
     "ecr_1qb": "295",
     "ecr_2qb": "215",
-    "ecr_pos": "47"
+    "ecr_pos": "46"
   },
   {
     "player": "Jalen Royals",
     "age": "23.8",
     "ecr_1qb": "295",
     "ecr_2qb": "272.7",
-    "ecr_pos": "104"
+    "ecr_pos": "113"
   },
   {
     "player": "James Conner",
     "age": "31.6",
     "ecr_1qb": "295.3",
     "ecr_2qb": "284",
-    "ecr_pos": "82.2"
+    "ecr_pos": "89.3"
   },
   {
     "player": "Josh Cuevas",
     "age": "NA",
     "ecr_1qb": "297",
     "ecr_2qb": "288",
-    "ecr_pos": "45.7"
+    "ecr_pos": "42.5"
   },
   {
     "player": "Max Hurleman",
@@ -2149,39 +2149,53 @@
     "ecr_pos": "98"
   },
   {
+    "player": "Harrison Wallace III",
+    "age": "NA",
+    "ecr_1qb": "298",
+    "ecr_2qb": "298",
+    "ecr_pos": "99"
+  },
+  {
+    "player": "Marcus Mariota",
+    "age": "33.2",
+    "ecr_1qb": "299",
+    "ecr_2qb": "227",
+    "ecr_pos": "44"
+  },
+  {
     "player": "Taylen Green",
     "age": "24.2",
     "ecr_1qb": "301",
-    "ecr_2qb": "350",
-    "ecr_pos": "49"
+    "ecr_2qb": "354",
+    "ecr_pos": "61"
   },
   {
     "player": "Charlie Kolar",
     "age": "27.9",
     "ecr_1qb": "301.5",
     "ecr_2qb": "272",
-    "ecr_pos": "53.3"
+    "ecr_pos": "61.5"
   },
   {
     "player": "Jack Endries",
     "age": "22.7",
     "ecr_1qb": "302.3",
     "ecr_2qb": "281",
-    "ecr_pos": "46.7"
+    "ecr_pos": "40"
   },
   {
     "player": "Jameis Winston",
-    "age": "32.9",
+    "age": "33",
     "ecr_1qb": "302.7",
     "ecr_2qb": "210",
-    "ecr_pos": "45"
+    "ecr_pos": "49"
   },
   {
     "player": "Jalon Daniels",
-    "age": "24.1",
+    "age": "24.2",
     "ecr_1qb": "304",
-    "ecr_2qb": "351",
-    "ecr_pos": "50"
+    "ecr_2qb": "337",
+    "ecr_pos": "44"
   },
   {
     "player": "Hollywood Brown",
@@ -2191,88 +2205,74 @@
     "ecr_pos": "106"
   },
   {
+    "player": "Jordan James",
+    "age": "22.7",
+    "ecr_1qb": "306.2",
+    "ecr_2qb": "283",
+    "ecr_pos": "80.7"
+  },
+  {
     "player": "Roschon Johnson",
     "age": "25.9",
     "ecr_1qb": "306.3",
     "ecr_2qb": "287.7",
-    "ecr_pos": "77.3"
-  },
-  {
-    "player": "Demarcus Robinson",
-    "age": "32.2",
-    "ecr_1qb": "306.5",
-    "ecr_2qb": "306.5",
-    "ecr_pos": "107.5"
+    "ecr_pos": "76.2"
   },
   {
     "player": "Kalif Raymond",
     "age": "32.4",
     "ecr_1qb": "308",
     "ecr_2qb": "283.5",
-    "ecr_pos": "100"
+    "ecr_pos": "118"
   },
   {
     "player": "Chris Brooks",
-    "age": "26.9",
+    "age": "27",
     "ecr_1qb": "308.3",
     "ecr_2qb": "288.7",
-    "ecr_pos": "83.5"
+    "ecr_pos": "83.8"
   },
   {
     "player": "Noah Fant",
     "age": "29.1",
     "ecr_1qb": "308.5",
     "ecr_2qb": "300",
-    "ecr_pos": "54"
-  },
-  {
-    "player": "Darius Cooper",
-    "age": "NA",
-    "ecr_1qb": "309",
-    "ecr_2qb": "289.7",
-    "ecr_pos": "111"
-  },
-  {
-    "player": "Lan Larison",
-    "age": "NA",
-    "ecr_1qb": "309.2",
-    "ecr_2qb": "309.2",
-    "ecr_pos": "55"
+    "ecr_pos": "59.5"
   },
   {
     "player": "Brashard Smith",
     "age": "23.7",
     "ecr_1qb": "310",
     "ecr_2qb": "298.5",
-    "ecr_pos": "95.8"
+    "ecr_pos": "99"
+  },
+  {
+    "player": "Reggie Virgil",
+    "age": "22.6",
+    "ecr_1qb": "310",
+    "ecr_2qb": "310",
+    "ecr_pos": "111"
   },
   {
     "player": "Jordan Watkins",
-    "age": "24.8",
+    "age": "24.9",
     "ecr_1qb": "310.7",
     "ecr_2qb": "297.7",
-    "ecr_pos": "133"
-  },
-  {
-    "player": "Audric Estime",
-    "age": "23.3",
-    "ecr_1qb": "311",
-    "ecr_2qb": "300.5",
-    "ecr_pos": "87"
+    "ecr_pos": "120.5"
   },
   {
     "player": "Efton Chism III",
-    "age": "25.1",
+    "age": "25.2",
     "ecr_1qb": "312.3",
     "ecr_2qb": "298.3",
-    "ecr_pos": "129"
+    "ecr_pos": "111"
   },
   {
     "player": "Devin Singletary",
     "age": "29.3",
     "ecr_1qb": "312.5",
     "ecr_2qb": "288",
-    "ecr_pos": "81"
+    "ecr_pos": "80.2"
   },
   {
     "player": "Andrei Iosivas",
@@ -2285,78 +2285,113 @@
     "player": "Mason Rudolph",
     "age": "NA",
     "ecr_1qb": "315",
-    "ecr_2qb": "355",
-    "ecr_pos": "54"
+    "ecr_2qb": "348",
+    "ecr_pos": "55"
   },
   {
     "player": "Demond Claiborne",
     "age": "23.2",
     "ecr_1qb": "315.2",
     "ecr_2qb": "290.8",
-    "ecr_pos": "81.2"
+    "ecr_pos": "82.3"
   },
   {
     "player": "Corey Kiner",
     "age": "NA",
     "ecr_1qb": "315.3",
     "ecr_2qb": "283",
-    "ecr_pos": "80"
-  },
-  {
-    "player": "Brycen Tremayne",
-    "age": "NA",
-    "ecr_1qb": "317",
-    "ecr_2qb": "317",
-    "ecr_pos": "118"
+    "ecr_pos": "79.8"
   },
   {
     "player": "Dawson Knox",
     "age": "30.1",
     "ecr_1qb": "318.3",
     "ecr_2qb": "290.7",
-    "ecr_pos": "50.7"
+    "ecr_pos": "49.5"
   },
   {
     "player": "Tai Felton",
     "age": "23.8",
     "ecr_1qb": "318.5",
     "ecr_2qb": "286",
-    "ecr_pos": "143"
+    "ecr_pos": "131"
   },
   {
     "player": "Kyle McCord",
-    "age": "24.2",
+    "age": "24.3",
     "ecr_1qb": "318.5",
-    "ecr_2qb": "358",
-    "ecr_pos": "57"
+    "ecr_2qb": "345",
+    "ecr_pos": "52"
+  },
+  {
+    "player": "Theo Johnson",
+    "age": "25.8",
+    "ecr_1qb": "319",
+    "ecr_2qb": "295",
+    "ecr_pos": "43"
   },
   {
     "player": "George Holani",
     "age": "27",
     "ecr_1qb": "319",
     "ecr_2qb": "286.5",
-    "ecr_pos": "80.8"
+    "ecr_pos": "81.2"
   },
   {
     "player": "Xavier Legette",
     "age": "25.9",
     "ecr_1qb": "319.5",
     "ecr_2qb": "294.8",
-    "ecr_pos": "114"
+    "ecr_pos": "106"
+  },
+  {
+    "player": "Kendrick Bourne",
+    "age": "31.4",
+    "ecr_1qb": "320.5",
+    "ecr_2qb": "320.5",
+    "ecr_pos": "121.5"
+  },
+  {
+    "player": "Anthony Gould",
+    "age": "NA",
+    "ecr_1qb": "321.5",
+    "ecr_2qb": "321.5",
+    "ecr_pos": "122.5"
   },
   {
     "player": "DJ Giddens",
     "age": "23.3",
     "ecr_1qb": "322",
     "ecr_2qb": "289.5",
-    "ecr_pos": "83.2"
+    "ecr_pos": "82.7"
   },
   {
     "player": "Trey Benson",
     "age": "24.4",
     "ecr_1qb": "322",
     "ecr_2qb": "283",
-    "ecr_pos": "90.8"
+    "ecr_pos": "88.2"
+  },
+  {
+    "player": "Simi Fehoko",
+    "age": "NA",
+    "ecr_1qb": "323",
+    "ecr_2qb": "323",
+    "ecr_pos": "124"
+  },
+  {
+    "player": "John Metchie III",
+    "age": "26.4",
+    "ecr_1qb": "324",
+    "ecr_2qb": "336",
+    "ecr_pos": "125"
+  },
+  {
+    "player": "Myles Price",
+    "age": "NA",
+    "ecr_1qb": "324.5",
+    "ecr_2qb": "324.5",
+    "ecr_pos": "125.5"
   },
   {
     "player": "Brenen Thompson",
@@ -2366,88 +2401,144 @@
     "ecr_pos": "106"
   },
   {
-    "player": "Darren Waller",
-    "age": "34.3",
-    "ecr_1qb": "325",
-    "ecr_2qb": "284",
-    "ecr_pos": "53.3"
-  },
-  {
     "player": "Riley Leonard",
     "age": "24.3",
     "ecr_1qb": "326",
-    "ecr_2qb": "363",
-    "ecr_pos": "62"
+    "ecr_2qb": "361.5",
+    "ecr_pos": "68.5"
   },
   {
-    "player": "Aaron Rodgers",
+    "player": "Isaiah Williams",
     "age": "NA",
     "ecr_1qb": "326",
-    "ecr_2qb": "339",
-    "ecr_pos": "38"
+    "ecr_2qb": "326",
+    "ecr_pos": "127"
+  },
+  {
+    "player": "Zavion Thomas",
+    "age": "22.9",
+    "ecr_1qb": "326",
+    "ecr_2qb": "326",
+    "ecr_pos": "127"
   },
   {
     "player": "Calvin Austin III",
-    "age": "27.7",
+    "age": "27.8",
     "ecr_1qb": "327.5",
     "ecr_2qb": "327.5",
     "ecr_pos": "128.5"
   },
   {
-    "player": "Kendre Miller",
+    "player": "Brycen Tremayne",
     "age": "NA",
     "ecr_1qb": "328",
-    "ecr_2qb": "287.3",
-    "ecr_pos": "85"
+    "ecr_2qb": "328",
+    "ecr_pos": "129"
   },
   {
     "player": "Jalen Tolbert",
     "age": "27.8",
-    "ecr_1qb": "329",
-    "ecr_2qb": "329",
-    "ecr_pos": "130"
+    "ecr_1qb": "328",
+    "ecr_2qb": "328",
+    "ecr_pos": "129"
+  },
+  {
+    "player": "Mitchell Evans",
+    "age": "23.8",
+    "ecr_1qb": "329.5",
+    "ecr_2qb": "319.7",
+    "ecr_pos": "41"
+  },
+  {
+    "player": "Xavier Restrepo",
+    "age": "NA",
+    "ecr_1qb": "329.5",
+    "ecr_2qb": "329.5",
+    "ecr_pos": "130.5"
   },
   {
     "player": "Deion Burks",
-    "age": "23.9",
+    "age": "24",
     "ecr_1qb": "330",
     "ecr_2qb": "337",
     "ecr_pos": "131"
   },
   {
-    "player": "KeAndre Lambert-Smith",
-    "age": "25.2",
-    "ecr_1qb": "333",
-    "ecr_2qb": "331.5",
-    "ecr_pos": "134"
+    "player": "Austin Ekeler",
+    "age": "NA",
+    "ecr_1qb": "332.3",
+    "ecr_2qb": "332.3",
+    "ecr_pos": "81.3"
   },
   {
-    "player": "Cody White",
-    "age": "NA",
-    "ecr_1qb": "334",
-    "ecr_2qb": "334",
-    "ecr_pos": "135"
+    "player": "Davis Mills",
+    "age": "28.2",
+    "ecr_1qb": "332.5",
+    "ecr_2qb": "344",
+    "ecr_pos": "51"
+  },
+  {
+    "player": "KeAndre Lambert-Smith",
+    "age": "25.2",
+    "ecr_1qb": "334.5",
+    "ecr_2qb": "331.5",
+    "ecr_pos": "135.5"
+  },
+  {
+    "player": "Luke McCaffrey",
+    "age": "25.7",
+    "ecr_1qb": "334.5",
+    "ecr_2qb": "334.5",
+    "ecr_pos": "135.5"
+  },
+  {
+    "player": "Eli Heidenreich",
+    "age": "23.5",
+    "ecr_1qb": "334.7",
+    "ecr_2qb": "334.7",
+    "ecr_pos": "83.7"
   },
   {
     "player": "Spencer Rattler",
     "age": "26.2",
     "ecr_1qb": "335",
-    "ecr_2qb": "357",
-    "ecr_pos": "56"
+    "ecr_2qb": "337",
+    "ecr_pos": "44"
+  },
+  {
+    "player": "Tyler Huntley",
+    "age": "28.9",
+    "ecr_1qb": "335.5",
+    "ecr_2qb": "347",
+    "ecr_pos": "54"
+  },
+  {
+    "player": "Gardner Minshew II",
+    "age": "30.6",
+    "ecr_1qb": "335.5",
+    "ecr_2qb": "347",
+    "ecr_pos": "54"
+  },
+  {
+    "player": "Jake Browning",
+    "age": "NA",
+    "ecr_1qb": "335.5",
+    "ecr_2qb": "347",
+    "ecr_pos": "54"
   },
   {
     "player": "Jake Tonges",
-    "age": "27.4",
+    "age": "27.5",
     "ecr_1qb": "336",
     "ecr_2qb": "306",
-    "ecr_pos": "56"
+    "ecr_pos": "40"
   },
   {
     "player": "Quinn Ewers",
     "age": "23.6",
     "ecr_1qb": "336",
-    "ecr_2qb": "353",
-    "ecr_pos": "52"
+    "ecr_2qb": "357.5",
+    "ecr_pos": "64.5"
   },
   {
     "player": "Jordan Whittington",
@@ -2457,46 +2548,81 @@
     "ecr_pos": "137"
   },
   {
-    "player": "John Metchie III",
-    "age": "26.4",
-    "ecr_1qb": "337",
-    "ecr_2qb": "336",
-    "ecr_pos": "138"
+    "player": "Dillon Gabriel",
+    "age": "26",
+    "ecr_1qb": "336.5",
+    "ecr_2qb": "348",
+    "ecr_pos": "55"
   },
   {
-    "player": "Eli Heidenreich",
-    "age": "23.5",
-    "ecr_1qb": "337.9",
-    "ecr_2qb": "337.9",
-    "ecr_pos": "83.7"
+    "player": "CJ Donaldson",
+    "age": "NA",
+    "ecr_1qb": "337.5",
+    "ecr_2qb": "337.5",
+    "ecr_pos": "86.5"
+  },
+  {
+    "player": "Malachi Corley",
+    "age": "24.8",
+    "ecr_1qb": "338",
+    "ecr_2qb": "338",
+    "ecr_pos": "139"
   },
   {
     "player": "Tyler Higbee",
     "age": "34",
     "ecr_1qb": "338.7",
     "ecr_2qb": "310.3",
-    "ecr_pos": "51.3"
+    "ecr_pos": "53"
   },
   {
-    "player": "Austin Ekeler",
+    "player": "Cody White",
     "age": "NA",
-    "ecr_1qb": "338.7",
-    "ecr_2qb": "338.7",
-    "ecr_pos": "84.5"
-  },
-  {
-    "player": "Bo Melton",
-    "age": "27.6",
     "ecr_1qb": "339",
     "ecr_2qb": "339",
     "ecr_pos": "140"
   },
   {
-    "player": "Davis Mills",
-    "age": "28.2",
+    "player": "Trey Lance",
+    "age": "26.6",
+    "ecr_1qb": "339.5",
+    "ecr_2qb": "351",
+    "ecr_pos": "58"
+  },
+  {
+    "player": "Kedon Slovis",
+    "age": "NA",
+    "ecr_1qb": "339.5",
+    "ecr_2qb": "351",
+    "ecr_pos": "58"
+  },
+  {
+    "player": "Olamide Zaccheaus",
+    "age": "29.4",
+    "ecr_1qb": "339.5",
+    "ecr_2qb": "339.5",
+    "ecr_pos": "140.5"
+  },
+  {
+    "player": "Elijah Higgins",
+    "age": "26.2",
+    "ecr_1qb": "340",
+    "ecr_2qb": "336.5",
+    "ecr_pos": "51.5"
+  },
+  {
+    "player": "Bo Melton",
+    "age": "27.6",
+    "ecr_1qb": "340",
+    "ecr_2qb": "340",
+    "ecr_pos": "141"
+  },
+  {
+    "player": "Tutu Atwell",
+    "age": "27.2",
     "ecr_1qb": "341",
-    "ecr_2qb": "354",
-    "ecr_pos": "53"
+    "ecr_2qb": "341",
+    "ecr_pos": "142"
   },
   {
     "player": "Xavier Smith",
@@ -2510,14 +2636,14 @@
     "age": "23.9",
     "ecr_1qb": "341.3",
     "ecr_2qb": "314",
-    "ecr_pos": "55.7"
+    "ecr_pos": "60"
   },
   {
     "player": "Tanner McKee",
-    "age": "26.6",
+    "age": "26.7",
     "ecr_1qb": "341.5",
-    "ecr_2qb": "344",
-    "ecr_pos": "43"
+    "ecr_2qb": "345",
+    "ecr_pos": "52"
   },
   {
     "player": "Malik Benson",
@@ -2527,32 +2653,81 @@
     "ecr_pos": "151"
   },
   {
-    "player": "Brevyn Spann-Ford",
-    "age": "NA",
-    "ecr_1qb": "342.7",
-    "ecr_2qb": "327.3",
-    "ecr_pos": "49"
+    "player": "Skyy Moore",
+    "age": "26.3",
+    "ecr_1qb": "342",
+    "ecr_2qb": "342",
+    "ecr_pos": "143"
   },
   {
-    "player": "Harrison Wallace III",
-    "age": "NA",
-    "ecr_1qb": "343",
-    "ecr_2qb": "343",
-    "ecr_pos": "144"
+    "player": "Luke Schoonmaker",
+    "age": "28.2",
+    "ecr_1qb": "342.5",
+    "ecr_2qb": "332.5",
+    "ecr_pos": "54"
   },
   {
-    "player": "Luke McCaffrey",
-    "age": "25.7",
+    "player": "Ja'Tavion Sanders",
+    "age": "23.7",
+    "ecr_1qb": "343.5",
+    "ecr_2qb": "333",
+    "ecr_pos": "55"
+  },
+  {
+    "player": "DJ Uiagalelei",
+    "age": "NA",
+    "ecr_1qb": "343.5",
+    "ecr_2qb": "355",
+    "ecr_pos": "62"
+  },
+  {
+    "player": "Dameon Pierce",
+    "age": "NA",
+    "ecr_1qb": "343.5",
+    "ecr_2qb": "343.5",
+    "ecr_pos": "92.5"
+  },
+  {
+    "player": "LeQuint Allen Jr.",
+    "age": "22.4",
+    "ecr_1qb": "343.7",
+    "ecr_2qb": "343.7",
+    "ecr_pos": "92.7"
+  },
+  {
+    "player": "Garrett Nussmeier",
+    "age": "24.9",
     "ecr_1qb": "344",
-    "ecr_2qb": "344",
-    "ecr_pos": "145"
+    "ecr_2qb": "355.5",
+    "ecr_pos": "62.5"
   },
   {
-    "player": "Tutu Atwell",
-    "age": "27.2",
+    "player": "Luke Musgrave",
+    "age": "26.3",
+    "ecr_1qb": "344.5",
+    "ecr_2qb": "336.5",
+    "ecr_pos": "56"
+  },
+  {
+    "player": "Sam Ehlinger",
+    "age": "NA",
+    "ecr_1qb": "344.5",
+    "ecr_2qb": "356",
+    "ecr_pos": "63"
+  },
+  {
+    "player": "Ameer Abdullah",
+    "age": "NA",
     "ecr_1qb": "345",
     "ecr_2qb": "345",
-    "ecr_pos": "146"
+    "ecr_pos": "94"
+  },
+  {
+    "player": "Aidan O'Connell",
+    "age": "28.3",
+    "ecr_1qb": "345.5",
+    "ecr_2qb": "357",
+    "ecr_pos": "64"
   },
   {
     "player": "Isaiah Bond",
@@ -2562,46 +2737,39 @@
     "ecr_pos": "120.5"
   },
   {
-    "player": "Trey Lance",
-    "age": "26.6",
-    "ecr_1qb": "346",
-    "ecr_2qb": "359",
+    "player": "Ben Sinnott",
+    "age": "24.5",
+    "ecr_1qb": "346.5",
+    "ecr_2qb": "319.3",
     "ecr_pos": "58"
   },
   {
-    "player": "Zavion Thomas",
-    "age": "22.8",
-    "ecr_1qb": "346",
-    "ecr_2qb": "346",
-    "ecr_pos": "147"
-  },
-  {
-    "player": "Najee Harris",
+    "player": "Graham Mertz",
     "age": "NA",
-    "ecr_1qb": "346.2",
-    "ecr_2qb": "346.2",
-    "ecr_pos": "92"
+    "ecr_1qb": "346.5",
+    "ecr_2qb": "358",
+    "ecr_pos": "65"
   },
   {
-    "player": "Dameon Pierce",
+    "player": "Carson Wentz",
     "age": "NA",
-    "ecr_1qb": "346.7",
-    "ecr_2qb": "346.7",
-    "ecr_pos": "92.5"
+    "ecr_1qb": "347",
+    "ecr_2qb": "358.5",
+    "ecr_pos": "65.5"
   },
   {
-    "player": "Anthony Gould",
+    "player": "Jam Miller",
     "age": "NA",
     "ecr_1qb": "347",
     "ecr_2qb": "347",
-    "ecr_pos": "148"
+    "ecr_pos": "96"
   },
   {
     "player": "Noah Gray",
-    "age": "27.6",
+    "age": "27.7",
     "ecr_1qb": "347.3",
     "ecr_2qb": "321",
-    "ecr_pos": "56.3"
+    "ecr_pos": "55"
   },
   {
     "player": "CJ Daniels",
@@ -2611,74 +2779,95 @@
     "ecr_pos": "139"
   },
   {
-    "player": "LeQuint Allen Jr.",
-    "age": "22.4",
-    "ecr_1qb": "347.4",
-    "ecr_2qb": "347.4",
-    "ecr_pos": "93.2"
+    "player": "Dylan Laube",
+    "age": "27",
+    "ecr_1qb": "347.3",
+    "ecr_2qb": "347.3",
+    "ecr_pos": "96.3"
   },
   {
-    "player": "Gardner Minshew II",
-    "age": "30.6",
-    "ecr_1qb": "348",
-    "ecr_2qb": "361",
-    "ecr_pos": "60"
-  },
-  {
-    "player": "Myles Price",
+    "player": "Najee Harris",
     "age": "NA",
     "ecr_1qb": "348",
     "ecr_2qb": "348",
-    "ecr_pos": "149"
+    "ecr_pos": "97"
   },
   {
     "player": "Tahj Brooks",
     "age": "24.6",
     "ecr_1qb": "348.5",
     "ecr_2qb": "314.8",
-    "ecr_pos": "90.8"
+    "ecr_pos": "90.7"
   },
   {
-    "player": "Garrett Nussmeier",
-    "age": "24.9",
-    "ecr_1qb": "349",
-    "ecr_2qb": "362",
-    "ecr_pos": "61"
+    "player": "Brevyn Spann-Ford",
+    "age": "NA",
+    "ecr_1qb": "348.5",
+    "ecr_2qb": "338.5",
+    "ecr_pos": "60"
   },
   {
-    "player": "Xavier Restrepo",
+    "player": "Ashton Dulin",
     "age": "NA",
     "ecr_1qb": "349",
     "ecr_2qb": "349",
     "ecr_pos": "150"
   },
   {
-    "player": "CJ Donaldson",
+    "player": "Sam Howell",
+    "age": "26.3",
+    "ecr_1qb": "349.5",
+    "ecr_2qb": "361",
+    "ecr_pos": "68"
+  },
+  {
+    "player": "Will Howard",
+    "age": "25.3",
+    "ecr_1qb": "349.5",
+    "ecr_2qb": "361",
+    "ecr_pos": "68"
+  },
+  {
+    "player": "Cade Stover",
+    "age": "26.5",
+    "ecr_1qb": "349.5",
+    "ecr_2qb": "339.5",
+    "ecr_pos": "61"
+  },
+  {
+    "player": "Gavin Bartholomew",
     "age": "NA",
     "ecr_1qb": "349.5",
-    "ecr_2qb": "349.5",
-    "ecr_pos": "95.3"
+    "ecr_2qb": "339.5",
+    "ecr_pos": "61"
   },
   {
-    "player": "Jam Miller",
+    "player": "Brady Cook",
     "age": "NA",
-    "ecr_1qb": "350.2",
-    "ecr_2qb": "350.2",
-    "ecr_pos": "96"
+    "ecr_1qb": "350.5",
+    "ecr_2qb": "362",
+    "ecr_pos": "69"
   },
   {
-    "player": "Dylan Laube",
-    "age": "27",
+    "player": "Jalen Brooks",
+    "age": "NA",
     "ecr_1qb": "350.5",
     "ecr_2qb": "350.5",
-    "ecr_pos": "96.3"
+    "ecr_pos": "151.5"
   },
   {
-    "player": "Sam Ehlinger",
+    "player": "Emari Demercado",
+    "age": "NA",
+    "ecr_1qb": "350.8",
+    "ecr_2qb": "350.8",
+    "ecr_pos": "99.8"
+  },
+  {
+    "player": "Kareem Hunt",
     "age": "NA",
     "ecr_1qb": "351",
-    "ecr_2qb": "364",
-    "ecr_pos": "63"
+    "ecr_2qb": "351",
+    "ecr_pos": "100"
   },
   {
     "player": "Jake Bobo",
@@ -2688,43 +2877,36 @@
     "ecr_pos": "152"
   },
   {
-    "player": "Devin Neal",
+    "player": "Jack Strand",
+    "age": "22.5",
+    "ecr_1qb": "351.5",
+    "ecr_2qb": "363",
+    "ecr_pos": "70"
+  },
+  {
+    "player": "Athan Kaliakmanis",
     "age": "NA",
-    "ecr_1qb": "351.2",
-    "ecr_2qb": "351.2",
-    "ecr_pos": "97"
+    "ecr_1qb": "351.5",
+    "ecr_2qb": "363",
+    "ecr_pos": "70"
   },
   {
-    "player": "Ameer Abdullah",
+    "player": "Blake Whiteheart",
     "age": "NA",
-    "ecr_1qb": "351.2",
-    "ecr_2qb": "351.2",
-    "ecr_pos": "97"
+    "ecr_1qb": "351.5",
+    "ecr_2qb": "341.5",
+    "ecr_pos": "63"
   },
   {
-    "player": "Ben Sinnott",
-    "age": "24.5",
-    "ecr_1qb": "351.4",
-    "ecr_2qb": "319.3",
-    "ecr_pos": "57.7"
-  },
-  {
-    "player": "Mitchell Evans",
-    "age": "23.8",
-    "ecr_1qb": "351.7",
-    "ecr_2qb": "319.7",
-    "ecr_pos": "58"
-  },
-  {
-    "player": "Dillon Gabriel",
-    "age": "26",
-    "ecr_1qb": "352",
-    "ecr_2qb": "365",
-    "ecr_pos": "64"
+    "player": "Tip Reiman",
+    "age": "NA",
+    "ecr_1qb": "351.5",
+    "ecr_2qb": "341.5",
+    "ecr_pos": "63"
   },
   {
     "player": "Jaylin Lane",
-    "age": "24.6",
+    "age": "24.7",
     "ecr_1qb": "352",
     "ecr_2qb": "352",
     "ecr_pos": "153"
@@ -2732,44 +2914,37 @@
   {
     "player": "Erick All Jr.",
     "age": "26.3",
-    "ecr_1qb": "352.7",
+    "ecr_1qb": "352.5",
     "ecr_2qb": "299",
-    "ecr_pos": "59"
+    "ecr_pos": "64"
   },
   {
-    "player": "Joe Flacco",
-    "age": "41.9",
-    "ecr_1qb": "353",
-    "ecr_2qb": "366",
-    "ecr_pos": "65"
-  },
-  {
-    "player": "Reggie Virgil",
-    "age": "22.6",
-    "ecr_1qb": "353",
-    "ecr_2qb": "353",
-    "ecr_pos": "154"
-  },
-  {
-    "player": "Isaac Guerendo",
-    "age": "26.5",
-    "ecr_1qb": "353.2",
-    "ecr_2qb": "353.2",
-    "ecr_pos": "99"
+    "player": "Cam Miller",
+    "age": "NA",
+    "ecr_1qb": "352.5",
+    "ecr_2qb": "364",
+    "ecr_pos": "71"
   },
   {
     "player": "Jaleel McLaughlin",
     "age": "NA",
-    "ecr_1qb": "353.9",
-    "ecr_2qb": "353.9",
-    "ecr_pos": "99.7"
+    "ecr_1qb": "352.5",
+    "ecr_2qb": "352.5",
+    "ecr_pos": "101.5"
   },
   {
-    "player": "Andy Dalton",
+    "player": "Roman Hemby",
     "age": "NA",
-    "ecr_1qb": "354",
-    "ecr_2qb": "367",
-    "ecr_pos": "66"
+    "ecr_1qb": "352.5",
+    "ecr_2qb": "352.5",
+    "ecr_pos": "101.5"
+  },
+  {
+    "player": "Brevin Jordan",
+    "age": "26.4",
+    "ecr_1qb": "353.5",
+    "ecr_2qb": "343.5",
+    "ecr_pos": "65"
   },
   {
     "player": "Jacob Cowing",
@@ -2779,60 +2954,60 @@
     "ecr_pos": "155"
   },
   {
-    "player": "Kareem Hunt",
+    "player": "Haynes King",
     "age": "NA",
-    "ecr_1qb": "354.2",
-    "ecr_2qb": "354.2",
-    "ecr_pos": "100"
+    "ecr_1qb": "354.5",
+    "ecr_2qb": "366",
+    "ecr_pos": "73"
   },
   {
-    "player": "Thomas Fidone II",
+    "player": "Behren Morton",
     "age": "NA",
-    "ecr_1qb": "354.2",
-    "ecr_2qb": "338.8",
-    "ecr_pos": "60.5"
-  },
-  {
-    "player": "Ja'Tavion Sanders",
-    "age": "23.7",
-    "ecr_1qb": "354.7",
-    "ecr_2qb": "333",
-    "ecr_pos": "61"
-  },
-  {
-    "player": "Emari Demercado",
-    "age": "NA",
-    "ecr_1qb": "354.7",
-    "ecr_2qb": "354.7",
-    "ecr_pos": "100.5"
-  },
-  {
-    "player": "Tyler Huntley",
-    "age": "28.9",
     "ecr_1qb": "355",
-    "ecr_2qb": "368",
-    "ecr_pos": "67"
+    "ecr_2qb": "366.5",
+    "ecr_pos": "73.5"
   },
   {
-    "player": "Isaiah Williams",
-    "age": "NA",
+    "player": "Isaac Guerendo",
+    "age": "26.5",
     "ecr_1qb": "355",
     "ecr_2qb": "355",
-    "ecr_pos": "156"
+    "ecr_pos": "104"
   },
   {
-    "player": "Roman Hemby",
+    "player": "Foster Moreau",
+    "age": "29.6",
+    "ecr_1qb": "355",
+    "ecr_2qb": "345",
+    "ecr_pos": "66.5"
+  },
+  {
+    "player": "Andy Dalton",
+    "age": "NA",
+    "ecr_1qb": "355.5",
+    "ecr_2qb": "367",
+    "ecr_pos": "74"
+  },
+  {
+    "player": "Zach Wilson",
+    "age": "NA",
+    "ecr_1qb": "355.5",
+    "ecr_2qb": "367",
+    "ecr_pos": "74"
+  },
+  {
+    "player": "Jaydon Blue",
     "age": "NA",
     "ecr_1qb": "355.7",
     "ecr_2qb": "355.7",
-    "ecr_pos": "101.5"
+    "ecr_pos": "104.7"
   },
   {
-    "player": "Will Howard",
-    "age": "25.2",
+    "player": "Laquon Treadwell",
+    "age": "NA",
     "ecr_1qb": "356",
-    "ecr_2qb": "369",
-    "ecr_pos": "68"
+    "ecr_2qb": "356",
+    "ecr_pos": "157"
   },
   {
     "player": "KaVontae Turpin",
@@ -2842,25 +3017,32 @@
     "ecr_pos": "157"
   },
   {
-    "player": "Jonnu Smith",
-    "age": "31.3",
-    "ecr_1qb": "356.2",
-    "ecr_2qb": "340.8",
-    "ecr_pos": "62.5"
-  },
-  {
-    "player": "Blake Whiteheart",
+    "player": "Joe Fagnano",
     "age": "NA",
-    "ecr_1qb": "356.7",
-    "ecr_2qb": "341.3",
-    "ecr_pos": "63"
+    "ecr_1qb": "356.5",
+    "ecr_2qb": "368",
+    "ecr_pos": "75"
   },
   {
-    "player": "Sam Howell",
-    "age": "26.3",
+    "player": "Bauer Sharp",
+    "age": "NA",
+    "ecr_1qb": "356.5",
+    "ecr_2qb": "346.5",
+    "ecr_pos": "68"
+  },
+  {
+    "player": "Kurtis Rourke",
+    "age": "NA",
     "ecr_1qb": "357",
-    "ecr_2qb": "370",
-    "ecr_pos": "69"
+    "ecr_2qb": "368.5",
+    "ecr_pos": "75.5"
+  },
+  {
+    "player": "Dyami Brown",
+    "age": "27.1",
+    "ecr_1qb": "357",
+    "ecr_2qb": "357",
+    "ecr_pos": "158"
   },
   {
     "player": "J. Michael Sturdivant",
@@ -2870,165 +3052,221 @@
     "ecr_pos": "158"
   },
   {
-    "player": "Jaydon Blue",
-    "age": "NA",
-    "ecr_1qb": "357.4",
-    "ecr_2qb": "357.4",
-    "ecr_pos": "103.2"
+    "player": "Joe Flacco",
+    "age": "41.9",
+    "ecr_1qb": "357.5",
+    "ecr_2qb": "369",
+    "ecr_pos": "76"
   },
   {
-    "player": "Jerome Ford",
+    "player": "Adam Trautman",
+    "age": "29.9",
+    "ecr_1qb": "357.5",
+    "ecr_2qb": "347.5",
+    "ecr_pos": "69"
+  },
+  {
+    "player": "Austin Hooper",
     "age": "NA",
-    "ecr_1qb": "357.9",
-    "ecr_2qb": "357.9",
-    "ecr_pos": "103.7"
+    "ecr_1qb": "357.5",
+    "ecr_2qb": "347.5",
+    "ecr_pos": "69"
+  },
+  {
+    "player": "Dallen Bentley",
+    "age": "NA",
+    "ecr_1qb": "357.5",
+    "ecr_2qb": "347.5",
+    "ecr_pos": "69"
   },
   {
     "player": "Kenny Pickett",
-    "age": "28.5",
+    "age": "28.6",
     "ecr_1qb": "358",
-    "ecr_2qb": "371",
+    "ecr_2qb": "369.5",
+    "ecr_pos": "76.5"
+  },
+  {
+    "player": "Jarrett Stidham",
+    "age": "NA",
+    "ecr_1qb": "358.5",
+    "ecr_2qb": "370",
+    "ecr_pos": "77"
+  },
+  {
+    "player": "Nate Adkins",
+    "age": "NA",
+    "ecr_1qb": "358.5",
+    "ecr_2qb": "348.5",
     "ecr_pos": "70"
   },
   {
-    "player": "J'Mari Taylor",
+    "player": "Joe Royer",
     "age": "NA",
-    "ecr_1qb": "358.4",
-    "ecr_2qb": "358.4",
-    "ecr_pos": "104.2"
-  },
-  {
-    "player": "Jack Strand",
-    "age": "22.5",
-    "ecr_1qb": "359",
-    "ecr_2qb": "372",
-    "ecr_pos": "71"
+    "ecr_1qb": "358.5",
+    "ecr_2qb": "348.5",
+    "ecr_pos": "70"
   },
   {
     "player": "Joshua Palmer",
-    "age": "27.2",
+    "age": "27.3",
     "ecr_1qb": "359",
     "ecr_2qb": "359",
     "ecr_pos": "160"
   },
   {
-    "player": "Elijah Higgins",
-    "age": "26.1",
-    "ecr_1qb": "359.4",
-    "ecr_2qb": "336.5",
-    "ecr_pos": "65.7"
+    "player": "Will Levis",
+    "age": "NA",
+    "ecr_1qb": "359.5",
+    "ecr_2qb": "371",
+    "ecr_pos": "78"
+  },
+  {
+    "player": "Justin Joly",
+    "age": "22.5",
+    "ecr_1qb": "359.5",
+    "ecr_2qb": "349.5",
+    "ecr_pos": "71"
+  },
+  {
+    "player": "Davis Allen",
+    "age": "25.9",
+    "ecr_1qb": "360",
+    "ecr_2qb": "311.5",
+    "ecr_pos": "71.5"
+  },
+  {
+    "player": "Kyle Trask",
+    "age": "NA",
+    "ecr_1qb": "360.5",
+    "ecr_2qb": "372",
+    "ecr_pos": "79"
   },
   {
     "player": "Jarquez Hunter",
     "age": "NA",
-    "ecr_1qb": "359.5",
-    "ecr_2qb": "359.5",
-    "ecr_pos": "105.3"
+    "ecr_1qb": "360.5",
+    "ecr_2qb": "360.5",
+    "ecr_pos": "109.5"
   },
   {
-    "player": "Luke Musgrave",
-    "age": "26.3",
-    "ecr_1qb": "359.7",
-    "ecr_2qb": "336.5",
-    "ecr_pos": "66"
-  },
-  {
-    "player": "Joe Fagnano",
-    "age": "NA",
-    "ecr_1qb": "360",
-    "ecr_2qb": "373",
+    "player": "Grant Calcaterra",
+    "age": "28.1",
+    "ecr_1qb": "360.5",
+    "ecr_2qb": "350.5",
     "ecr_pos": "72"
   },
   {
-    "player": "Haynes King",
+    "player": "J'Mari Taylor",
     "age": "NA",
-    "ecr_1qb": "361",
-    "ecr_2qb": "374",
-    "ecr_pos": "73"
+    "ecr_1qb": "360.7",
+    "ecr_2qb": "360.7",
+    "ecr_pos": "109.7"
   },
   {
-    "player": "Justin Joly",
-    "age": "22.4",
-    "ecr_1qb": "361",
-    "ecr_2qb": "345.6",
-    "ecr_pos": "67.3"
-  },
-  {
-    "player": "Dallen Bentley",
-    "age": "NA",
-    "ecr_1qb": "361",
-    "ecr_2qb": "345.6",
-    "ecr_pos": "67.3"
-  },
-  {
-    "player": "Jalen Brooks",
+    "player": "Tyler Goodson",
     "age": "NA",
     "ecr_1qb": "361",
     "ecr_2qb": "361",
-    "ecr_pos": "162"
+    "ecr_pos": "110"
   },
   {
-    "player": "Jared Wiley",
-    "age": "26.1",
-    "ecr_1qb": "361.7",
-    "ecr_2qb": "346.3",
-    "ecr_pos": "68"
-  },
-  {
-    "player": "Bauer Sharp",
+    "player": "Elijah Mitchell",
     "age": "NA",
-    "ecr_1qb": "361.7",
-    "ecr_2qb": "346.3",
-    "ecr_pos": "68"
+    "ecr_1qb": "361",
+    "ecr_2qb": "361",
+    "ecr_pos": "110"
   },
   {
-    "player": "Zach Wilson",
-    "age": "NA",
-    "ecr_1qb": "362",
-    "ecr_2qb": "375",
-    "ecr_pos": "74"
-  },
-  {
-    "player": "Olamide Zaccheaus",
-    "age": "29.4",
-    "ecr_1qb": "362",
-    "ecr_2qb": "362",
-    "ecr_pos": "163"
-  },
-  {
-    "player": "Joe Mixon",
-    "age": "NA",
-    "ecr_1qb": "362.2",
-    "ecr_2qb": "362.2",
-    "ecr_pos": "108"
+    "player": "Tyler Badie",
+    "age": "26.9",
+    "ecr_1qb": "361.3",
+    "ecr_2qb": "361.3",
+    "ecr_pos": "110.3"
   },
   {
     "player": "Joshua Dobbs",
     "age": "NA",
+    "ecr_1qb": "361.5",
+    "ecr_2qb": "373",
+    "ecr_pos": "80"
+  },
+  {
+    "player": "Max Brosmer",
+    "age": "NA",
+    "ecr_1qb": "361.5",
+    "ecr_2qb": "373",
+    "ecr_pos": "80"
+  },
+  {
+    "player": "Pierre Strong Jr.",
+    "age": "NA",
+    "ecr_1qb": "361.5",
+    "ecr_2qb": "361.5",
+    "ecr_pos": "110.5"
+  },
+  {
+    "player": "Brock Wright",
+    "age": "28.1",
+    "ecr_1qb": "362",
+    "ecr_2qb": "352",
+    "ecr_pos": "73.5"
+  },
+  {
+    "player": "Mitchell Trubisky",
+    "age": "NA",
+    "ecr_1qb": "362.5",
+    "ecr_2qb": "374",
+    "ecr_pos": "81"
+  },
+  {
+    "player": "Matthew Caldwell",
+    "age": "NA",
+    "ecr_1qb": "362.5",
+    "ecr_2qb": "374",
+    "ecr_pos": "81"
+  },
+  {
+    "player": "Jeremy McNichols",
+    "age": "NA",
+    "ecr_1qb": "362.5",
+    "ecr_2qb": "362.5",
+    "ecr_pos": "111.5"
+  },
+  {
+    "player": "Jonnu Smith",
+    "age": "31.3",
+    "ecr_1qb": "362.5",
+    "ecr_2qb": "352.5",
+    "ecr_pos": "74"
+  },
+  {
+    "player": "Daniel Bellinger",
+    "age": "26.3",
     "ecr_1qb": "363",
-    "ecr_2qb": "376",
+    "ecr_2qb": "353",
+    "ecr_pos": "74.5"
+  },
+  {
+    "player": "Demarcus Robinson",
+    "age": "32.3",
+    "ecr_1qb": "363",
+    "ecr_2qb": "363",
+    "ecr_pos": "164"
+  },
+  {
+    "player": "Will Kacmarek",
+    "age": "NA",
+    "ecr_1qb": "363.5",
+    "ecr_2qb": "353.5",
     "ecr_pos": "75"
   },
   {
-    "player": "Luke Schoonmaker",
-    "age": "28.2",
-    "ecr_1qb": "363.2",
-    "ecr_2qb": "347.8",
-    "ecr_pos": "69.5"
-  },
-  {
-    "player": "Carson Wentz",
+    "player": "Quintin Morris",
     "age": "NA",
-    "ecr_1qb": "364",
-    "ecr_2qb": "377",
-    "ecr_pos": "76"
-  },
-  {
-    "player": "Cade Stover",
-    "age": "26.5",
-    "ecr_1qb": "364",
-    "ecr_2qb": "348.6",
-    "ecr_pos": "70.3"
+    "ecr_1qb": "363.5",
+    "ecr_2qb": "353.5",
+    "ecr_pos": "75"
   },
   {
     "player": "Lil'Jordan Humphrey",
@@ -3038,41 +3276,6 @@
     "ecr_pos": "165"
   },
   {
-    "player": "Elijah Mitchell",
-    "age": "NA",
-    "ecr_1qb": "364.2",
-    "ecr_2qb": "364.2",
-    "ecr_pos": "110"
-  },
-  {
-    "player": "Michael Trigg",
-    "age": "NA",
-    "ecr_1qb": "364.2",
-    "ecr_2qb": "348.8",
-    "ecr_pos": "70.5"
-  },
-  {
-    "player": "Joe Royer",
-    "age": "NA",
-    "ecr_1qb": "364.4",
-    "ecr_2qb": "349",
-    "ecr_pos": "70.7"
-  },
-  {
-    "player": "Tyler Badie",
-    "age": "26.9",
-    "ecr_1qb": "364.5",
-    "ecr_2qb": "364.5",
-    "ecr_pos": "110.3"
-  },
-  {
-    "player": "Aidan O'Connell",
-    "age": "28.3",
-    "ecr_1qb": "365",
-    "ecr_2qb": "378",
-    "ecr_pos": "77"
-  },
-  {
     "player": "Tylan Wallace",
     "age": "NA",
     "ecr_1qb": "365",
@@ -3080,32 +3283,32 @@
     "ecr_pos": "166"
   },
   {
-    "player": "Davis Allen",
-    "age": "25.9",
-    "ecr_1qb": "365.4",
-    "ecr_2qb": "311.5",
-    "ecr_pos": "71.7"
-  },
-  {
-    "player": "Jeremy McNichols",
+    "player": "Nick Mullens",
     "age": "NA",
-    "ecr_1qb": "365.7",
-    "ecr_2qb": "365.7",
-    "ecr_pos": "111.5"
+    "ecr_1qb": "365.5",
+    "ecr_2qb": "377",
+    "ecr_pos": "84"
   },
   {
-    "player": "Hunter Long",
-    "age": "NA",
-    "ecr_1qb": "365.7",
-    "ecr_2qb": "350.3",
-    "ecr_pos": "72"
+    "player": "Josh Oliver",
+    "age": "29.8",
+    "ecr_1qb": "365.5",
+    "ecr_2qb": "355.5",
+    "ecr_pos": "77"
   },
   {
-    "player": "Will Levis",
+    "player": "Khalil Herbert",
     "age": "NA",
     "ecr_1qb": "366",
-    "ecr_2qb": "379",
-    "ecr_pos": "78"
+    "ecr_2qb": "366",
+    "ecr_pos": "115"
+  },
+  {
+    "player": "Dean Connors",
+    "age": "NA",
+    "ecr_1qb": "366",
+    "ecr_2qb": "366",
+    "ecr_pos": "115"
   },
   {
     "player": "Kaden Wetjen",
@@ -3115,18 +3318,39 @@
     "ecr_pos": "167"
   },
   {
-    "player": "Adam Trautman",
-    "age": "29.9",
-    "ecr_1qb": "366.2",
-    "ecr_2qb": "350.8",
-    "ecr_pos": "72.5"
+    "player": "Devin Neal",
+    "age": "NA",
+    "ecr_1qb": "366.5",
+    "ecr_2qb": "366.5",
+    "ecr_pos": "115.5"
   },
   {
-    "player": "Brady Cook",
+    "player": "Jerome Ford",
+    "age": "NA",
+    "ecr_1qb": "366.5",
+    "ecr_2qb": "366.5",
+    "ecr_pos": "115.5"
+  },
+  {
+    "player": "Mo Alie-Cox",
+    "age": "NA",
+    "ecr_1qb": "366.5",
+    "ecr_2qb": "356.5",
+    "ecr_pos": "78"
+  },
+  {
+    "player": "Kyle Allen",
     "age": "NA",
     "ecr_1qb": "367",
-    "ecr_2qb": "380",
-    "ecr_pos": "79"
+    "ecr_2qb": "378.5",
+    "ecr_pos": "85.5"
+  },
+  {
+    "player": "Jawhar Jordan",
+    "age": "NA",
+    "ecr_1qb": "367",
+    "ecr_2qb": "367",
+    "ecr_pos": "116"
   },
   {
     "player": "Tim Patrick",
@@ -3136,18 +3360,46 @@
     "ecr_pos": "168"
   },
   {
-    "player": "Jarrett Stidham",
+    "player": "Tyrod Taylor",
     "age": "NA",
-    "ecr_1qb": "368",
-    "ecr_2qb": "381",
-    "ecr_pos": "80"
+    "ecr_1qb": "367.5",
+    "ecr_2qb": "379",
+    "ecr_pos": "86"
   },
   {
-    "player": "Foster Moreau",
-    "age": "29.6",
+    "player": "Stetson Bennett IV",
+    "age": "29.2",
+    "ecr_1qb": "367.5",
+    "ecr_2qb": "379",
+    "ecr_pos": "86"
+  },
+  {
+    "player": "Kylen Granson",
+    "age": "NA",
+    "ecr_1qb": "367.5",
+    "ecr_2qb": "357.5",
+    "ecr_pos": "79"
+  },
+  {
+    "player": "A.J. Dillon",
+    "age": "NA",
     "ecr_1qb": "368",
-    "ecr_2qb": "352.6",
-    "ecr_pos": "74.3"
+    "ecr_2qb": "368",
+    "ecr_pos": "117"
+  },
+  {
+    "player": "Robert Henry Jr.",
+    "age": "NA",
+    "ecr_1qb": "368",
+    "ecr_2qb": "368",
+    "ecr_pos": "117"
+  },
+  {
+    "player": "Michael Carter",
+    "age": "NA",
+    "ecr_1qb": "368",
+    "ecr_2qb": "368",
+    "ecr_pos": "117"
   },
   {
     "player": "Brandin Cooks",
@@ -3157,53 +3409,32 @@
     "ecr_pos": "169"
   },
   {
-    "player": "Grant Calcaterra",
-    "age": "28",
-    "ecr_1qb": "368.7",
-    "ecr_2qb": "353.3",
-    "ecr_pos": "75"
-  },
-  {
-    "player": "Quintin Morris",
+    "player": "Jeremy Ruckert",
     "age": "NA",
-    "ecr_1qb": "368.7",
-    "ecr_2qb": "353.3",
-    "ecr_pos": "75"
+    "ecr_1qb": "368.5",
+    "ecr_2qb": "358.5",
+    "ecr_pos": "80"
   },
   {
-    "player": "Mitchell Trubisky",
+    "player": "Case Keenum",
     "age": "NA",
-    "ecr_1qb": "369",
-    "ecr_2qb": "382",
-    "ecr_pos": "81"
+    "ecr_1qb": "369.5",
+    "ecr_2qb": "381",
+    "ecr_pos": "88"
   },
   {
-    "player": "Ashton Dulin",
-    "age": "NA",
-    "ecr_1qb": "369",
-    "ecr_2qb": "369",
-    "ecr_pos": "170"
-  },
-  {
-    "player": "Khalil Herbert",
-    "age": "NA",
-    "ecr_1qb": "369.2",
-    "ecr_2qb": "369.2",
-    "ecr_pos": "115"
-  },
-  {
-    "player": "Dean Connors",
-    "age": "NA",
-    "ecr_1qb": "369.2",
-    "ecr_2qb": "369.2",
-    "ecr_pos": "115"
-  },
-  {
-    "player": "Tyrod Taylor",
+    "player": "Jaydn Ott",
     "age": "NA",
     "ecr_1qb": "370",
-    "ecr_2qb": "383",
-    "ecr_pos": "82"
+    "ecr_2qb": "370",
+    "ecr_pos": "119"
+  },
+  {
+    "player": "Jacob Saylors",
+    "age": "25.8",
+    "ecr_1qb": "370",
+    "ecr_2qb": "370",
+    "ecr_pos": "119"
   },
   {
     "player": "Ben Skowronek",
@@ -3213,18 +3444,18 @@
     "ecr_pos": "171"
   },
   {
-    "player": "Jawhar Jordan",
+    "player": "DeeJay Dallas",
     "age": "NA",
-    "ecr_1qb": "370.2",
-    "ecr_2qb": "370.2",
-    "ecr_pos": "116"
+    "ecr_1qb": "370.5",
+    "ecr_2qb": "370.5",
+    "ecr_pos": "119.5"
   },
   {
-    "player": "Kyle Allen",
+    "player": "Desmond Reid",
     "age": "NA",
     "ecr_1qb": "371",
-    "ecr_2qb": "384",
-    "ecr_pos": "83"
+    "ecr_2qb": "371",
+    "ecr_pos": "120"
   },
   {
     "player": "Devin Duvernay",
@@ -3234,39 +3465,11 @@
     "ecr_pos": "172"
   },
   {
-    "player": "A.J. Dillon",
-    "age": "NA",
-    "ecr_1qb": "371.2",
-    "ecr_2qb": "371.2",
-    "ecr_pos": "117"
-  },
-  {
-    "player": "Robert Henry Jr.",
-    "age": "NA",
-    "ecr_1qb": "371.2",
-    "ecr_2qb": "371.2",
-    "ecr_pos": "117"
-  },
-  {
-    "player": "Michael Carter",
-    "age": "NA",
-    "ecr_1qb": "371.2",
-    "ecr_2qb": "371.2",
-    "ecr_pos": "117"
-  },
-  {
-    "player": "Austin Hooper",
-    "age": "NA",
-    "ecr_1qb": "371.2",
-    "ecr_2qb": "355.8",
-    "ecr_pos": "77.5"
-  },
-  {
-    "player": "Behren Morton",
+    "player": "Anthony Tyus III",
     "age": "NA",
     "ecr_1qb": "372",
-    "ecr_2qb": "385",
-    "ecr_pos": "84"
+    "ecr_2qb": "372",
+    "ecr_pos": "121"
   },
   {
     "player": "Jonathan Mingo",
@@ -3276,11 +3479,46 @@
     "ecr_pos": "173"
   },
   {
-    "player": "Kurtis Rourke",
+    "player": "Josh Johnson",
+    "age": "NA",
+    "ecr_1qb": "372.5",
+    "ecr_2qb": "384",
+    "ecr_pos": "91"
+  },
+  {
+    "player": "Drew Sample",
+    "age": "NA",
+    "ecr_1qb": "372.5",
+    "ecr_2qb": "362.5",
+    "ecr_pos": "84"
+  },
+  {
+    "player": "Luke Farrell",
+    "age": "NA",
+    "ecr_1qb": "372.5",
+    "ecr_2qb": "362.5",
+    "ecr_pos": "84"
+  },
+  {
+    "player": "Joe Mixon",
     "age": "NA",
     "ecr_1qb": "373",
-    "ecr_2qb": "386",
-    "ecr_pos": "85"
+    "ecr_2qb": "373",
+    "ecr_pos": "122"
+  },
+  {
+    "player": "Noah Whittington",
+    "age": "NA",
+    "ecr_1qb": "373",
+    "ecr_2qb": "373",
+    "ecr_pos": "122"
+  },
+  {
+    "player": "Zach Ertz",
+    "age": "NA",
+    "ecr_1qb": "373",
+    "ecr_2qb": "363",
+    "ecr_pos": "84.5"
   },
   {
     "player": "Chris Moore",
@@ -3290,39 +3528,18 @@
     "ecr_pos": "174"
   },
   {
-    "player": "Jaydn Ott",
+    "player": "Jelani Woods",
     "age": "NA",
-    "ecr_1qb": "373.2",
-    "ecr_2qb": "373.2",
-    "ecr_pos": "119"
+    "ecr_1qb": "373.5",
+    "ecr_2qb": "363.5",
+    "ecr_pos": "85"
   },
   {
-    "player": "Jacob Saylors",
-    "age": "25.8",
-    "ecr_1qb": "373.2",
-    "ecr_2qb": "373.2",
-    "ecr_pos": "119"
-  },
-  {
-    "player": "DeeJay Dallas",
+    "player": "Antonio Gibson",
     "age": "NA",
-    "ecr_1qb": "373.7",
-    "ecr_2qb": "373.7",
-    "ecr_pos": "119.5"
-  },
-  {
-    "player": "Brevin Jordan",
-    "age": "26.4",
-    "ecr_1qb": "373.7",
-    "ecr_2qb": "358.3",
-    "ecr_pos": "80"
-  },
-  {
-    "player": "Stetson Bennett IV",
-    "age": "29.1",
     "ecr_1qb": "374",
-    "ecr_2qb": "387",
-    "ecr_pos": "86"
+    "ecr_2qb": "374",
+    "ecr_pos": "123"
   },
   {
     "player": "Cedric Tillman",
@@ -3332,39 +3549,32 @@
     "ecr_pos": "175"
   },
   {
-    "player": "Desmond Reid",
-    "age": "NA",
-    "ecr_1qb": "374.2",
-    "ecr_2qb": "374.2",
-    "ecr_pos": "120"
+    "player": "Julius Chestnut",
+    "age": "26.2",
+    "ecr_1qb": "374.5",
+    "ecr_2qb": "374.5",
+    "ecr_pos": "123.5"
   },
   {
-    "player": "Zach Ertz",
-    "age": "NA",
-    "ecr_1qb": "374.2",
-    "ecr_2qb": "358.8",
-    "ecr_pos": "80.5"
+    "player": "Rasheen Ali",
+    "age": "25.9",
+    "ecr_1qb": "374.5",
+    "ecr_2qb": "374.5",
+    "ecr_pos": "123.5"
   },
   {
-    "player": "Josh Whyle",
+    "player": "Tyler Conklin",
     "age": "NA",
-    "ecr_1qb": "374.2",
-    "ecr_2qb": "358.8",
-    "ecr_pos": "80.5"
+    "ecr_1qb": "374.5",
+    "ecr_2qb": "364.5",
+    "ecr_pos": "86"
   },
   {
-    "player": "Harrison Bryant",
-    "age": "NA",
-    "ecr_1qb": "374.7",
-    "ecr_2qb": "359.3",
-    "ecr_pos": "81"
-  },
-  {
-    "player": "Case Keenum",
+    "player": "Phil Mafah",
     "age": "NA",
     "ecr_1qb": "375",
-    "ecr_2qb": "388",
-    "ecr_pos": "87"
+    "ecr_2qb": "375",
+    "ecr_pos": "124"
   },
   {
     "player": "Greg Dortch",
@@ -3374,11 +3584,11 @@
     "ecr_pos": "176"
   },
   {
-    "player": "Anthony Tyus III",
-    "age": "NA",
-    "ecr_1qb": "375.2",
-    "ecr_2qb": "375.2",
-    "ecr_pos": "121"
+    "player": "Damien Martinez",
+    "age": "22.9",
+    "ecr_1qb": "376",
+    "ecr_2qb": "376",
+    "ecr_pos": "125"
   },
   {
     "player": "Tyren Montgomery",
@@ -3388,32 +3598,18 @@
     "ecr_pos": "177"
   },
   {
-    "player": "Tyler Goodson",
+    "player": "Josh Whyle",
     "age": "NA",
-    "ecr_1qb": "376.2",
-    "ecr_2qb": "376.2",
-    "ecr_pos": "122"
+    "ecr_1qb": "376.5",
+    "ecr_2qb": "366.5",
+    "ecr_pos": "88"
   },
   {
-    "player": "Noah Whittington",
+    "player": "Hassan Haskins",
     "age": "NA",
-    "ecr_1qb": "376.2",
-    "ecr_2qb": "376.2",
-    "ecr_pos": "122"
-  },
-  {
-    "player": "John Michael Gyllenborg",
-    "age": "NA",
-    "ecr_1qb": "376.2",
-    "ecr_2qb": "360.8",
-    "ecr_pos": "82.5"
-  },
-  {
-    "player": "Kylen Granson",
-    "age": "NA",
-    "ecr_1qb": "376.2",
-    "ecr_2qb": "360.8",
-    "ecr_pos": "82.5"
+    "ecr_1qb": "377",
+    "ecr_2qb": "377",
+    "ecr_pos": "126"
   },
   {
     "player": "Theo Wease Jr.",
@@ -3423,60 +3619,18 @@
     "ecr_pos": "178"
   },
   {
-    "player": "Antonio Gibson",
-    "age": "NA",
-    "ecr_1qb": "377.2",
-    "ecr_2qb": "377.2",
-    "ecr_pos": "123"
-  },
-  {
-    "player": "Carsen Ryan",
-    "age": "NA",
-    "ecr_1qb": "377.2",
-    "ecr_2qb": "361.8",
-    "ecr_pos": "83.5"
-  },
-  {
-    "player": "Daniel Bellinger",
-    "age": "26.2",
-    "ecr_1qb": "377.4",
-    "ecr_2qb": "362",
-    "ecr_pos": "83.7"
-  },
-  {
-    "player": "Pierre Strong Jr.",
+    "player": "Stone Smartt",
     "age": "NA",
     "ecr_1qb": "377.5",
-    "ecr_2qb": "377.5",
-    "ecr_pos": "123.3"
+    "ecr_2qb": "367.5",
+    "ecr_pos": "89"
   },
   {
-    "player": "Julius Chestnut",
-    "age": "26.1",
-    "ecr_1qb": "377.7",
-    "ecr_2qb": "377.7",
-    "ecr_pos": "123.5"
-  },
-  {
-    "player": "Rasheen Ali",
-    "age": "25.8",
-    "ecr_1qb": "377.7",
-    "ecr_2qb": "377.7",
-    "ecr_pos": "123.5"
-  },
-  {
-    "player": "Josh Oliver",
-    "age": "29.7",
-    "ecr_1qb": "377.7",
-    "ecr_2qb": "362.3",
-    "ecr_pos": "84"
-  },
-  {
-    "player": "Jeremy Ruckert",
+    "player": "Miles Sanders",
     "age": "NA",
-    "ecr_1qb": "377.7",
-    "ecr_2qb": "362.3",
-    "ecr_pos": "84"
+    "ecr_1qb": "378",
+    "ecr_2qb": "378",
+    "ecr_pos": "127"
   },
   {
     "player": "Mitch Tinsley",
@@ -3486,32 +3640,11 @@
     "ecr_pos": "179"
   },
   {
-    "player": "Phil Mafah",
+    "player": "Durham Smythe",
     "age": "NA",
-    "ecr_1qb": "378.2",
-    "ecr_2qb": "378.2",
-    "ecr_pos": "124"
-  },
-  {
-    "player": "Will Kacmarek",
-    "age": "NA",
-    "ecr_1qb": "378.2",
-    "ecr_2qb": "362.8",
-    "ecr_pos": "84.5"
-  },
-  {
-    "player": "Jelani Woods",
-    "age": "NA",
-    "ecr_1qb": "378.4",
-    "ecr_2qb": "363",
-    "ecr_pos": "84.7"
-  },
-  {
-    "player": "Tyler Conklin",
-    "age": "NA",
-    "ecr_1qb": "378.7",
-    "ecr_2qb": "363.3",
-    "ecr_pos": "85"
+    "ecr_1qb": "378.5",
+    "ecr_2qb": "368.5",
+    "ecr_pos": "90"
   },
   {
     "player": "Elijah Moore",
@@ -3521,53 +3654,46 @@
     "ecr_pos": "180"
   },
   {
-    "player": "Damien Martinez",
-    "age": "22.9",
-    "ecr_1qb": "379.2",
-    "ecr_2qb": "379.2",
-    "ecr_pos": "125"
+    "player": "Drew Ogletree",
+    "age": "NA",
+    "ecr_1qb": "379.5",
+    "ecr_2qb": "369.5",
+    "ecr_pos": "91"
   },
   {
-    "player": "Brock Wright",
-    "age": "28.1",
-    "ecr_1qb": "379.7",
-    "ecr_2qb": "364.3",
-    "ecr_pos": "86"
-  },
-  {
-    "player": "Dyami Brown",
-    "age": "27.1",
+    "player": "Zamir White",
+    "age": "NA",
     "ecr_1qb": "380",
     "ecr_2qb": "380",
-    "ecr_pos": "181"
+    "ecr_pos": "129"
   },
   {
-    "player": "Hassan Haskins",
+    "player": "Will Mallory",
     "age": "NA",
-    "ecr_1qb": "380.2",
-    "ecr_2qb": "380.2",
-    "ecr_pos": "126"
+    "ecr_1qb": "380.5",
+    "ecr_2qb": "370.5",
+    "ecr_pos": "92"
   },
   {
-    "player": "Tanner Hudson",
-    "age": "NA",
-    "ecr_1qb": "380.7",
-    "ecr_2qb": "365.3",
-    "ecr_pos": "87"
-  },
-  {
-    "player": "Laquon Treadwell",
+    "player": "Raheem Mostert",
     "age": "NA",
     "ecr_1qb": "381",
     "ecr_2qb": "381",
-    "ecr_pos": "182"
+    "ecr_pos": "130"
   },
   {
-    "player": "Miles Sanders",
+    "player": "Payne Durham",
     "age": "NA",
-    "ecr_1qb": "381.2",
-    "ecr_2qb": "381.2",
-    "ecr_pos": "127"
+    "ecr_1qb": "381.5",
+    "ecr_2qb": "371.5",
+    "ecr_pos": "93"
+  },
+  {
+    "player": "Cam Akers",
+    "age": "NA",
+    "ecr_1qb": "382",
+    "ecr_2qb": "382",
+    "ecr_pos": "131"
   },
   {
     "player": "Andrew Armstrong",
@@ -3577,493 +3703,318 @@
     "ecr_pos": "183"
   },
   {
-    "player": "Luke Farrell",
+    "player": "Carsen Ryan",
     "age": "NA",
-    "ecr_1qb": "382.2",
-    "ecr_2qb": "366.8",
-    "ecr_pos": "88.5"
-  },
-  {
-    "player": "Zamir White",
-    "age": "NA",
-    "ecr_1qb": "383.2",
-    "ecr_2qb": "383.2",
-    "ecr_pos": "129"
-  },
-  {
-    "player": "Raheem Mostert",
-    "age": "NA",
-    "ecr_1qb": "384.2",
-    "ecr_2qb": "384.2",
-    "ecr_pos": "130"
-  },
-  {
-    "player": "Stone Smartt",
-    "age": "NA",
-    "ecr_1qb": "384.2",
-    "ecr_2qb": "368.8",
-    "ecr_pos": "90.5"
-  },
-  {
-    "player": "Cam Akers",
-    "age": "NA",
-    "ecr_1qb": "385.2",
-    "ecr_2qb": "385.2",
-    "ecr_pos": "131"
+    "ecr_1qb": "382.5",
+    "ecr_2qb": "372.5",
+    "ecr_pos": "94"
   },
   {
     "player": "Patrick Taylor Jr.",
     "age": "NA",
-    "ecr_1qb": "386.2",
-    "ecr_2qb": "386.2",
+    "ecr_1qb": "383",
+    "ecr_2qb": "383",
     "ecr_pos": "132"
   },
   {
     "player": "Kene Nwangwu",
     "age": "NA",
-    "ecr_1qb": "387.2",
-    "ecr_2qb": "387.2",
+    "ecr_1qb": "384",
+    "ecr_2qb": "384",
     "ecr_pos": "133"
   },
   {
     "player": "Alexander Mattison",
     "age": "28.5",
-    "ecr_1qb": "387.2",
-    "ecr_2qb": "387.2",
+    "ecr_1qb": "384",
+    "ecr_2qb": "384",
     "ecr_pos": "133"
   },
   {
-    "player": "Lucas Krull",
+    "player": "Seydou Traore",
     "age": "NA",
-    "ecr_1qb": "387.7",
-    "ecr_2qb": "372.3",
-    "ecr_pos": "94"
-  },
-  {
-    "player": "Mo Alie-Cox",
-    "age": "NA",
-    "ecr_1qb": "388.7",
-    "ecr_2qb": "373.3",
-    "ecr_pos": "95"
+    "ecr_1qb": "385.5",
+    "ecr_2qb": "375.5",
+    "ecr_pos": "97"
   },
   {
     "player": "Zack Moss",
     "age": "NA",
-    "ecr_1qb": "389.2",
-    "ecr_2qb": "389.2",
+    "ecr_1qb": "386",
+    "ecr_2qb": "386",
     "ecr_pos": "135"
-  },
-  {
-    "player": "Moliki Matavao",
-    "age": "NA",
-    "ecr_1qb": "389.7",
-    "ecr_2qb": "374.3",
-    "ecr_pos": "96"
   },
   {
     "player": "Ronnie Rivers",
     "age": "NA",
-    "ecr_1qb": "390.2",
-    "ecr_2qb": "390.2",
+    "ecr_1qb": "387",
+    "ecr_2qb": "387",
     "ecr_pos": "136"
   },
   {
     "player": "Ty Chandler",
     "age": "NA",
-    "ecr_1qb": "390.2",
-    "ecr_2qb": "390.2",
+    "ecr_1qb": "387",
+    "ecr_2qb": "387",
     "ecr_pos": "136"
-  },
-  {
-    "player": "Drew Ogletree",
-    "age": "NA",
-    "ecr_1qb": "390.7",
-    "ecr_2qb": "375.3",
-    "ecr_pos": "97"
-  },
-  {
-    "player": "Payne Durham",
-    "age": "NA",
-    "ecr_1qb": "390.7",
-    "ecr_2qb": "375.3",
-    "ecr_pos": "97"
-  },
-  {
-    "player": "Tip Reiman",
-    "age": "NA",
-    "ecr_1qb": "390.7",
-    "ecr_2qb": "375.3",
-    "ecr_pos": "97"
-  },
-  {
-    "player": "Seydou Traore",
-    "age": "NA",
-    "ecr_1qb": "390.7",
-    "ecr_2qb": "375.3",
-    "ecr_pos": "97"
-  },
-  {
-    "player": "Caleb Lohner",
-    "age": "NA",
-    "ecr_1qb": "391.7",
-    "ecr_2qb": "376.3",
-    "ecr_pos": "98"
-  },
-  {
-    "player": "Eric Gray",
-    "age": "NA",
-    "ecr_1qb": "392.2",
-    "ecr_2qb": "392.2",
-    "ecr_pos": "138"
   },
   {
     "player": "Riley Nowakowski",
     "age": "NA",
-    "ecr_1qb": "392.7",
-    "ecr_2qb": "377.3",
+    "ecr_1qb": "387.5",
+    "ecr_2qb": "377.5",
     "ecr_pos": "99"
+  },
+  {
+    "player": "Eric Gray",
+    "age": "NA",
+    "ecr_1qb": "389",
+    "ecr_2qb": "389",
+    "ecr_pos": "138"
   },
   {
     "player": "Craig Reynolds",
     "age": "NA",
-    "ecr_1qb": "393.2",
-    "ecr_2qb": "393.2",
+    "ecr_1qb": "390",
+    "ecr_2qb": "390",
     "ecr_pos": "139"
   },
   {
     "player": "Kenny McIntosh",
     "age": "NA",
-    "ecr_1qb": "394.2",
-    "ecr_2qb": "394.2",
+    "ecr_1qb": "391",
+    "ecr_2qb": "391",
     "ecr_pos": "140"
-  },
-  {
-    "player": "Durham Smythe",
-    "age": "NA",
-    "ecr_1qb": "394.2",
-    "ecr_2qb": "378.8",
-    "ecr_pos": "100.5"
-  },
-  {
-    "player": "Will Mallory",
-    "age": "NA",
-    "ecr_1qb": "394.2",
-    "ecr_2qb": "378.8",
-    "ecr_pos": "100.5"
   },
   {
     "player": "Dare Ogunbowale",
     "age": "NA",
-    "ecr_1qb": "395.2",
-    "ecr_2qb": "395.2",
+    "ecr_1qb": "392",
+    "ecr_2qb": "392",
     "ecr_pos": "141"
-  },
-  {
-    "player": "Jackson Hawes",
-    "age": "NA",
-    "ecr_1qb": "395.7",
-    "ecr_2qb": "380.3",
-    "ecr_pos": "102"
-  },
-  {
-    "player": "Drew Sample",
-    "age": "NA",
-    "ecr_1qb": "396.7",
-    "ecr_2qb": "381.3",
-    "ecr_pos": "103"
   },
   {
     "player": "Lew Nichols III",
     "age": "NA",
-    "ecr_1qb": "397.2",
-    "ecr_2qb": "397.2",
+    "ecr_1qb": "394",
+    "ecr_2qb": "394",
     "ecr_pos": "143"
   },
   {
     "player": "Keaontay Ingram",
     "age": "NA",
-    "ecr_1qb": "397.2",
-    "ecr_2qb": "397.2",
+    "ecr_1qb": "394",
+    "ecr_2qb": "394",
     "ecr_pos": "143"
-  },
-  {
-    "player": "Johnny Mundt",
-    "age": "NA",
-    "ecr_1qb": "397.7",
-    "ecr_2qb": "382.3",
-    "ecr_pos": "104"
   },
   {
     "player": "Salvon Ahmed",
     "age": "NA",
-    "ecr_1qb": "398.2",
-    "ecr_2qb": "398.2",
+    "ecr_1qb": "395",
+    "ecr_2qb": "395",
     "ecr_pos": "144"
-  },
-  {
-    "player": "Charlie Woerner",
-    "age": "NA",
-    "ecr_1qb": "398.7",
-    "ecr_2qb": "383.3",
-    "ecr_pos": "105"
   },
   {
     "player": "Travis Homer",
     "age": "NA",
-    "ecr_1qb": "399.2",
-    "ecr_2qb": "399.2",
+    "ecr_1qb": "396",
+    "ecr_2qb": "396",
     "ecr_pos": "145"
-  },
-  {
-    "player": "Eric Saubert",
-    "age": "NA",
-    "ecr_1qb": "399.7",
-    "ecr_2qb": "384.3",
-    "ecr_pos": "106"
-  },
-  {
-    "player": "John Bates",
-    "age": "NA",
-    "ecr_1qb": "400.7",
-    "ecr_2qb": "385.3",
-    "ecr_pos": "107"
   },
   {
     "player": "Deneric Prince",
     "age": "NA",
-    "ecr_1qb": "401.2",
-    "ecr_2qb": "401.2",
+    "ecr_1qb": "398",
+    "ecr_2qb": "398",
     "ecr_pos": "147"
-  },
-  {
-    "player": "Julian Hill",
-    "age": "NA",
-    "ecr_1qb": "401.7",
-    "ecr_2qb": "386.3",
-    "ecr_pos": "108"
   },
   {
     "player": "Evan Hull",
     "age": "NA",
-    "ecr_1qb": "402.2",
-    "ecr_2qb": "402.2",
+    "ecr_1qb": "399",
+    "ecr_2qb": "399",
     "ecr_pos": "148"
   },
   {
     "player": "Sincere McCormick",
     "age": "NA",
-    "ecr_1qb": "404.2",
-    "ecr_2qb": "404.2",
+    "ecr_1qb": "401",
+    "ecr_2qb": "401",
     "ecr_pos": "150"
   },
   {
     "player": "Marcus Yarns",
     "age": "NA",
-    "ecr_1qb": "405.2",
-    "ecr_2qb": "405.2",
+    "ecr_1qb": "402",
+    "ecr_2qb": "402",
     "ecr_pos": "151"
   },
   {
     "player": "Gus Edwards",
     "age": "NA",
-    "ecr_1qb": "406.2",
-    "ecr_2qb": "406.2",
+    "ecr_1qb": "403",
+    "ecr_2qb": "403",
     "ecr_pos": "152"
-  },
-  {
-    "player": "Jack Stoll",
-    "age": "NA",
-    "ecr_1qb": "406.7",
-    "ecr_2qb": "391.3",
-    "ecr_pos": "113"
   },
   {
     "player": "Carson Steele",
     "age": "NA",
-    "ecr_1qb": "407.2",
-    "ecr_2qb": "407.2",
+    "ecr_1qb": "404",
+    "ecr_2qb": "404",
     "ecr_pos": "153"
-  },
-  {
-    "player": "James Mitchell",
-    "age": "NA",
-    "ecr_1qb": "407.7",
-    "ecr_2qb": "392.3",
-    "ecr_pos": "114"
   },
   {
     "player": "Kendall Milton",
     "age": "NA",
-    "ecr_1qb": "408.2",
-    "ecr_2qb": "408.2",
+    "ecr_1qb": "405",
+    "ecr_2qb": "405",
     "ecr_pos": "154"
-  },
-  {
-    "player": "Connor Heyward",
-    "age": "NA",
-    "ecr_1qb": "408.7",
-    "ecr_2qb": "393.3",
-    "ecr_pos": "115"
   },
   {
     "player": "Trey Sermon",
     "age": "NA",
-    "ecr_1qb": "409.2",
-    "ecr_2qb": "409.2",
+    "ecr_1qb": "406",
+    "ecr_2qb": "406",
     "ecr_pos": "155"
-  },
-  {
-    "player": "Ian Thomas",
-    "age": "NA",
-    "ecr_1qb": "409.7",
-    "ecr_2qb": "394.3",
-    "ecr_pos": "116"
   },
   {
     "player": "Clyde Edwards-Helaire",
     "age": "NA",
-    "ecr_1qb": "410.2",
-    "ecr_2qb": "410.2",
+    "ecr_1qb": "407",
+    "ecr_2qb": "407",
     "ecr_pos": "156"
-  },
-  {
-    "player": "Teagan Quitoriano",
-    "age": "NA",
-    "ecr_1qb": "410.7",
-    "ecr_2qb": "395.3",
-    "ecr_pos": "117"
   },
   {
     "player": "Darrynton Evans",
     "age": "NA",
-    "ecr_1qb": "411.2",
-    "ecr_2qb": "411.2",
+    "ecr_1qb": "408",
+    "ecr_2qb": "408",
     "ecr_pos": "157"
   },
   {
     "player": "Cordarrelle Patterson",
     "age": "NA",
-    "ecr_1qb": "412.2",
-    "ecr_2qb": "412.2",
+    "ecr_1qb": "409",
+    "ecr_2qb": "409",
     "ecr_pos": "158"
   },
   {
     "player": "Blake Watson",
     "age": "NA",
-    "ecr_1qb": "413.2",
-    "ecr_2qb": "413.2",
+    "ecr_1qb": "410",
+    "ecr_2qb": "410",
     "ecr_pos": "159"
   },
   {
     "player": "Cody Schrader",
     "age": "NA",
-    "ecr_1qb": "414.2",
-    "ecr_2qb": "414.2",
+    "ecr_1qb": "411",
+    "ecr_2qb": "411",
     "ecr_pos": "160"
   },
   {
     "player": "Deuce Vaughn",
     "age": "NA",
-    "ecr_1qb": "415.2",
-    "ecr_2qb": "415.2",
+    "ecr_1qb": "412",
+    "ecr_2qb": "412",
     "ecr_pos": "161"
   },
   {
     "player": "Keilan Robinson",
     "age": "NA",
-    "ecr_1qb": "418.2",
-    "ecr_2qb": "418.2",
+    "ecr_1qb": "415",
+    "ecr_2qb": "415",
     "ecr_pos": "164"
   },
   {
     "player": "Jaret Patterson",
     "age": "NA",
-    "ecr_1qb": "419.2",
-    "ecr_2qb": "419.2",
+    "ecr_1qb": "416",
+    "ecr_2qb": "416",
     "ecr_pos": "165"
   },
   {
     "player": "Frank Gore Jr.",
     "age": "NA",
-    "ecr_1qb": "420.2",
-    "ecr_2qb": "420.2",
+    "ecr_1qb": "417",
+    "ecr_2qb": "417",
     "ecr_pos": "166"
   },
   {
     "player": "Gary Brightwell",
     "age": "NA",
-    "ecr_1qb": "422.2",
-    "ecr_2qb": "422.2",
+    "ecr_1qb": "419",
+    "ecr_2qb": "419",
     "ecr_pos": "168"
   },
   {
     "player": "Trayveon Williams",
     "age": "NA",
-    "ecr_1qb": "423.2",
-    "ecr_2qb": "423.2",
+    "ecr_1qb": "420",
+    "ecr_2qb": "420",
     "ecr_pos": "169"
   },
   {
     "player": "Jashaun Corbin",
     "age": "NA",
-    "ecr_1qb": "424.2",
-    "ecr_2qb": "424.2",
+    "ecr_1qb": "421",
+    "ecr_2qb": "421",
     "ecr_pos": "170"
   },
   {
     "player": "Nyheim Miller-Hines",
     "age": "NA",
-    "ecr_1qb": "425.2",
-    "ecr_2qb": "425.2",
+    "ecr_1qb": "422",
+    "ecr_2qb": "422",
     "ecr_pos": "171"
   },
   {
     "player": "Jermar Jefferson",
     "age": "NA",
-    "ecr_1qb": "426.2",
-    "ecr_2qb": "426.2",
+    "ecr_1qb": "423",
+    "ecr_2qb": "423",
     "ecr_pos": "172"
   },
   {
     "player": "Israel Abanikanda",
     "age": "NA",
-    "ecr_1qb": "427.2",
-    "ecr_2qb": "427.2",
+    "ecr_1qb": "424",
+    "ecr_2qb": "424",
     "ecr_pos": "173"
   },
   {
     "player": "Michael Wiley",
     "age": "NA",
-    "ecr_1qb": "428.2",
-    "ecr_2qb": "428.2",
+    "ecr_1qb": "425",
+    "ecr_2qb": "425",
     "ecr_pos": "174"
   },
   {
     "player": "D'Ernest Johnson",
     "age": "NA",
-    "ecr_1qb": "430.2",
-    "ecr_2qb": "430.2",
+    "ecr_1qb": "427",
+    "ecr_2qb": "427",
     "ecr_pos": "176"
   },
   {
     "player": "Jeff Wilson Jr.",
     "age": "NA",
-    "ecr_1qb": "431.2",
-    "ecr_2qb": "431.2",
+    "ecr_1qb": "428",
+    "ecr_2qb": "428",
     "ecr_pos": "177"
   },
   {
     "player": "JaMycal Hasty",
     "age": "NA",
-    "ecr_1qb": "432.2",
-    "ecr_2qb": "432.2",
+    "ecr_1qb": "429",
+    "ecr_2qb": "429",
     "ecr_pos": "178"
   },
   {
     "player": "Chase Edmonds",
     "age": "NA",
-    "ecr_1qb": "433.2",
-    "ecr_2qb": "433.2",
+    "ecr_1qb": "430",
+    "ecr_2qb": "430",
     "ecr_pos": "179"
   }
 ]
